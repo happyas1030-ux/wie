@@ -1,6 +1,6 @@
 "use strict";
 (Array.isArray(self.webpackChunk) ? self.webpackChunk : self.webpackChunk = []).push([[515], { 466(e, n, t) {
-  e.exports = t.p + "60137240d2c1d7987f0e.wasm";
+  e.exports = t.p + "60e48b614f07355bf226.wasm";
 }, 515(e, n, t) {
   t.d(n, { e5: () => w, PM: () => m, Ay: () => _e, mE: () => y, I4: () => h, set_game_speed: () => p, uA: () => A });
   var r = {};
