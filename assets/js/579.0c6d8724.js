@@ -140,13 +140,13 @@
           h.dispose();
           throw i.Gf ?? e5;
         }
-        let w = /* @__PURE__ */ new Set(), y = true, b = true, g = false, A = false, v = false, S = true, _, j, D = () => {
+        let w = /* @__PURE__ */ new Set(), y = true, b = true, g = false, A = false, S = false, v = true, _, j, D = () => {
           cancelAnimationFrame(_), clearTimeout(j);
         }, B = (e5) => {
           if (!(!y || A || i.Gf)) try {
             e5();
           } catch (e6) {
-            v = (0, i.Wf)(e6), A = true, D();
+            S = (0, i.Wf)(e6), A = true, D();
             let t3 = i.Gf ?? e6;
             d({ type: "error", message: String(t3), cause: t3 });
           }
@@ -164,11 +164,11 @@
         }, suspend(e5) {
           B(() => {
             p = e5, P(), D(), d({ type: "suspended", suspended: p });
-            if (!p) S = true, _ = requestAnimationFrame(U);
+            if (!p) v = true, _ = requestAnimationFrame(U);
           });
         }, async stop() {
           if (!y) return;
-          y = false, (0, c.aM)(), (0, c.n9)(false), D(), v || i.Gf ? h.dispose() : f.free(), d({ type: "stopped", failed: false });
+          y = false, (0, c.aM)(), (0, c.n9)(false), D(), S || i.Gf ? h.dispose() : f.free(), d({ type: "stopped", failed: false });
         } }, T = (e5 = false) => {
           if (!p) {
             if ((0, c.gQ)()) {
@@ -176,17 +176,19 @@
               return;
             }
             B(() => {
-              if (e5 && !f.frame() && !S) return;
-              clearTimeout(j), S = false;
-              let t3 = f.tick();
+              if (e5 && !f.frame() && !v) return;
+              clearTimeout(j), v = false;
+              let t3 = performance.now(), r3 = f.tick(), n3 = globalThis.__tickStats ??= { n: 0, total: 0, max: 0 }, s2 = performance.now() - t3;
+              n3.n++, n3.total += s2;
+              if (s2 > n3.max) n3.max = s2;
               (0, c.Z5)();
               if (f.is_exited()) {
                 k.stop();
                 return;
               }
               if (b && !f.is_preparing()) b = false, d({ type: "ready" });
-              if (t3 === 0) S = true;
-              else if (t3 !== void 0) j = setTimeout(T, t3);
+              if (r3 === 0) v = true;
+              else if (r3 !== void 0) j = setTimeout(T, r3);
             });
           }
         }, U = () => {
