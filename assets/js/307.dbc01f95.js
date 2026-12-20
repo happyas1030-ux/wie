@@ -1,7 +1,7 @@
 "use strict";
 (Array.isArray(self.webpackChunk) ? self.webpackChunk : self.webpackChunk = []).push([[307], { 307(e, t, s) {
   s.r(t), s.d(t, { initializeWie: () => a });
-  var r = s(536), i = s(760);
+  var r = s(536), i = s(379);
   class n {
     sessionId;
     onError;

@@ -120,86 +120,87 @@
   r.a(e, async (e2, n) => {
     try {
       r.r(t);
-      var s = r(515), o = r(181), a = r(906), i = r(755), c = r(233);
+      var s = r(515), o = r(181), a = r(906), i = r(755), c = r(760), l = r(233);
       let e3 = await (0, s.Ay)();
-      (0, c.Rc)(() => e3.memory), r.d(t, ["startWasmSession", 0, (e4, t2, r2, n2, l, d, u, p = false) => {
+      (0, l.Rc)(() => e3.memory), r.d(t, ["startWasmSession", 0, (e4, t2, r2, n2, d, u, p, m = false) => {
         if (i.Gf) throw i.Gf;
         o.Rr().setFingerprint(["{{ default }}", (0, s.PM)(t2, r2), e4]);
-        let m = document.getElementById("canvas");
-        m.width = 240, m.height = 320;
-        let h = u?.audio ?? new a.Y$();
-        (0, c.$J)(r2), (0, c.n9)(true);
-        let f;
+        let h = document.getElementById("canvas");
+        h.width = 240, h.height = 320;
+        let f = p?.audio ?? new a.Y$();
+        (0, l.$J)(r2), (0, l.n9)(true);
+        let w;
         try {
-          f = new s.e5(t2, r2, n2, m, l, h, () => {
+          w = new s.e5(t2, r2, n2, h, d, f, () => {
             queueMicrotask(() => {
-              if (g) T();
+              if (A) V();
             });
-          }, u);
+          }, p);
         } catch (e5) {
-          h.dispose();
+          f.dispose();
           throw i.Gf ?? e5;
         }
-        let w = /* @__PURE__ */ new Set(), y = true, b = true, g = false, A = false, S = false, v = true, _, j, D = () => {
-          cancelAnimationFrame(_), clearTimeout(j);
-        }, B = (e5) => {
-          if (!(!y || A || i.Gf)) try {
+        let y = /* @__PURE__ */ new Set(), b = true, g = true, A = false, v = false, S = false, _ = true, j = 0, D, B, P = () => {
+          cancelAnimationFrame(D), clearTimeout(B);
+        }, k = (e5) => {
+          if (!(!b || v || i.Gf)) try {
             e5();
           } catch (e6) {
-            S = (0, i.Wf)(e6), A = true, D();
+            S = (0, i.Wf)(e6), v = true, P();
             let t3 = i.Gf ?? e6;
-            d({ type: "error", message: String(t3), cause: t3 });
+            u({ type: "error", message: String(t3), cause: t3 });
           }
-        }, P = () => {
-          for (let e5 of w) f.key_up(e5);
-          w.clear();
-        }, k = { async key(e5, t3) {
-          if (b || p) return;
-          B(() => {
-            if (t3 && !w.has(e5)) f.key_down(e5), w.add(e5);
-            else if (!t3 && w.delete(e5)) f.key_up(e5);
+        }, T = () => {
+          for (let e5 of y) w.key_up(e5);
+          y.clear();
+        }, U = { async key(e5, t3) {
+          if (g || m) return;
+          k(() => {
+            if (t3 && !y.has(e5)) w.key_down(e5), y.add(e5);
+            else if (!t3 && y.delete(e5)) w.key_up(e5);
           });
         }, async releaseKeys() {
-          B(P);
+          k(T);
         }, suspend(e5) {
-          B(() => {
-            p = e5, P(), D(), d({ type: "suspended", suspended: p });
-            if (!p) v = true, _ = requestAnimationFrame(U);
+          k(() => {
+            m = e5, T(), P(), u({ type: "suspended", suspended: m });
+            if (!m) _ = true, D = requestAnimationFrame(K);
           });
         }, async stop() {
-          if (!y) return;
-          y = false, (0, c.aM)(), (0, c.n9)(false), D(), S || i.Gf ? h.dispose() : f.free(), d({ type: "stopped", failed: false });
-        } }, T = (e5 = false) => {
-          if (!p) {
-            if ((0, c.gQ)()) {
-              if (!e5) j = setTimeout(T, 100);
+          if (!b) return;
+          b = false, (0, l.aM)(), (0, l.n9)(false), P(), S || i.Gf ? f.dispose() : w.free(), u({ type: "stopped", failed: false });
+        } }, V = (e5 = false) => {
+          if (!m) {
+            if ((0, l.gQ)()) {
+              if (!e5) B = setTimeout(V, 100);
               return;
             }
-            B(() => {
-              if (e5 && !f.frame() && !v) return;
-              clearTimeout(j), v = false;
-              let t3 = performance.now(), r3 = f.tick(), n3 = globalThis.__tickStats ??= { n: 0, total: 0, max: 0 }, s2 = performance.now() - t3;
-              n3.n++, n3.total += s2;
-              if (s2 > n3.max) n3.max = s2;
-              (0, c.Z5)();
-              if (f.is_exited()) {
-                k.stop();
+            k(() => {
+              let t3 = e5 && (0, c.dM)() && (j++ & 1) == 1;
+              if (e5 && (t3 || !w.frame()) && !_) return;
+              clearTimeout(B), _ = false;
+              let r3 = performance.now(), n3 = w.tick(), s2 = globalThis.__tickStats ??= { n: 0, total: 0, max: 0 }, o2 = performance.now() - r3;
+              s2.n++, s2.total += o2;
+              if (o2 > s2.max) s2.max = o2;
+              (0, l.Z5)();
+              if (w.is_exited()) {
+                U.stop();
                 return;
               }
-              if (b && !f.is_preparing()) b = false, d({ type: "ready" });
-              if (r3 === 0) v = true;
-              else if (r3 !== void 0) j = setTimeout(T, r3);
+              if (g && !w.is_preparing()) g = false, u({ type: "ready" });
+              if (n3 === 0) _ = true;
+              else if (n3 !== void 0) B = setTimeout(V, n3);
             });
           }
-        }, U = () => {
-          g = true, T(true);
-          if (y && !p && !A && !i.Gf) _ = requestAnimationFrame(U);
+        }, K = () => {
+          A = true, V(true);
+          if (b && !m && !v && !i.Gf) D = requestAnimationFrame(K);
         };
-        d({ type: "suspended", suspended: p });
-        if (!p) _ = requestAnimationFrame(() => {
-          _ = requestAnimationFrame(U);
+        u({ type: "suspended", suspended: m });
+        if (!m) D = requestAnimationFrame(() => {
+          D = requestAnimationFrame(K);
         });
-        return k;
+        return U;
       }]), n();
     } catch (e3) {
       n(e3);

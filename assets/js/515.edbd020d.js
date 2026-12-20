@@ -1,10 +1,10 @@
 "use strict";
 (Array.isArray(self.webpackChunk) ? self.webpackChunk : self.webpackChunk = []).push([[515], { 466(e, n, t) {
-  e.exports = t.p + "dabbe729ced764d56168.wasm";
+  e.exports = t.p + "fa81d890bf28b215c080.wasm";
 }, 515(e, n, t) {
   t.d(n, { e5: () => w, PM: () => m, Ay: () => _e, mE: () => y, I4: () => h, set_game_speed: () => p, uA: () => A });
   var r = {};
-  t.r(r), t.d(r, { compileArm: () => s, executeRegion: () => a, loadArmCache: () => i, yieldToMainThread: () => c });
+  t.r(r), t.d(r, { compileArm: () => s, executeRegion: () => a, loadArmCache: () => c, yieldToMainThread: () => i });
   let _;
   async function o(e2, n2) {
     let t2, r2 = indexedDB.open("wie_arm_aot");
@@ -15,8 +15,8 @@
         }, r2.onerror = () => o2(r2.error), r2.onblocked = () => o2(Error("ARM AOT cache blocked")), r2.onsuccess = () => {
           t2 = r2.result;
           try {
-            let r3 = t2.transaction("artifacts", n2 ? "readwrite" : "readonly"), i2 = r3.objectStore("artifacts"), c2 = n2 ? i2.put(n2, e2) : i2.get(e2);
-            r3.oncomplete = () => _2(c2.result), r3.onerror = r3.onabort = () => {
+            let r3 = t2.transaction("artifacts", n2 ? "readwrite" : "readonly"), c2 = r3.objectStore("artifacts"), i2 = n2 ? c2.put(n2, e2) : c2.get(e2);
+            r3.oncomplete = () => _2(i2.result), r3.onerror = r3.onabort = () => {
               o2(r3.error);
             };
           } catch (e3) {
@@ -28,7 +28,7 @@
       r2.onsuccess = () => r2.result.close(), t2?.close();
     }
   }
-  async function i(e2) {
+  async function c(e2) {
     let n2 = "miss", key;
     try {
       let t2 = await o(Array.from(key = new Uint8Array(await crypto.subtle.digest("SHA-256", e2)), (e3) => e3.toString(16).padStart(2, "0")).join(""), void 0);
@@ -44,7 +44,7 @@
       console.info("ARM AOT cache lookup", n2);
     }
   }
-  function c() {
+  function i() {
     return new Promise((e2) => {
       let { port1: n2, port2: t2 } = new MessageChannel();
       n2.onmessage = () => {
@@ -52,21 +52,21 @@
       }, t2.postMessage(null);
     });
   }
-  async function s(e2, n2, t2, r2, i2, c2) {
+  async function s(e2, n2, t2, r2, c2, i2) {
     let s2 = r2 === void 0 ? "compiled" : "persistent-hit";
     try {
-      let c3 = t2 && Array.from(t2, (e3) => e3.toString(16).padStart(2, "0")).join(""), a2 = r2;
-      if (c3 !== void 0 && n2 !== void 0 && a2 === void 0) try {
+      let i3 = t2 && Array.from(t2, (e3) => e3.toString(16).padStart(2, "0")).join(""), a2 = r2;
+      if (i3 !== void 0 && n2 !== void 0 && a2 === void 0) try {
         a2 = new Uint8Array(await crypto.subtle.digest("SHA-256", n2));
       } catch {
         s2 = "unavailable";
       }
       let u2, f2 = _;
-      r2 !== void 0 && f2 && f2.key === c3 && r2.every((e3, n3) => e3 === f2.digest[n3]) ? (u2 = f2.module, s2 = "module-hit") : u2 = await WebAssembly.compile(e2);
-      let d2 = (await WebAssembly.instantiate(u2, i2)).exports.dispatch;
+      r2 !== void 0 && f2 && f2.key === i3 && r2.every((e3, n3) => e3 === f2.digest[n3]) ? (u2 = f2.module, s2 = "module-hit") : u2 = await WebAssembly.compile(e2);
+      let d2 = (await WebAssembly.instantiate(u2, c2)).exports.dispatch;
       if ("function" != typeof d2) throw Error("missing compiled dispatcher");
-      if (c3 !== void 0 && a2 !== void 0) _ = { key: c3, digest: a2, module: u2 };
-      if (c3 !== void 0 && n2 !== void 0 && a2 !== void 0 && r2 === void 0) (async function(e3, n3, t3) {
+      if (i3 !== void 0 && a2 !== void 0) _ = { key: i3, digest: a2, module: u2 };
+      if (i3 !== void 0 && n2 !== void 0 && a2 !== void 0 && r2 === void 0) (async function(e3, n3, t3) {
         let r3 = "stored";
         try {
           let r4 = new Uint8Array(e3.length + t3.length);
@@ -75,13 +75,13 @@
           r3 = "failed";
         }
         console.info("ARM AOT cache store", r3);
-      })(n2, c3, a2);
+      })(n2, i3, a2);
       return d2;
     } catch (e3) {
       s2 = String(e3);
       throw e3;
     } finally {
-      console.info(c2 ? "ARM AOT recompiled" : "ARM AOT prepared", s2);
+      console.info(i2 ? "ARM AOT recompiled" : "ARM AOT prepared", s2);
     }
   }
   function a(e2, n2, t2, r2) {
@@ -153,15 +153,15 @@
     }
     is_directory([e2, n2]) {
       return this.withTransaction("readonly", (t2, r2, _2) => {
-        let o2 = t2.objectStore(this.store_name), i2 = o2.get([e2, n2]), c2 = o2.count(IDBKeyRange.bound([e2, `${n2}/`], [e2, `${n2}0`], false, true));
-        t2.oncomplete = () => r2(i2.result === null || c2.result > 0), t2.onabort = () => _2(t2.error);
+        let o2 = t2.objectStore(this.store_name), c2 = o2.get([e2, n2]), i2 = o2.count(IDBKeyRange.bound([e2, `${n2}/`], [e2, `${n2}0`], false, true));
+        t2.oncomplete = () => r2(c2.result === null || i2.result > 0), t2.onabort = () => _2(t2.error);
       });
     }
     list([e2, n2]) {
       return this.withTransaction("readonly", (t2, r2, _2) => {
-        let o2 = n2 === "" ? "" : `${n2}/`, i2 = IDBKeyRange.bound([e2, o2], [e2, n2 === "" ? [] : `${n2}0`], false, true), c2 = t2.objectStore(this.store_name).getAllKeys(i2);
+        let o2 = n2 === "" ? "" : `${n2}/`, c2 = IDBKeyRange.bound([e2, o2], [e2, n2 === "" ? [] : `${n2}0`], false, true), i2 = t2.objectStore(this.store_name).getAllKeys(c2);
         t2.oncomplete = () => {
-          r2([...new Set(c2.result.map(([, e3]) => e3.slice(o2.length).split("/")[0]))]);
+          r2([...new Set(i2.result.map(([, e3]) => e3.slice(o2.length).split("/")[0]))]);
         }, t2.onabort = () => _2(t2.error);
       });
     }
@@ -175,31 +175,31 @@
     }
     update_file(e2, n2, t2) {
       return this.withTransaction("readwrite", (r2, _2, o2) => {
-        let i2 = r2.objectStore(this.store_name), c2 = i2.get(e2);
-        c2.onsuccess = () => {
-          let r3 = c2.result;
+        let c2 = r2.objectStore(this.store_name), i2 = c2.get(e2);
+        i2.onsuccess = () => {
+          let r3 = i2.result;
           if (r3 === null) return;
           let _3 = t2 === void 0 ? n2 : Math.max(r3?.length ?? 0, n2 + t2.length), o3 = new Uint8Array(_3);
           if (r3) o3.set(r3.subarray(0, _3));
           if (t2) o3.set(t2, n2);
-          i2.put(o3, e2);
-        }, r2.oncomplete = () => _2(c2.result !== null), r2.onabort = () => o2(r2.error);
+          c2.put(o3, e2);
+        }, r2.oncomplete = () => _2(i2.result !== null), r2.onabort = () => o2(r2.error);
       });
     }
     rename(e2, n2) {
       return this.withTransaction("readwrite", (t2, r2, _2) => {
-        let o2 = t2.objectStore(this.store_name), i2 = o2.get(e2);
-        i2.onsuccess = () => {
-          if (i2.result instanceof Uint8Array) o2.add(i2.result, n2), o2.delete(e2);
-        }, t2.oncomplete = () => r2(i2.result instanceof Uint8Array), t2.onabort = () => _2(t2.error);
+        let o2 = t2.objectStore(this.store_name), c2 = o2.get(e2);
+        c2.onsuccess = () => {
+          if (c2.result instanceof Uint8Array) o2.add(c2.result, n2), o2.delete(e2);
+        }, t2.oncomplete = () => r2(c2.result instanceof Uint8Array), t2.onabort = () => _2(t2.error);
       });
     }
     delete_matching(e2) {
       return this.withTransaction("readwrite", (n2, t2, r2) => {
-        let _2 = n2.objectStore(this.store_name), o2 = _2.getAllKeys(), i2 = false;
+        let _2 = n2.objectStore(this.store_name), o2 = _2.getAllKeys(), c2 = false;
         o2.onsuccess = () => {
-          for (let n3 of o2.result) if (e2(n3)) _2.delete(n3), i2 = true;
-        }, n2.oncomplete = () => t2(i2), n2.onabort = () => r2(n2.error);
+          for (let n3 of o2.result) if (e2(n3)) _2.delete(n3), c2 = true;
+        }, n2.oncomplete = () => t2(c2), n2.onabort = () => r2(n2.error);
       });
     }
     delete(e2) {
@@ -209,7 +209,7 @@
     }
   }
   let f = [(e2) => e2.createObjectStore("files"), (e2, n2) => n2.objectStore("files").clear(), (e2, n2) => n2.objectStore("files").delete(IDBKeyRange.bound(["migrated_aid_"], ["migrated_aid`"], false, true))], d = () => u.open("wie_filesystem", "files", f);
-  var l = t(755), b = t(760);
+  var b = t(755), l = t(379);
   class g {
     static __wrap(e2) {
       let n2 = Object.create(g.prototype);
@@ -274,8 +274,8 @@
       let n2 = z(e2, ne.__wbindgen_malloc, ne.__wbindgen_realloc), t2 = X, r2 = ne.wieweb_key_up(this.__wbg_ptr, n2, t2);
       if (r2[1]) throw N(r2[0]);
     }
-    constructor(e2, n2, t2, r2, _2, o2, i2, c2) {
-      let s2, a2, u2, f2, d2, l2, b2, g2;
+    constructor(e2, n2, t2, r2, _2, o2, c2, i2) {
+      let s2, a2, u2, f2, d2, b2, l2, g2;
       try {
         s2 = z(e2, ne.__wbindgen_malloc, ne.__wbindgen_realloc), a2 = X, u2 = q(n2, ne.__wbindgen_malloc), f2 = X, d2 = function(e3, n3) {
           let t3 = n3(e3.length * 4, 4) >>> 0;
@@ -284,15 +284,15 @@
             E().setUint32(t3 + 4 * n4, r3, true);
           }
           return X = e3.length, t3;
-        }(t2, ne.__wbindgen_malloc), l2 = X, b2 = q(_2, ne.__wbindgen_malloc), g2 = X;
+        }(t2, ne.__wbindgen_malloc), b2 = X, l2 = q(_2, ne.__wbindgen_malloc), g2 = X;
       } catch (e3) {
-        if (b2) ne.__wbindgen_free(b2, +g2, 1);
-        if (d2) ne.__externref_drop_slice(d2, l2), ne.__wbindgen_free(d2, l2 * 4, 4);
+        if (l2) ne.__wbindgen_free(l2, +g2, 1);
+        if (d2) ne.__externref_drop_slice(d2, b2), ne.__wbindgen_free(d2, b2 * 4, 4);
         if (u2) ne.__wbindgen_free(u2, +f2, 1);
         if (s2) ne.__wbindgen_free(s2, +a2, 1);
         throw e3;
       }
-      let w2 = ne.wieweb_new(s2, a2, u2, f2, d2, l2, r2, b2, g2, o2, i2, P(c2) ? 0 : I(c2));
+      let w2 = ne.wieweb_new(s2, a2, u2, f2, d2, b2, r2, l2, g2, o2, c2, P(i2) ? 0 : I(i2));
       if (w2[2]) throw N(w2[1]);
       return this.__wbg_ptr = w2[0], O.register(this, this.__wbg_ptr, this), this;
     }
@@ -306,15 +306,15 @@
   function m(e2, n2) {
     let t2, r2;
     try {
-      let i2, c2, s2, a2;
+      let c2, i2, s2, a2;
       try {
-        i2 = z(e2, ne.__wbindgen_malloc, ne.__wbindgen_realloc), c2 = X, s2 = q(n2, ne.__wbindgen_malloc), a2 = X;
+        c2 = z(e2, ne.__wbindgen_malloc, ne.__wbindgen_realloc), i2 = X, s2 = q(n2, ne.__wbindgen_malloc), a2 = X;
       } catch (e3) {
         if (s2) ne.__wbindgen_free(s2, +a2, 1);
-        if (i2) ne.__wbindgen_free(i2, +c2, 1);
+        if (c2) ne.__wbindgen_free(c2, +i2, 1);
         throw e3;
       }
-      let u2 = ne.appPlatform(i2, c2, s2, a2);
+      let u2 = ne.appPlatform(c2, i2, s2, a2);
       var _2 = u2[0], o2 = u2[1];
       if (u2[3]) throw _2 = 0, o2 = 0, N(u2[2]);
       return t2 = _2, r2 = o2, $(_2, o2);
@@ -331,25 +331,25 @@
       if (t2) ne.__wbindgen_free(t2, +r2, 1);
       throw e3;
     }
-    let i2 = ne.extractAppMetadata(t2, r2, _2, o2);
-    if (i2[2]) throw N(i2[1]);
-    return g.__wrap(i2[0]);
+    let c2 = ne.extractAppMetadata(t2, r2, _2, o2);
+    if (c2[2]) throw N(c2[1]);
+    return g.__wrap(c2[0]);
   }
   function h(e2, n2, t2, r2) {
-    let _2, o2, i2, c2, s2, a2, u2, f2;
+    let _2, o2, c2, i2, s2, a2, u2, f2;
     try {
-      _2 = z(e2, ne.__wbindgen_malloc, ne.__wbindgen_realloc), o2 = X, i2 = q(n2, ne.__wbindgen_malloc), c2 = X, s2 = z(t2, ne.__wbindgen_malloc, ne.__wbindgen_realloc), a2 = X, u2 = q(r2, ne.__wbindgen_malloc), f2 = X;
+      _2 = z(e2, ne.__wbindgen_malloc, ne.__wbindgen_realloc), o2 = X, c2 = q(n2, ne.__wbindgen_malloc), i2 = X, s2 = z(t2, ne.__wbindgen_malloc, ne.__wbindgen_realloc), a2 = X, u2 = q(r2, ne.__wbindgen_malloc), f2 = X;
     } catch (e3) {
       if (u2) ne.__wbindgen_free(u2, +f2, 1);
       if (s2) ne.__wbindgen_free(s2, +a2, 1);
-      if (i2) ne.__wbindgen_free(i2, +c2, 1);
+      if (c2) ne.__wbindgen_free(c2, +i2, 1);
       if (_2) ne.__wbindgen_free(_2, +o2, 1);
       throw e3;
     }
-    let d2 = ne.packJ2meSuite(_2, o2, i2, c2, s2, a2, u2, f2);
+    let d2 = ne.packJ2meSuite(_2, o2, c2, i2, s2, a2, u2, f2);
     if (d2[3]) throw N(d2[2]);
-    var l2 = U(d2[0], d2[1]).slice();
-    return ne.__wbindgen_free(d2[0], d2[1] * 1, 1), l2;
+    var b2 = U(d2[0], d2[1]).slice();
+    return ne.__wbindgen_free(d2[0], d2[1] * 1, 1), b2;
   }
   function p(e2) {
     ne.set_game_speed(e2);
@@ -363,8 +363,8 @@
       if (t2) ne.__wbindgen_free(t2, +r2, 1);
       throw e3;
     }
-    let i2 = ne.validateAdditionalArchive(t2, r2, _2, o2);
-    if (i2[1]) throw N(i2[0]);
+    let c2 = ne.validateAdditionalArchive(t2, r2, _2, o2);
+    if (c2[1]) throw N(c2[0]);
   }
   function k() {
     return { __proto__: null, "./wie_web_bg.js": { __proto__: null, __wbg_Error_208446807d0d1e30: function(e2, n2) {
@@ -406,8 +406,6 @@
       }, arguments);
     }, __wbg_debug_29e5044b8c3730bb: function(e2) {
       console.debug(e2);
-    }, __wbg_debug_ea189879294316f2: function(e2, n2, t2, r2) {
-      console.debug(e2, n2, t2, r2);
     }, __wbg_delete_17bad0dcecfaa575: function() {
       return B(function(e2, n2) {
         return e2.delete(n2);
@@ -418,8 +416,6 @@
       }, arguments);
     }, __wbg_dispose_6a719d98e69f7379: function(e2) {
       e2.dispose();
-    }, __wbg_error_4167aec8b2f9a946: function(e2, n2, t2, r2) {
-      console.error(e2, n2, t2, r2);
     }, __wbg_error_d1fc0193610e0e39: function(e2) {
       console.error(e2);
     }, __wbg_executeRegion_f52a170314078e58: function() {
@@ -461,8 +457,6 @@
       }, arguments);
     }, __wbg_height_ac6f1c3f49c13fe2: function(e2) {
       return e2.height;
-    }, __wbg_info_de6804ab5ccca7f9: function(e2, n2, t2, r2) {
-      console.info(e2, n2, t2, r2);
     }, __wbg_info_ef9e889444913d2f: function(e2) {
       console.info(e2);
     }, __wbg_instanceof_CanvasRenderingContext2d_72a60be8aaadecab: function(e2) {
@@ -505,7 +499,7 @@
       }, arguments);
     }, __wbg_loadArmCache_4bbe09e6902d349d: function() {
       return B(function(e2) {
-        return i(e2);
+        return c(e2);
       }, arguments);
     }, __wbg_navigator_c17f443a6fe5d38d: function(e2) {
       return e2.navigator;
@@ -570,7 +564,7 @@
     }, __wbg_queueMicrotask_4a1a4d8dd332373b: function(e2) {
       queueMicrotask(e2);
     }, __wbg_recordPanic_091dbd2977d476be: function(e2, n2) {
-      (0, l.Z7)($(e2, n2));
+      (0, b.Z7)($(e2, n2));
     }, __wbg_remove_directory_102083aed266b969: function() {
       return B(function(e2, n2) {
         return e2.remove_directory(n2);
@@ -581,7 +575,7 @@
       }, arguments);
     }, __wbg_requestTextInput_d709bbbc41c41088: function() {
       return B(function(e2, n2) {
-        return (0, b.D)($(e2, n2));
+        return (0, l.D)($(e2, n2));
       }, arguments);
     }, __wbg_resolve_dbf78ab4942478b0: function(e2) {
       return Promise.resolve(e2);
@@ -637,8 +631,6 @@
       e2.vibrate(n2, t2);
     }, __wbg_vibrate_51fd3db3a9ec010c: function(e2, n2) {
       return e2.vibrate(n2 >>> 0);
-    }, __wbg_warn_1fa70cf6da720ec0: function(e2, n2, t2, r2) {
-      console.warn(e2, n2, t2, r2);
     }, __wbg_warn_228ff2257384d295: function(e2) {
       console.warn(e2);
     }, __wbg_width_babc5dc7654771b1: function(e2) {
@@ -675,22 +667,22 @@
     } }, "./snippets/wie-web-92a55456dcc2394a/inline0.js": r };
   }
   function S(e2, n2, t2) {
-    return ne.wasm_bindgen_43dedcc4edd9221d___convert__closures_____invoke___wasm_bindgen_43dedcc4edd9221d___JsValue__bool__true__1_(e2, n2, t2) !== 0;
+    return ne.wasm_bindgen_b7d503bacccdcbe8___convert__closures_____invoke___wasm_bindgen_b7d503bacccdcbe8___JsValue__bool__true__1_(e2, n2, t2) !== 0;
   }
   function v(e2, n2, t2) {
-    let r2 = ne.wasm_bindgen_43dedcc4edd9221d___convert__closures_____invoke___js_sys_5f11d93f0c31e789___Array__core_7b476b887dbed0b8___result__Result_____wasm_bindgen_43dedcc4edd9221d___JsError___true_(e2, n2, t2);
+    let r2 = ne.wasm_bindgen_b7d503bacccdcbe8___convert__closures_____invoke___js_sys_8b02f2669550fb53___Array__core_3436fd1abfc3821b___result__Result_____wasm_bindgen_b7d503bacccdcbe8___JsError___true_(e2, n2, t2);
     if (r2[1]) throw N(r2[0]);
   }
   function j(e2, n2, t2) {
-    let r2 = ne.wasm_bindgen_43dedcc4edd9221d___convert__closures_____invoke___wasm_bindgen_43dedcc4edd9221d___JsValue__core_7b476b887dbed0b8___result__Result_____wasm_bindgen_43dedcc4edd9221d___JsError___true_(e2, n2, t2);
+    let r2 = ne.wasm_bindgen_b7d503bacccdcbe8___convert__closures_____invoke___wasm_bindgen_b7d503bacccdcbe8___JsValue__core_3436fd1abfc3821b___result__Result_____wasm_bindgen_b7d503bacccdcbe8___JsError___true_(e2, n2, t2);
     if (r2[1]) throw N(r2[0]);
   }
   function R(e2, n2, t2) {
-    let r2 = ne.wasm_bindgen_43dedcc4edd9221d___convert__closures_____invoke___js_sys_5f11d93f0c31e789___Array__core_7b476b887dbed0b8___result__Result_____wasm_bindgen_43dedcc4edd9221d___JsError___true__20(e2, n2, t2);
+    let r2 = ne.wasm_bindgen_b7d503bacccdcbe8___convert__closures_____invoke___js_sys_8b02f2669550fb53___Array__core_3436fd1abfc3821b___result__Result_____wasm_bindgen_b7d503bacccdcbe8___JsError___true__20(e2, n2, t2);
     if (r2[1]) throw N(r2[0]);
   }
   function x(e2, n2, t2) {
-    let r2 = ne.wasm_bindgen_43dedcc4edd9221d___convert__closures_____invoke___bool__core_7b476b887dbed0b8___result__Result_____wasm_bindgen_43dedcc4edd9221d___JsError___true_(e2, n2, t2);
+    let r2 = ne.wasm_bindgen_b7d503bacccdcbe8___convert__closures_____invoke___bool__core_3436fd1abfc3821b___result__Result_____wasm_bindgen_b7d503bacccdcbe8___JsError___true_(e2, n2, t2);
     if (r2[1]) throw N(r2[0]);
   }
   let T = typeof FinalizationRegistry > "u" ? { register: () => {
@@ -788,19 +780,19 @@ ${e2.stack}`;
       let t3 = Q.encode(e2), r3 = n2(t3.length, 1) >>> 0;
       return J().subarray(r3, r3 + t3.length).set(t3), X = t3.length, r3;
     }
-    let r2 = e2.length, _2 = n2(r2, 1) >>> 0, o2 = J(), i2 = 0;
-    for (; i2 < r2; i2++) {
-      let n3 = e2.charCodeAt(i2);
+    let r2 = e2.length, _2 = n2(r2, 1) >>> 0, o2 = J(), c2 = 0;
+    for (; c2 < r2; c2++) {
+      let n3 = e2.charCodeAt(c2);
       if (n3 > 127) break;
-      o2[_2 + i2] = n3;
+      o2[_2 + c2] = n3;
     }
-    if (i2 !== r2) {
-      if (i2 !== 0) e2 = e2.slice(i2);
-      _2 = t2(_2, r2, r2 = i2 + e2.length * 3, 1) >>> 0;
-      let n3 = J().subarray(_2 + i2, _2 + r2), o3 = Q.encodeInto(e2, n3);
-      i2 += o3.written, _2 = t2(_2, r2, i2, 1) >>> 0;
+    if (c2 !== r2) {
+      if (c2 !== 0) e2 = e2.slice(c2);
+      _2 = t2(_2, r2, r2 = c2 + e2.length * 3, 1) >>> 0;
+      let n3 = J().subarray(_2 + c2, _2 + r2), o3 = Q.encodeInto(e2, n3);
+      c2 += o3.written, _2 = t2(_2, r2, c2, 1) >>> 0;
     }
-    return X = i2, _2;
+    return X = c2, _2;
   }
   function N(e2) {
     let n2 = ne.__wbindgen_externrefs.get(e2);

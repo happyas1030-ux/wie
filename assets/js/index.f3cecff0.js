@@ -1,8 +1,8 @@
-/*! For license information please see index.d10d57e5.js.LICENSE.txt */
+/*! For license information please see index.f3cecff0.js.LICENSE.txt */
 (() => {
   "use strict";
   var e = { 233(e2, s2, n2) {
-    n2.d(s2, { yj: () => L2, yv: () => ye2, $J: () => X2, pj: () => T2, aM: () => R2, Hl: () => ve2, Z5: () => de2, gQ: () => ge2, SH: () => Se2, Y2: () => Oe2, MB: () => fe2, D6: () => Ie2, T1: () => Qe, Rc: () => oe2, QH: () => Ae2, n9: () => Me2 });
+    n2.d(s2, { yj: () => R2, yv: () => me2, $J: () => X2, pj: () => P2, aM: () => O2, Hl: () => ye2, Z5: () => ue2, gQ: () => de2, SH: () => Ee2, Y2: () => Re2, MB: () => Ae2, D6: () => be2, T1: () => Se, Rc: () => ae2, QH: () => he2, n9: () => xe2 });
     var i2 = Uint8Array, r2 = Uint16Array, a2 = Int32Array, o2 = new i2([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]), l2 = new i2([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]), c2 = new i2([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]), u2 = function(e3, t3) {
       var b3 = new r2(31);
       for (var s3 = 0; s3 < 31; ++s3) b3[s3] = t3 += 1 << e3[s3 - 1];
@@ -78,38 +78,38 @@
           var ie3 = E2(e3, f3 + 1, 3);
           f3 += 3;
           if (!ie3) {
-            var re2 = ee2(f3) + 4, ae3 = e3[re2 - 4] | e3[re2 - 3] << 8, oe3 = re2 + ae3;
-            if (oe3 > r3) {
+            var _2 = ee2(f3) + 4, re3 = e3[_2 - 4] | e3[_2 - 3] << 8, ae3 = _2 + re3;
+            if (ae3 > r3) {
               if (h3) x2(0);
               break;
             }
-            if (p3) g3(y3 + ae3);
-            s3.set(e3.subarray(re2, oe3), y3), t3.b = y3 += ae3, t3.p = f3 = oe3 * 8, t3.f = m3;
+            if (p3) g3(y3 + re3);
+            s3.set(e3.subarray(_2, ae3), y3), t3.b = y3 += re3, t3.p = f3 = ae3 * 8, t3.f = m3;
             continue;
           }
           if (ie3 == 1) v3 = C2, I3 = k2, te3 = 9, se3 = 5;
           else if (ie3 == 2) {
-            var _3 = E2(e3, f3, 31) + 257, le3 = E2(e3, f3 + 10, 15) + 4, ce3 = _3 + E2(e3, f3 + 5, 31) + 1;
+            var Q3 = E2(e3, f3, 31) + 257, oe3 = E2(e3, f3 + 10, 15) + 4, le3 = Q3 + E2(e3, f3 + 5, 31) + 1;
             f3 += 14;
-            var ue3 = new i2(ce3), Q3 = new i2(19);
-            for (var pe3 = 0; pe3 < le3; ++pe3) Q3[c2[pe3]] = E2(e3, f3 + pe3 * 3, 7);
-            f3 += le3 * 3;
-            var D3 = w2(Q3), de3 = (1 << D3) - 1, he3 = b2(Q3, D3, 1);
-            for (var pe3 = 0; pe3 < ce3; ) {
-              var ge3 = he3[E2(e3, f3, de3)];
-              f3 += ge3 & 15;
-              var re2 = ge3 >> 4;
-              if (re2 < 16) ue3[pe3++] = re2;
+            var ce3 = new i2(le3), D3 = new i2(19);
+            for (var M3 = 0; M3 < oe3; ++M3) D3[c2[M3]] = E2(e3, f3 + M3 * 3, 7);
+            f3 += oe3 * 3;
+            var L3 = w2(D3), ue3 = (1 << L3) - 1, pe3 = b2(D3, L3, 1);
+            for (var M3 = 0; M3 < le3; ) {
+              var de3 = pe3[E2(e3, f3, ue3)];
+              f3 += de3 & 15;
+              var _2 = de3 >> 4;
+              if (_2 < 16) ce3[M3++] = _2;
               else {
-                var Ae3 = 0, me3 = 0;
-                if (re2 == 16) me3 = 3 + E2(e3, f3, 3), f3 += 2, Ae3 = ue3[pe3 - 1];
-                else if (re2 == 17) me3 = 3 + E2(e3, f3, 7), f3 += 3;
-                else if (re2 == 18) me3 = 11 + E2(e3, f3, 127), f3 += 7;
-                while (me3--) ue3[pe3++] = Ae3;
+                var he3 = 0, ge3 = 0;
+                if (_2 == 16) ge3 = 3 + E2(e3, f3, 3), f3 += 2, he3 = ce3[M3 - 1];
+                else if (_2 == 17) ge3 = 3 + E2(e3, f3, 7), f3 += 3;
+                else if (_2 == 18) ge3 = 11 + E2(e3, f3, 127), f3 += 7;
+                while (ge3--) ce3[M3++] = he3;
               }
             }
-            var M3 = ue3.subarray(0, _3), L3 = ue3.subarray(_3);
-            te3 = w2(M3), se3 = w2(L3), v3 = b2(M3, te3, 1), I3 = b2(L3, se3, 1);
+            var T3 = ce3.subarray(0, Q3), R3 = ce3.subarray(Q3);
+            te3 = w2(T3), se3 = w2(R3), v3 = b2(T3, te3, 1), I3 = b2(R3, se3, 1);
           } else x2(1);
           if (f3 > ne3) {
             if (h3) x2(0);
@@ -117,44 +117,44 @@
           }
         }
         if (p3) g3(y3 + 131072);
-        for (var fe3 = (1 << te3) - 1, ye3 = (1 << se3) - 1, X3 = f3; ; X3 = f3) {
-          var Ae3 = v3[B2(e3, f3) & fe3], be3 = Ae3 >> 4;
-          f3 += Ae3 & 15;
+        for (var Ae3 = (1 << te3) - 1, me3 = (1 << se3) - 1, X3 = f3; ; X3 = f3) {
+          var he3 = v3[B2(e3, f3) & Ae3], fe3 = he3 >> 4;
+          f3 += he3 & 15;
           if (f3 > ne3) {
             if (h3) x2(0);
             break;
           }
-          if (!Ae3) x2(2);
-          if (be3 < 256) s3[y3++] = be3;
-          else if (be3 == 256) {
+          if (!he3) x2(2);
+          if (fe3 < 256) s3[y3++] = fe3;
+          else if (fe3 == 256) {
             X3 = f3, v3 = null;
             break;
           } else {
-            var T3 = be3 - 254;
-            if (be3 > 264) {
-              var pe3 = be3 - 257, ve3 = o2[pe3];
-              T3 = E2(e3, f3, (1 << ve3) - 1) + d2[pe3], f3 += ve3;
+            var P3 = fe3 - 254;
+            if (fe3 > 264) {
+              var M3 = fe3 - 257, ye3 = o2[M3];
+              P3 = E2(e3, f3, (1 << ye3) - 1) + d2[M3], f3 += ye3;
             }
-            var R3 = I3[B2(e3, f3) & ye3], P3 = R3 >> 4;
-            if (!R3) x2(3);
-            f3 += R3 & 15;
-            var L3 = A2[P3];
-            if (P3 > 3) {
-              var ve3 = l2[P3];
-              L3 += B2(e3, f3) & (1 << ve3) - 1, f3 += ve3;
+            var O3 = I3[B2(e3, f3) & me3], N3 = O3 >> 4;
+            if (!O3) x2(3);
+            f3 += O3 & 15;
+            var R3 = A2[N3];
+            if (N3 > 3) {
+              var ye3 = l2[N3];
+              R3 += B2(e3, f3) & (1 << ye3) - 1, f3 += ye3;
             }
             if (f3 > ne3) {
               if (h3) x2(0);
               break;
             }
             if (p3) g3(y3 + 131072);
-            var Ie3 = y3 + T3;
-            if (y3 < L3) {
-              var O3 = a3 - L3, Ce3 = Math.min(L3, Ie3);
-              if (O3 + y3 < 0) x2(3);
-              for (; y3 < Ce3; ++y3) s3[y3] = n3[O3 + y3];
+            var be3 = y3 + P3;
+            if (y3 < R3) {
+              var F3 = a3 - R3, ve3 = Math.min(R3, be3);
+              if (F3 + y3 < 0) x2(3);
+              for (; y3 < ve3; ++y3) s3[y3] = n3[F3 + y3];
             }
-            for (; y3 < Ie3; ++y3) s3[y3] = s3[y3 - L3];
+            for (; y3 < be3; ++y3) s3[y3] = s3[y3 - R3];
           }
         }
         t3.l = v3, t3.p = X3, t3.b = y3, t3.f = m3;
@@ -170,48 +170,48 @@
       ie2.decode(t2, { stream: true });
     } catch {
     }
-    let ae2, oe2 = (e3) => {
-      ae2 = e3, globalThis.__wieMem = e3;
-    }, _2 = () => ae2().buffer, le2 = (e3, t3) => {
-      let s3 = new DataView(_2());
+    let re2, ae2 = (e3) => {
+      re2 = e3, globalThis.__wieMem = e3;
+    }, Q2 = () => re2().buffer, oe2 = (e3, t3) => {
+      let s3 = new DataView(Q2());
       return e3 < 0 || e3 + t3 > s3.byteLength ? NaN : t3 === 4 ? s3.getInt32(e3, true) : t3 === 2 ? s3.getUint16(e3, true) : s3.getUint8(e3);
-    }, ce2 = (e3, t3, s3) => {
-      let n3 = new DataView(_2());
+    }, le2 = (e3, t3, s3) => {
+      let n3 = new DataView(Q2());
       if (e3 < 0 || e3 + t3 > n3.byteLength) return false;
       t3 === 4 ? n3.setInt32(e3, s3 | 0, true) : t3 === 2 ? n3.setUint16(e3, s3 & 65535, true) : n3.setUint8(e3, s3 & 255);
       return true;
-    }, ue2 = (e3, t3) => t3 === 4 ? e3 | 0 : t3 === 2 ? e3 & 65535 : e3 & 255, Q2 = { size: 4, active: false, truncated: false, addr: new Uint32Array(0), prev: new Int32Array(0), count: 0 }, pe2 = (e3, t3 = 0) => {
-      let s3 = Q2.size, n3 = ue2(t3, s3), i3 = 0;
-      for (let t4 = 0; t4 < Q2.count; t4++) {
-        let r3 = Q2.addr[t4], a3 = le2(r3, s3), o3 = Q2.prev[t4];
-        if (!Number.isNaN(a3) && (e3 === "inc" ? a3 > o3 : e3 === "dec" ? a3 < o3 : e3 === "changed" ? a3 !== o3 : e3 === "same" ? a3 === o3 : a3 === n3)) Q2.addr[i3] = r3, Q2.prev[i3] = a3, i3++;
+    }, ce2 = (e3, t3) => t3 === 4 ? e3 | 0 : t3 === 2 ? e3 & 65535 : e3 & 255, D2 = { size: 4, active: false, truncated: false, addr: new Uint32Array(0), prev: new Int32Array(0), count: 0 }, M2 = (e3, t3 = 0) => {
+      let s3 = D2.size, n3 = ce2(t3, s3), i3 = 0;
+      for (let t4 = 0; t4 < D2.count; t4++) {
+        let r3 = D2.addr[t4], a3 = oe2(r3, s3), o3 = D2.prev[t4];
+        if (!Number.isNaN(a3) && (e3 === "inc" ? a3 > o3 : e3 === "dec" ? a3 < o3 : e3 === "changed" ? a3 !== o3 : e3 === "same" ? a3 === o3 : a3 === n3)) D2.addr[i3] = r3, D2.prev[i3] = a3, i3++;
       }
-      Q2.count = i3, Q2.truncated = false;
-    }, D2 = [], de2 = () => {
-      for (let e3 of D2) if (e3.frozen) ce2(e3.addr, e3.size, e3.value);
-    }, he2 = false, ge2 = () => he2, Ae2 = (e3) => {
-      he2 = e3;
-    }, me2 = async (e3, t3) => {
+      D2.count = i3, D2.truncated = false;
+    }, L2 = [], ue2 = () => {
+      for (let e3 of L2) if (e3.frozen) le2(e3.addr, e3.size, e3.value);
+    }, pe2 = false, de2 = () => pe2, he2 = (e3) => {
+      pe2 = e3;
+    }, ge2 = async (e3, t3) => {
       let s3 = e3.slice(t3.offset, t3.offset + t3.csize);
       return t3.method === 0 ? s3 : ne2(s3);
-    }, M2 = { map: /* @__PURE__ */ new Map(), archive: void 0, entries: /* @__PURE__ */ new Map(), decoded: /* @__PURE__ */ new Map(), handle: -1, path: "", source: void 0, gain: void 0, stopTimer: void 0, stopAt: 0 }, L2 = () => {
+    }, T2 = { map: /* @__PURE__ */ new Map(), archive: void 0, entries: /* @__PURE__ */ new Map(), decoded: /* @__PURE__ */ new Map(), handle: -1, path: "", source: void 0, gain: void 0, stopTimer: void 0, stopAt: 0 }, R2 = () => {
       try {
         return localStorage.getItem("cheat_bgm") !== "0";
       } catch {
         return true;
       }
-    }, fe2 = (e3) => {
+    }, Ae2 = (e3) => {
       try {
         localStorage.setItem("cheat_bgm", e3 ? "1" : "0");
       } catch {
       }
-      if (!e3) be2();
-    }, ye2 = () => M2.map.size > 0;
-    globalThis.__cheatDebug = { bgm: M2, scan: Q2, saved: D2 };
+      if (!e3) fe2();
+    }, me2 = () => T2.map.size > 0;
+    globalThis.__cheatDebug = { bgm: T2, scan: D2, saved: L2 };
     let X2 = async (e3) => {
-      be2(), M2.map.clear(), M2.decoded.clear(), M2.archive = e3;
+      fe2(), T2.map.clear(), T2.decoded.clear(), T2.archive = e3;
       try {
-        M2.entries = ((e4) => {
+        T2.entries = ((e4) => {
           let t4 = /* @__PURE__ */ new Map(), s4 = new DataView(e4.buffer, e4.byteOffset, e4.byteLength), n3 = -1;
           for (let t5 = e4.length - 22; t5 >= Math.max(0, e4.length - 65557); t5--) if (s4.getUint32(t5, true) === 101010256) {
             n3 = t5;
@@ -225,104 +225,104 @@
           }
           return t4;
         })(e3);
-        let t3 = M2.entries.get("mp3bgm/map.txt");
+        let t3 = T2.entries.get("mp3bgm/map.txt");
         if (!t3) return;
-        let s3 = new TextDecoder().decode(await me2(e3, t3));
+        let s3 = new TextDecoder().decode(await ge2(e3, t3));
         for (let e4 of s3.split(/\r?\n/)) {
           let t4 = e4.trim(), s4 = t4.indexOf("=");
           if (!t4 || t4.startsWith("#") || s4 < 0) continue;
           let n3 = parseInt(t4.slice(0, s4).trim(), 10);
-          if (n3 > 0) M2.map.set(n3, "mp3bgm/" + t4.slice(s4 + 1).trim());
+          if (n3 > 0) T2.map.set(n3, "mp3bgm/" + t4.slice(s4 + 1).trim());
         }
       } catch (e4) {
         console.warn("mp3bgm:", e4);
       }
     };
-    function be2() {
-      clearTimeout(M2.stopTimer), M2.stopTimer = void 0;
+    function fe2() {
+      clearTimeout(T2.stopTimer), T2.stopTimer = void 0;
       try {
-        M2.source?.stop();
+        T2.source?.stop();
       } catch {
       }
-      M2.source = void 0, M2.handle = -1, M2.path = "";
+      T2.source = void 0, T2.handle = -1, T2.path = "";
     }
-    let T2 = (e3, t3, s3, n3, i3) => {
-      let r3 = n3 && L2() ? M2.map.get(i3) : void 0;
+    let P2 = (e3, t3, s3, n3, i3) => {
+      let r3 = n3 && R2() ? T2.map.get(i3) : void 0;
       if (!r3) {
-        if (M2.stopTimer && performance.now() - M2.stopAt < 60) clearTimeout(M2.stopTimer), M2.stopTimer = void 0;
+        if (T2.stopTimer && performance.now() - T2.stopAt < 60) clearTimeout(T2.stopTimer), T2.stopTimer = void 0;
         return false;
       }
-      clearTimeout(M2.stopTimer), M2.stopTimer = void 0;
-      if (M2.path === r3 && M2.source) return M2.handle = s3, true;
-      be2(), M2.handle = s3, M2.path = r3;
-      if (!M2.gain || M2.gain.context !== e3) M2.gain = e3.createGain(), M2.gain.gain.value = P2, M2.gain.connect(t3);
+      clearTimeout(T2.stopTimer), T2.stopTimer = void 0;
+      if (T2.path === r3 && T2.source) return T2.handle = s3, true;
+      fe2(), T2.handle = s3, T2.path = r3;
+      if (!T2.gain || T2.gain.context !== e3) T2.gain = e3.createGain(), T2.gain.gain.value = N2, T2.gain.connect(t3);
       ((e4, t4) => {
-        let s4 = M2.decoded.get(t4);
+        let s4 = T2.decoded.get(t4);
         if (!s4) s4 = (async () => {
-          let s5 = M2.entries.get(t4);
-          if (!s5 || !M2.archive) return null;
-          let n4 = await me2(M2.archive, s5);
+          let s5 = T2.entries.get(t4);
+          if (!s5 || !T2.archive) return null;
+          let n4 = await ge2(T2.archive, s5);
           return e4.decodeAudioData(n4.buffer.slice(n4.byteOffset, n4.byteOffset + n4.byteLength));
-        })().catch((e5) => (console.warn("mp3bgm decode:", e5), null)), M2.decoded.set(t4, s4);
+        })().catch((e5) => (console.warn("mp3bgm decode:", e5), null)), T2.decoded.set(t4, s4);
         return s4;
       })(e3, r3).then((t4) => {
-        if (!t4 || M2.path !== r3 || M2.source) return;
+        if (!t4 || T2.path !== r3 || T2.source) return;
         let s4 = e3.createBufferSource();
-        s4.buffer = t4, s4.loop = true, s4.connect(M2.gain), s4.start(), M2.source = s4;
+        s4.buffer = t4, s4.loop = true, s4.connect(T2.gain), s4.start(), T2.source = s4;
       });
       return true;
-    }, ve2 = (e3) => e3 !== M2.handle || !M2.path ? false : (clearTimeout(M2.stopTimer), M2.stopAt = performance.now(), M2.stopTimer = setTimeout(be2, 250), true), R2 = () => be2(), P2 = 1, Ie2 = (e3) => {
-      P2 = e3;
-      if (M2.gain) M2.gain.gain.value = e3;
-    }, O2 = (e3, t3 = {}, ...s3) => {
+    }, ye2 = (e3) => e3 !== T2.handle || !T2.path ? false : (clearTimeout(T2.stopTimer), T2.stopAt = performance.now(), T2.stopTimer = setTimeout(fe2, 250), true), O2 = () => fe2(), N2 = 1, be2 = (e3) => {
+      N2 = e3;
+      if (T2.gain) T2.gain.gain.value = e3;
+    }, F2 = (e3, t3 = {}, ...s3) => {
       let n3 = document.createElement(e3), { cls: i3, ...r3 } = t3;
       if (i3) n3.className = i3;
       Object.assign(n3, r3);
       for (let e4 of s3) n3.append(e4);
       return n3;
-    }, Ce2 = (e3) => "0x" + e3.toString(16).toUpperCase(), ke2 = (e3) => `${e3}\uBC14\uC774\uD2B8`, we2 = (e3) => {
+    }, ve2 = (e3) => "0x" + e3.toString(16).toUpperCase(), Ie2 = (e3) => `${e3}\uBC14\uC774\uD2B8`, Ce2 = (e3) => {
       if (!(e3 = e3.trim().replace(/,/g, ""))) return;
       let t3 = e3.toLowerCase().startsWith("0x") ? parseInt(e3.slice(2), 16) : Number(e3);
       return Number.isFinite(t3) ? Math.trunc(t3) : void 0;
-    }, Ee2 = (e3) => {
-      let t3 = O2("div"), s3 = O2("div", { cls: "cdlg" }, t3), n3 = () => {
+    }, ke2 = (e3) => {
+      let t3 = F2("div"), s3 = F2("div", { cls: "cdlg" }, t3), n3 = () => {
         s3.remove(), e3?.();
       };
       s3.addEventListener("click", (e4) => {
         if (e4.target === s3) n3();
       }), document.body.append(s3);
       return { box: t3, close: n3 };
-    }, Be2 = "", Se2 = () => _e2(), _e2 = () => {
-      he2 = true;
-      let { box: e3, close: t3 } = Ee2(() => {
-        he2 = false;
-      }), s3 = O2("div", { cls: "st" }), n3 = O2("input", { type: "text", inputMode: "numeric", placeholder: "\uCC3E\uC744 \uAC12 (\uC608: 1500)", value: Be2 }), i3 = O2("button"), r3 = O2("button"), a3 = O2("div"), o3 = O2("div"), l3 = [i3, r3], c3 = (e4) => {
+    }, we2 = "", Ee2 = () => Be2(), Be2 = () => {
+      pe2 = true;
+      let { box: e3, close: t3 } = ke2(() => {
+        pe2 = false;
+      }), s3 = F2("div", { cls: "st" }), n3 = F2("input", { type: "text", inputMode: "numeric", placeholder: "\uCC3E\uC744 \uAC12 (\uC608: 1500)", value: we2 }), i3 = F2("button"), r3 = F2("button"), a3 = F2("div"), o3 = F2("div"), l3 = [i3, r3], c3 = (e4) => {
         for (let e5 of l3) e5.disabled = true;
         s3.textContent = "\uAC80\uC0C9 \uC911...", setTimeout(() => {
-          let t4 = Q2.count;
+          let t4 = D2.count;
           try {
             e4();
           } catch (e5) {
             console.warn(e5);
           }
           for (let e5 of l3) e5.disabled = false;
-          s3.textContent = "", h3(), s3.textContent += Q2.active ? `  (${t4 ? t4 + " \u2192 " : ""}${Q2.count}\uACF3)` : "";
+          s3.textContent = "", h3(), s3.textContent += D2.active ? `  (${t4 ? t4 + " \u2192 " : ""}${D2.count}\uACF3)` : "";
         }, 30);
       };
       i3.onclick = () => {
-        if (Q2.active) {
+        if (D2.active) {
           s3.textContent = "\uD06C\uAE30\uB97C \uBC14\uAFB8\uB824\uBA74 \uBA3C\uC800 [\uC0C8\uB85C \uC2DC\uC791]\uC744 \uB204\uB974\uC138\uC694";
           return;
         }
-        Q2.size = Q2.size === 4 ? 2 : Q2.size === 2 ? 1 : 4, h3();
+        D2.size = D2.size === 4 ? 2 : D2.size === 2 ? 1 : 4, h3();
       }, r3.onclick = () => {
-        let e4 = we2(n3.value);
+        let e4 = Ce2(n3.value);
         if (e4 === void 0) {
           s3.textContent = "\uC22B\uC790\uB97C \uC785\uB825\uD558\uC138\uC694";
           return;
         }
-        Be2 = n3.value, c3(() => Q2.active ? pe2("exact", e4) : ((e5) => {
-          let t4 = Q2.size, s4 = ue2(e5, t4), n4 = _2(), i4 = t4 === 4 ? new Int32Array(n4, 0, n4.byteLength >> 2) : t4 === 2 ? new Uint16Array(n4, 0, n4.byteLength >> 1) : new Uint8Array(n4), r4 = new Uint32Array(65536), a4 = new Int32Array(65536), o4 = 0, l4 = false, c4 = t4 === 4 ? 2 : +(t4 === 2);
+        we2 = n3.value, c3(() => D2.active ? M2("exact", e4) : ((e5) => {
+          let t4 = D2.size, s4 = ce2(e5, t4), n4 = Q2(), i4 = t4 === 4 ? new Int32Array(n4, 0, n4.byteLength >> 2) : t4 === 2 ? new Uint16Array(n4, 0, n4.byteLength >> 1) : new Uint8Array(n4), r4 = new Uint32Array(65536), a4 = new Int32Array(65536), o4 = 0, l4 = false, c4 = t4 === 4 ? 2 : +(t4 === 2);
           for (let e6 = 0; e6 < i4.length; e6++) if (i4[e6] === s4) {
             if (o4 === r4.length) {
               if (o4 >= 2e6) {
@@ -336,76 +336,76 @@
             }
             r4[o4] = e6 << c4, a4[o4] = s4, o4++;
           }
-          Object.assign(Q2, { active: true, truncated: l4, addr: r4, prev: a4, count: o4 });
+          Object.assign(D2, { active: true, truncated: l4, addr: r4, prev: a4, count: o4 });
         })(e4));
       };
       let u3 = (e4, t4) => {
-        let n4 = O2("button", { textContent: e4 });
+        let n4 = F2("button", { textContent: e4 });
         return n4.onclick = () => {
-          !Q2.active ? s3.textContent = "\uBA3C\uC800 \uAC12\uC73C\uB85C [\uAC80\uC0C9]\uD558\uC138\uC694" : c3(() => pe2(t4));
+          !D2.active ? s3.textContent = "\uBA3C\uC800 \uAC12\uC73C\uB85C [\uAC80\uC0C9]\uD558\uC138\uC694" : c3(() => M2(t4));
         }, l3.push(n4), n4;
-      }, p3 = O2("button", { textContent: "\uC0C8\uB85C \uC2DC\uC791" });
+      }, p3 = F2("button", { textContent: "\uC0C8\uB85C \uC2DC\uC791" });
       p3.onclick = () => {
-        Q2.active = false, Q2.count = 0, Q2.truncated = false, h3();
+        D2.active = false, D2.count = 0, D2.truncated = false, h3();
       };
       let d3 = (e4, t4, s4) => {
-        let n4 = Ee2(), i4 = le2(e4, t4), r4 = O2("input", { type: "text", inputMode: "numeric", value: String(s4?.frozen ? s4.value : i4) }), a4 = O2("input", { type: "text", placeholder: "\uC774\uB984 (\uC608: \uB3C8)", value: s4?.label ?? "" }), o4 = O2("input", { type: "checkbox", checked: s4?.frozen ?? false }), l4 = O2("button", { textContent: "\uC801\uC6A9" }), c4 = O2("button", { textContent: "\uCDE8\uC18C" }), u4 = O2("button", { textContent: "\uBAA9\uB85D\uC5D0\uC11C \uC0AD\uC81C" });
+        let n4 = ke2(), i4 = oe2(e4, t4), r4 = F2("input", { type: "text", inputMode: "numeric", value: String(s4?.frozen ? s4.value : i4) }), a4 = F2("input", { type: "text", placeholder: "\uC774\uB984 (\uC608: \uB3C8)", value: s4?.label ?? "" }), o4 = F2("input", { type: "checkbox", checked: s4?.frozen ?? false }), l4 = F2("button", { textContent: "\uC801\uC6A9" }), c4 = F2("button", { textContent: "\uCDE8\uC18C" }), u4 = F2("button", { textContent: "\uBAA9\uB85D\uC5D0\uC11C \uC0AD\uC81C" });
         l4.onclick = () => {
-          let i5 = we2(r4.value);
+          let i5 = Ce2(r4.value);
           if (i5 === void 0) return;
-          ce2(e4, t4, i5);
+          le2(e4, t4, i5);
           let l5 = s4 ?? { addr: e4, size: t4, value: i5, frozen: false, label: "" };
           l5.value = i5, l5.label = a4.value.trim(), l5.frozen = o4.checked;
-          if (!s4) D2.push(l5);
+          if (!s4) L2.push(l5);
           n4.close(), h3();
         }, c4.onclick = n4.close, u4.onclick = () => {
-          let e5 = D2.indexOf(s4);
-          if (e5 >= 0) D2.splice(e5, 1);
+          let e5 = L2.indexOf(s4);
+          if (e5 >= 0) L2.splice(e5, 1);
           n4.close(), h3();
-        }, n4.box.append(O2("h2", { textContent: "\uAC12 \uBC14\uAFB8\uAE30" }), O2("div", { cls: "small", textContent: `${Ce2(e4)} \xB7 ${ke2(t4)} \xB7 \uC9C0\uAE08 \uAC12 ${i4}` }), r4, a4, O2("label", {}, o4, "\uAC12 \uACE0\uC815 (\uAC8C\uC784\uC774 \uBC14\uAFD4\uB3C4 \uACC4\uC18D \uC774 \uAC12\uC73C\uB85C)"), O2("div", { cls: "row" }, l4, c4), ...s4 ? [u4] : []);
+        }, n4.box.append(F2("h2", { textContent: "\uAC12 \uBC14\uAFB8\uAE30" }), F2("div", { cls: "small", textContent: `${ve2(e4)} \xB7 ${Ie2(t4)} \xB7 \uC9C0\uAE08 \uAC12 ${i4}` }), r4, a4, F2("label", {}, o4, "\uAC12 \uACE0\uC815 (\uAC8C\uC784\uC774 \uBC14\uAFD4\uB3C4 \uACC4\uC18D \uC774 \uAC12\uC73C\uB85C)"), F2("div", { cls: "row" }, l4, c4), ...s4 ? [u4] : []);
       }, h3 = () => {
-        i3.textContent = "\uD06C\uAE30: " + ke2(Q2.size), r3.textContent = Q2.active ? "\uC774 \uAC12\uC73C\uB85C \uB2E4\uC2DC \uAC80\uC0C9" : "\uAC80\uC0C9";
-        if (!s3.textContent || !s3.textContent.startsWith("\uAC80\uC0C9 \uC911")) s3.textContent = Q2.active ? `\uD6C4\uBCF4 ${Q2.count}\uACF3 \xB7 ${ke2(Q2.size)}${Q2.truncated ? " (\uB108\uBB34 \uB9CE\uC544 2000000\uACF3\uC5D0\uC11C \uBA48\uCDA4)" : ""}` : "\uAC12\uC744 \uB123\uACE0 [\uAC80\uC0C9]\uC744 \uB204\uB974\uC138\uC694";
+        i3.textContent = "\uD06C\uAE30: " + Ie2(D2.size), r3.textContent = D2.active ? "\uC774 \uAC12\uC73C\uB85C \uB2E4\uC2DC \uAC80\uC0C9" : "\uAC80\uC0C9";
+        if (!s3.textContent || !s3.textContent.startsWith("\uAC80\uC0C9 \uC911")) s3.textContent = D2.active ? `\uD6C4\uBCF4 ${D2.count}\uACF3 \xB7 ${Ie2(D2.size)}${D2.truncated ? " (\uB108\uBB34 \uB9CE\uC544 2000000\uACF3\uC5D0\uC11C \uBA48\uCDA4)" : ""}` : "\uAC12\uC744 \uB123\uACE0 [\uAC80\uC0C9]\uC744 \uB204\uB974\uC138\uC694";
         a3.replaceChildren();
-        let e4 = Math.min(Q2.count, 100);
+        let e4 = Math.min(D2.count, 100);
         for (let t4 = 0; t4 < e4; t4++) {
-          let e5 = Q2.addr[t4], s4 = O2("div", { cls: "hit", textContent: `${Ce2(e5)}   =  ${le2(e5, Q2.size)}` });
-          s4.onclick = () => d3(e5, Q2.size, D2.find((t5) => t5.addr === e5 && t5.size === Q2.size)), a3.append(s4);
+          let e5 = D2.addr[t4], s4 = F2("div", { cls: "hit", textContent: `${ve2(e5)}   =  ${oe2(e5, D2.size)}` });
+          s4.onclick = () => d3(e5, D2.size, L2.find((t5) => t5.addr === e5 && t5.size === D2.size)), a3.append(s4);
         }
-        if (Q2.count > e4) a3.append(O2("div", { cls: "small", textContent: `\u2026 \uC678 ${Q2.count - e4}\uACF3 (\uAC12\uC744 \uBC14\uAFD4 \uAC00\uBA70 \uB354 \uC904\uC774\uC138\uC694)` }));
-        if (Q2.active && Q2.count > 1 && Q2.count <= 200) {
-          let e5 = O2("button", { textContent: `\uD6C4\uBCF4 ${Q2.count}\uACF3 \uBAA8\uB450 \uAC19\uC740 \uAC12\uC73C\uB85C \uBC14\uAFB8\uAE30` });
+        if (D2.count > e4) a3.append(F2("div", { cls: "small", textContent: `\u2026 \uC678 ${D2.count - e4}\uACF3 (\uAC12\uC744 \uBC14\uAFD4 \uAC00\uBA70 \uB354 \uC904\uC774\uC138\uC694)` }));
+        if (D2.active && D2.count > 1 && D2.count <= 200) {
+          let e5 = F2("button", { textContent: `\uD6C4\uBCF4 ${D2.count}\uACF3 \uBAA8\uB450 \uAC19\uC740 \uAC12\uC73C\uB85C \uBC14\uAFB8\uAE30` });
           e5.onclick = () => {
-            let e6 = Ee2(), t4 = O2("input", { type: "text", inputMode: "numeric", placeholder: "\uC0C8 \uAC12" }), s4 = O2("button", { textContent: "\uBC14\uAFB8\uAE30" });
+            let e6 = ke2(), t4 = F2("input", { type: "text", inputMode: "numeric", placeholder: "\uC0C8 \uAC12" }), s4 = F2("button", { textContent: "\uBC14\uAFB8\uAE30" });
             s4.onclick = () => {
-              let s5 = we2(t4.value);
-              if (s5 !== void 0) for (let e7 = 0; e7 < Q2.count; e7++) ce2(Q2.addr[e7], Q2.size, s5);
+              let s5 = Ce2(t4.value);
+              if (s5 !== void 0) for (let e7 = 0; e7 < D2.count; e7++) le2(D2.addr[e7], D2.size, s5);
               e6.close(), h3();
             };
-            let n4 = O2("button", { textContent: "\uCDE8\uC18C" });
-            n4.onclick = e6.close, e6.box.append(O2("h2", { textContent: "\uBAA8\uB450 \uBC14\uAFB8\uAE30" }), O2("div", { cls: "small", textContent: "\uC5C9\uB6B1\uD55C \uACF3\uAE4C\uC9C0 \uBC14\uB00C\uBA74 \uAC8C\uC784\uC774 \uBA48\uCD9C \uC218 \uC788\uC5B4\uC694." }), t4, O2("div", { cls: "row" }, s4, n4));
+            let n4 = F2("button", { textContent: "\uCDE8\uC18C" });
+            n4.onclick = e6.close, e6.box.append(F2("h2", { textContent: "\uBAA8\uB450 \uBC14\uAFB8\uAE30" }), F2("div", { cls: "small", textContent: "\uC5C9\uB6B1\uD55C \uACF3\uAE4C\uC9C0 \uBC14\uB00C\uBA74 \uAC8C\uC784\uC774 \uBA48\uCD9C \uC218 \uC788\uC5B4\uC694." }), t4, F2("div", { cls: "row" }, s4, n4));
           }, a3.append(e5);
         }
         o3.replaceChildren();
-        if (!D2.length) o3.append(O2("div", { cls: "small", textContent: "(\uC5C6\uC74C) \uD6C4\uBCF4\uB97C \uB20C\uB7EC \uC800\uC7A5\uD558\uAC70\uB098 \uACE0\uC815\uD558\uC138\uC694" }));
-        for (let e5 of D2) {
-          let t4 = O2("input", { type: "checkbox", checked: e5.frozen });
+        if (!L2.length) o3.append(F2("div", { cls: "small", textContent: "(\uC5C6\uC74C) \uD6C4\uBCF4\uB97C \uB20C\uB7EC \uC800\uC7A5\uD558\uAC70\uB098 \uACE0\uC815\uD558\uC138\uC694" }));
+        for (let e5 of L2) {
+          let t4 = F2("input", { type: "checkbox", checked: e5.frozen });
           t4.onchange = () => {
-            if (t4.checked && !e5.frozen) e5.value = le2(e5.addr, e5.size);
+            if (t4.checked && !e5.frozen) e5.value = oe2(e5.addr, e5.size);
             e5.frozen = t4.checked;
           };
-          let s4 = O2("div", { cls: "hit", textContent: `${e5.label ? e5.label + "  " : ""}${Ce2(e5.addr)} = ${le2(e5.addr, e5.size)} (${ke2(e5.size)})` });
+          let s4 = F2("div", { cls: "hit", textContent: `${e5.label ? e5.label + "  " : ""}${ve2(e5.addr)} = ${oe2(e5.addr, e5.size)} (${Ie2(e5.size)})` });
           s4.onclick = () => d3(e5.addr, e5.size, e5);
-          let n4 = O2("label", {}, t4, "\uACE0\uC815");
-          n4.style.flex = "none", o3.append(O2("div", { cls: "row" }, s4, n4));
+          let n4 = F2("label", {}, t4, "\uACE0\uC815");
+          n4.style.flex = "none", o3.append(F2("div", { cls: "row" }, s4, n4));
         }
-      }, g3 = O2("button", { textContent: "\uB2EB\uAE30" });
+      }, g3 = F2("button", { textContent: "\uB2EB\uAE30" });
       g3.onclick = t3;
-      let A3 = O2("button", { textContent: "\uAC12 \uC0C8\uB85C\uACE0\uCE68" });
-      A3.onclick = h3, e3.append(O2("h2", { textContent: "\uCE58\uD2B8 (\uBA54\uBAA8\uB9AC \uAC80\uC0C9)" }), s3, O2("div", { cls: "row" }, n3, i3), O2("div", { cls: "row" }, r3, p3), O2("div", { cls: "row" }, u3("\uCEE4\uC9D0", "inc"), u3("\uC791\uC544\uC9D0", "dec"), u3("\uBC14\uB01C", "changed"), u3("\uADF8\uB300\uB85C", "same")), O2("div", { cls: "small", textContent: "\uC0AC\uC6A9\uBC95: \uAC8C\uC784 \uC18D \uC22B\uC790(\uB3C8, \uCCB4\uB825 \uB4F1)\uB97C \uB123\uACE0 [\uAC80\uC0C9] \u2192 \uB2EB\uACE0 \uAC8C\uC784\uC5D0\uC11C \uADF8 \uC22B\uC790\uB97C \uBC14\uAFBC \uB4A4 \uB2E4\uC2DC \uC5F4\uC5B4 \uC0C8 \uC22B\uC790\uB85C [\uAC80\uC0C9]. \uD6C4\uBCF4\uAC00 \uBA87 \uAC1C\uB85C \uC904\uBA74 \uB20C\uB7EC\uC11C \uAC12\uC744 \uBC14\uAFB8\uAC70\uB098 \uACE0\uC815\uD558\uC138\uC694. \uC548 \uCC3E\uC544\uC9C0\uBA74 \uD06C\uAE30\uB97C \uBC14\uAFD4 \uC0C8\uB85C \uC2DC\uC791\uD574 \uBCF4\uC138\uC694." }), O2("h2", { textContent: "\uD6C4\uBCF4" }), a3, O2("h2", { textContent: "\uC800\uC7A5\uD55C \uC8FC\uC18C" }), o3, O2("div", { cls: "row" }, A3, g3)), h3();
-    }, N2 = () => [], Qe = (e3) => {
-      N2 = e3;
-    }, xe = (e3) => {
+      let A3 = F2("button", { textContent: "\uAC12 \uC0C8\uB85C\uACE0\uCE68" });
+      A3.onclick = h3, e3.append(F2("h2", { textContent: "\uCE58\uD2B8 (\uBA54\uBAA8\uB9AC \uAC80\uC0C9)" }), s3, F2("div", { cls: "row" }, n3, i3), F2("div", { cls: "row" }, r3, p3), F2("div", { cls: "row" }, u3("\uCEE4\uC9D0", "inc"), u3("\uC791\uC544\uC9D0", "dec"), u3("\uBC14\uB01C", "changed"), u3("\uADF8\uB300\uB85C", "same")), F2("div", { cls: "small", textContent: "\uC0AC\uC6A9\uBC95: \uAC8C\uC784 \uC18D \uC22B\uC790(\uB3C8, \uCCB4\uB825 \uB4F1)\uB97C \uB123\uACE0 [\uAC80\uC0C9] \u2192 \uB2EB\uACE0 \uAC8C\uC784\uC5D0\uC11C \uADF8 \uC22B\uC790\uB97C \uBC14\uAFBC \uB4A4 \uB2E4\uC2DC \uC5F4\uC5B4 \uC0C8 \uC22B\uC790\uB85C [\uAC80\uC0C9]. \uD6C4\uBCF4\uAC00 \uBA87 \uAC1C\uB85C \uC904\uBA74 \uB20C\uB7EC\uC11C \uAC12\uC744 \uBC14\uAFB8\uAC70\uB098 \uACE0\uC815\uD558\uC138\uC694. \uC548 \uCC3E\uC544\uC9C0\uBA74 \uD06C\uAE30\uB97C \uBC14\uAFD4 \uC0C8\uB85C \uC2DC\uC791\uD574 \uBCF4\uC138\uC694." }), F2("h2", { textContent: "\uD6C4\uBCF4" }), a3, F2("h2", { textContent: "\uC800\uC7A5\uD55C \uC8FC\uC18C" }), o3, F2("div", { cls: "row" }, A3, g3)), h3();
+    }, q2 = () => [], Se = (e3) => {
+      q2 = e3;
+    }, _e = (e3) => {
       let t3 = 8, s3 = Math.round(innerHeight * 0.3);
       try {
         let e4 = JSON.parse(localStorage.getItem("cheat_cpos") ?? "null");
@@ -413,10 +413,10 @@
       } catch {
       }
       e3.style.left = Math.max(0, Math.min(innerWidth - 46, t3)) + "px", e3.style.top = Math.max(0, Math.min(innerHeight - 46, s3)) + "px";
-    }, De2, Me2 = (e3) => {
-      if (!De2) {
-        document.head.append(O2("style", { textContent: "\n#cbtn{position:fixed;z-index:50;width:46px;height:46px;border-radius:50%;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.5);\n color:#fff;font:700 20px system-ui;display:flex;align-items:center;justify-content:center;touch-action:none;user-select:none;-webkit-user-select:none;opacity:.8}\n.cdlg{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px}\n.cdlg>div{background:#1c1f26;color:#eef;border-radius:14px;max-width:480px;width:100%;max-height:90vh;overflow:auto;padding:16px;font:15px/1.45 system-ui}\n.cdlg h2{margin:0 0 10px;font-size:18px}.cdlg button{font:15px system-ui;min-height:44px;border-radius:10px;border:1px solid #3a4050;background:#2a2f3a;color:#eef;padding:6px 10px;margin:3px 0}\n.cdlg button:disabled{opacity:.45}.cdlg .row{display:flex;gap:6px}.cdlg .row>*{flex:1}.cdlg input{font:16px system-ui;min-height:44px;border-radius:10px;border:1px solid #3a4050;background:#11131a;color:#fff;padding:6px 10px;width:100%}\n.cdlg .menu button{display:block;width:100%;text-align:left}.cdlg .hit{font:14px ui-monospace,monospace;padding:10px 6px;border-bottom:1px solid #2c313c;cursor:pointer}\n.cdlg .small{font-size:12.5px;color:#aab}.cdlg .st{font-weight:600;margin-bottom:8px}.cdlg label{display:flex;gap:8px;align-items:center;margin:8px 0}\n.cdlg input[type=checkbox]{width:22px;height:22px;min-height:0}" }));
-        let e4 = O2("div", { id: "cbtn", textContent: "C" });
+    }, Qe2, xe2 = (e3) => {
+      if (!Qe2) {
+        document.head.append(F2("style", { textContent: "\n#cbtn{position:fixed;z-index:50;width:46px;height:46px;border-radius:50%;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.5);\n color:#fff;font:700 20px system-ui;display:flex;align-items:center;justify-content:center;touch-action:none;user-select:none;-webkit-user-select:none;opacity:.8}\n.cdlg{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px}\n.cdlg>div{background:#1c1f26;color:#eef;border-radius:14px;max-width:480px;width:100%;max-height:90vh;overflow:auto;padding:16px;font:15px/1.45 system-ui}\n.cdlg h2{margin:0 0 10px;font-size:18px}.cdlg button{font:15px system-ui;min-height:44px;border-radius:10px;border:1px solid #3a4050;background:#2a2f3a;color:#eef;padding:6px 10px;margin:3px 0}\n.cdlg button:disabled{opacity:.45}.cdlg .row{display:flex;gap:6px}.cdlg .row>*{flex:1}.cdlg input{font:16px system-ui;min-height:44px;border-radius:10px;border:1px solid #3a4050;background:#11131a;color:#fff;padding:6px 10px;width:100%}\n.cdlg .menu button{display:block;width:100%;text-align:left}.cdlg .hit{font:14px ui-monospace,monospace;padding:10px 6px;border-bottom:1px solid #2c313c;cursor:pointer}\n.cdlg .small{font-size:12.5px;color:#aab}.cdlg .st{font-weight:600;margin-bottom:8px}.cdlg label{display:flex;gap:8px;align-items:center;margin:8px 0}\n.cdlg input[type=checkbox]{width:22px;height:22px;min-height:0}" }));
+        let e4 = F2("div", { id: "cbtn", textContent: "C" });
         e4.setAttribute("role", "button"), e4.setAttribute("aria-label", "C \uBA54\uB274");
         let t3 = 0, s3 = 0, n3 = 0, i3 = 0, r3 = false, a3 = -1;
         e4.addEventListener("pointerdown", (o4) => {
@@ -435,62 +435,62 @@
             } catch {
             }
             else if (t4.type === "pointerup") ((e5) => {
-              he2 = true;
-              let { box: t5, close: s4 } = Ee2(() => {
-                he2 = false;
-              }), n4 = O2("div", { cls: "menu" }), i4 = (e6, t6) => {
-                let i5 = O2("button", { textContent: e6 });
+              pe2 = true;
+              let { box: t5, close: s4 } = ke2(() => {
+                pe2 = false;
+              }), n4 = F2("div", { cls: "menu" }), i4 = (e6, t6) => {
+                let i5 = F2("button", { textContent: e6 });
                 i5.onclick = () => {
                   s4(), t6();
                 }, n4.append(i5);
               };
-              i4("\uCE58\uD2B8 \uBA54\uB274", _e2);
-              for (let e6 of N2()) i4(e6.label, e6.action);
-              i4(`\uBC30\uACBD\uC74C MP3 \uAD50\uCCB4: ${L2() ? "\uCF1C\uC9D0" : "\uAEBC\uC9D0"}${ye2() ? "" : " (\uC774 \uAC8C\uC784\uC740 mp3bgm \uC5C6\uC74C)"}`, () => {
+              i4("\uCE58\uD2B8 \uBA54\uB274", Be2);
+              for (let e6 of q2()) i4(e6.label, e6.action);
+              i4(`\uBC30\uACBD\uC74C MP3 \uAD50\uCCB4: ${R2() ? "\uCF1C\uC9D0" : "\uAEBC\uC9D0"}${me2() ? "" : " (\uC774 \uAC8C\uC784\uC740 mp3bgm \uC5C6\uC74C)"}`, () => {
                 try {
-                  localStorage.setItem("cheat_bgm", L2() ? "0" : "1");
+                  localStorage.setItem("cheat_bgm", R2() ? "0" : "1");
                 } catch {
                 }
-                if (!L2()) be2();
+                if (!R2()) fe2();
               }), i4("C \uBC84\uD2BC \uC704\uCE58 \uCD08\uAE30\uD654", () => {
                 try {
                   localStorage.removeItem("cheat_cpos");
                 } catch {
                 }
-                xe(e5);
-              }), t5.append(O2("h2", { textContent: "C \uBA54\uB274" }), n4);
+                _e(e5);
+              }), t5.append(F2("h2", { textContent: "C \uBA54\uB274" }), n4);
             })(e4);
           }
         };
-        e4.addEventListener("pointerup", o3), e4.addEventListener("pointercancel", o3), addEventListener("resize", () => xe(e4)), document.body.append(e4), De2 = e4, xe(e4);
+        e4.addEventListener("pointerup", o3), e4.addEventListener("pointercancel", o3), addEventListener("resize", () => _e(e4)), document.body.append(e4), Qe2 = e4, _e(e4);
       }
-      De2.hidden = !e3;
-    }, Le2 = /* @__PURE__ */ new Set(["wie_app_library", "wie_arm_aot"]), Te2 = (e3) => {
+      Qe2.hidden = !e3;
+    }, De2 = /* @__PURE__ */ new Set(["wie_app_library", "wie_arm_aot"]), Me2 = (e3) => {
       let t3 = "";
       for (let s3 = 0; s3 < e3.length; s3 += 32768) t3 += String.fromCharCode(...e3.subarray(s3, s3 + 32768));
       return btoa(t3);
-    }, F2 = (e3) => Uint8Array.from(atob(e3), (e4) => e4.charCodeAt(0)), q2 = (e3) => e3 instanceof ArrayBuffer ? { $ab: Te2(new Uint8Array(e3)) } : ArrayBuffer.isView(e3) ? { $u8: Te2(new Uint8Array(e3.buffer, e3.byteOffset, e3.byteLength)) } : Array.isArray(e3) ? e3.map(q2) : e3 && "object" == typeof e3 ? Object.fromEntries(Object.entries(e3).map(([e4, t3]) => [e4, q2(t3)])) : e3, G2 = (e3) => Array.isArray(e3) ? e3.map(G2) : e3 && "object" == typeof e3 ? "string" == typeof e3.$ab ? F2(e3.$ab).buffer : "string" == typeof e3.$u8 ? F2(e3.$u8) : Object.fromEntries(Object.entries(e3).map(([e4, t3]) => [e4, G2(t3)])) : e3, Re2 = (e3) => new Promise((t3, s3) => {
+    }, G2 = (e3) => Uint8Array.from(atob(e3), (e4) => e4.charCodeAt(0)), U2 = (e3) => e3 instanceof ArrayBuffer ? { $ab: Me2(new Uint8Array(e3)) } : ArrayBuffer.isView(e3) ? { $u8: Me2(new Uint8Array(e3.buffer, e3.byteOffset, e3.byteLength)) } : Array.isArray(e3) ? e3.map(U2) : e3 && "object" == typeof e3 ? Object.fromEntries(Object.entries(e3).map(([e4, t3]) => [e4, U2(t3)])) : e3, K2 = (e3) => Array.isArray(e3) ? e3.map(K2) : e3 && "object" == typeof e3 ? "string" == typeof e3.$ab ? G2(e3.$ab).buffer : "string" == typeof e3.$u8 ? G2(e3.$u8) : Object.fromEntries(Object.entries(e3).map(([e4, t3]) => [e4, K2(t3)])) : e3, Le2 = (e3) => new Promise((t3, s3) => {
       e3.onsuccess = () => t3(e3.result), e3.onerror = () => s3(e3.error);
-    }), Pe2 = (e3, t3, s3 = []) => new Promise((n3, i3) => {
+    }), Te2 = (e3, t3, s3 = []) => new Promise((n3, i3) => {
       let r3 = t3 ? indexedDB.open(e3, t3) : indexedDB.open(e3);
       r3.onupgradeneeded = () => {
         for (let e4 of s3) if (!r3.result.objectStoreNames.contains(e4)) r3.result.createObjectStore(e4);
       }, r3.onsuccess = () => n3(r3.result), r3.onerror = () => i3(r3.error);
-    }), Oe2 = () => {
-      let { box: e3, close: t3 } = Ee2(), s3 = O2("textarea", { rows: 6, placeholder: "\uBC31\uC5C5 \uAE00\uC790\uAC00 \uC5EC\uAE30 \uB098\uC640\uC694 / \uBCF5\uC6D0\uD560 \uBC31\uC5C5\uC744 \uBD99\uC5EC\uB123\uC73C\uC138\uC694" });
+    }), Re2 = () => {
+      let { box: e3, close: t3 } = ke2(), s3 = F2("textarea", { rows: 6, placeholder: "\uBC31\uC5C5 \uAE00\uC790\uAC00 \uC5EC\uAE30 \uB098\uC640\uC694 / \uBCF5\uC6D0\uD560 \uBC31\uC5C5\uC744 \uBD99\uC5EC\uB123\uC73C\uC138\uC694" });
       s3.style.cssText = "width:100%;font:12px ui-monospace,monospace;background:#11131a;color:#fff;border-radius:10px;border:1px solid #3a4050";
-      let n3 = O2("div", { cls: "small" }), i3 = O2("button", { textContent: "\uBC31\uC5C5 \uB9CC\uB4E4\uAE30" }), r3 = O2("button", { textContent: "\uBCF5\uC0AC" }), a3 = O2("input", { type: "file", accept: ".txt,text/plain" }), o3 = O2("button", { textContent: "\uBD99\uC5EC\uB123\uC740 \uBC31\uC5C5\uC73C\uB85C \uBCF5\uC6D0" }), l3 = O2("button", { textContent: "\uB2EB\uAE30" });
+      let n3 = F2("div", { cls: "small" }), i3 = F2("button", { textContent: "\uBC31\uC5C5 \uB9CC\uB4E4\uAE30" }), r3 = F2("button", { textContent: "\uBCF5\uC0AC" }), a3 = F2("input", { type: "file", accept: ".txt,text/plain" }), o3 = F2("button", { textContent: "\uBD99\uC5EC\uB123\uC740 \uBC31\uC5C5\uC73C\uB85C \uBCF5\uC6D0" }), l3 = F2("button", { textContent: "\uB2EB\uAE30" });
       i3.onclick = async () => {
         n3.textContent = "\uB9CC\uB4DC\uB294 \uC911...";
         try {
           s3.value = await (async () => {
             let e4 = {};
             for (let t4 of await indexedDB.databases()) {
-              if (!t4.name || Le2.has(t4.name) || !t4.name.startsWith("wie_")) continue;
-              let s4 = await Pe2(t4.name), n4 = {};
+              if (!t4.name || De2.has(t4.name) || !t4.name.startsWith("wie_")) continue;
+              let s4 = await Te2(t4.name), n4 = {};
               for (let e5 of Array.from(s4.objectStoreNames)) {
-                let t5 = s4.transaction(e5, "readonly").objectStore(e5), i4 = await Re2(t5.getAllKeys()), r4 = await Re2(s4.transaction(e5, "readonly").objectStore(e5).getAll());
-                n4[e5] = i4.map((e6, t6) => [q2(e6), q2(r4[t6])]);
+                let t5 = s4.transaction(e5, "readonly").objectStore(e5), i4 = await Le2(t5.getAllKeys()), r4 = await Le2(s4.transaction(e5, "readonly").objectStore(e5).getAll());
+                n4[e5] = i4.map((e6, t6) => [U2(e6), U2(r4[t6])]);
               }
               e4[t4.name] = { version: s4.version, stores: n4 }, s4.close();
             }
@@ -515,14 +515,14 @@
             if (!(e5 = e5.trim()).startsWith("WIESAVE1:")) throw Error("\uBC31\uC5C5 \uD615\uC2DD\uC774 \uC544\uB2C8\uC5D0\uC694");
             let t4 = JSON.parse(e5.slice(9)), s4 = 0;
             for (let [e6, n4] of Object.entries(t4)) {
-              let t5 = await Pe2(e6);
+              let t5 = await Te2(e6);
               if (Object.keys(n4.stores).filter((e7) => !t5.objectStoreNames.contains(e7)).length) {
                 let s5 = Math.max(t5.version + 1, n4.version);
-                t5.close(), t5 = await Pe2(e6, s5, Object.keys(n4.stores));
+                t5.close(), t5 = await Te2(e6, s5, Object.keys(n4.stores));
               }
               for (let [e7, i4] of Object.entries(n4.stores)) {
                 let n5 = t5.transaction(e7, "readwrite"), r4 = n5.objectStore(e7);
-                for (let [e8, t6] of i4) r4.put(G2(t6), G2(e8)), s4++;
+                for (let [e8, t6] of i4) r4.put(K2(t6), K2(e8)), s4++;
                 await new Promise((e8, t6) => {
                   n5.oncomplete = () => e8(), n5.onerror = () => t6(n5.error);
                 });
@@ -535,7 +535,7 @@
         } catch (e4) {
           n3.textContent = "\uC2E4\uD328: " + e4;
         }
-      }, l3.onclick = t3, e3.append(O2("h2", { textContent: "\uC138\uC774\uBE0C \uBC31\uC5C5 / \uBCF5\uC6D0" }), O2("div", { cls: "small", textContent: "\uC774 \uBE0C\uB77C\uC6B0\uC800\uC5D0 \uC800\uC7A5\uB41C \uBAA8\uB4E0 \uAC8C\uC784\uC758 \uC138\uC774\uBE0C\uB97C \uAE00\uC790\uB85C \uBC14\uAFD4 \uBCF4\uAD00\uD558\uAC70\uB098, \uADF8 \uAE00\uC790\uB85C \uB418\uB3CC\uB824\uC694. \uD30C\uC77C(.txt)\uC5D0\uC11C \uBD88\uB7EC\uC62C \uC218\uB3C4 \uC788\uC5B4\uC694." }), O2("div", { cls: "row" }, i3, r3), s3, a3, o3, n3, l3);
+      }, l3.onclick = t3, e3.append(F2("h2", { textContent: "\uC138\uC774\uBE0C \uBC31\uC5C5 / \uBCF5\uC6D0" }), F2("div", { cls: "small", textContent: "\uC774 \uBE0C\uB77C\uC6B0\uC800\uC5D0 \uC800\uC7A5\uB41C \uBAA8\uB4E0 \uAC8C\uC784\uC758 \uC138\uC774\uBE0C\uB97C \uAE00\uC790\uB85C \uBC14\uAFD4 \uBCF4\uAD00\uD558\uAC70\uB098, \uADF8 \uAE00\uC790\uB85C \uB418\uB3CC\uB824\uC694. \uD30C\uC77C(.txt)\uC5D0\uC11C \uBD88\uB7EC\uC62C \uC218\uB3C4 \uC788\uC5B4\uC694." }), F2("div", { cls: "row" }, i3, r3), s3, a3, o3, n3, l3);
     };
   }, 870(e2, t2, s2) {
     let n2 = { language: "system", midiVolume: 0.5, pcmVolume: 0.5, helpDismissed: false, welcomeSeen: false }, i2 = { get(e3) {
@@ -921,14 +921,14 @@
       }(n3);
       return r3 || !t3 ? i3 : m2(n3);
     }
-    function re2(e3, t3 = 1 / 0) {
+    function _2(e3, t3 = 1 / 0) {
       let s3 = e3.slice(0, t3), n3 = y2(s3);
       if (ie2(n3) === s3) return n3;
-      let i3 = ae2(e3), r3 = Math.min(i3.length, t3);
+      let i3 = re2(e3), r3 = Math.min(i3.length, t3);
       while ((i3[r3] & 192) == 128) r3--;
       return i3.subarray(0, r3);
     }
-    function ae2(e3) {
+    function re2(e3) {
       let t3 = Array();
       for (let s3 of e3) {
         let e4 = s3.codePointAt(0);
@@ -937,10 +937,10 @@
       }
       return new Uint8Array(t3);
     }
-    function oe2(e3, t3) {
+    function ae2(e3, t3) {
       return { ...t3, ...e3 };
     }
-    var _2 = class e3 {
+    var Q2 = class e3 {
       header;
       size;
       data;
@@ -999,11 +999,11 @@
         return e4.find((e5) => e5.header !== "LIST" ? false : (e5.data.currentIndex = 4, m2(e5.data, 4) === t3));
       }
     };
-    let le2 = null, ce2 = 65534;
-    function ue2(e3) {
+    let oe2 = null, le2 = 65534;
+    function ce2(e3) {
       return m2(e3, 4) === "RIFF" && m2(e3, 4, 8) === "WAVE";
     }
-    function Q2(e3, t3) {
+    function D2(e3, t3) {
       let s3 = (t4) => /^(?=.{4}$)[\dA-Za-z]+ *$/.test(m2(e3, 4, t4)), n3 = (t4) => t4 + 8 + c2(e3, 4, t4 + 4) <= e3.length, i3 = Array();
       while (t3 + 8 <= e3.length) {
         if (e3[t3] === 0) {
@@ -1022,21 +1022,21 @@
       }
       return i3;
     }
-    function pe2(e3) {
+    function M2(e3) {
       let t3 = e3.find((e4) => e4.id === "fmt ")?.data, s3 = e3.find((e4) => e4.id === "data")?.data, n3 = (e4) => ({ kind: "damaged", sampleRate: t3 && t3.length >= 8 ? c2(t3, 4, 4) : void 0, error: e4 });
       if (!t3 || t3.length < 16 || !s3) return n3("The WAVE file has no complete fmt or data chunk.");
       let i3 = c2(t3, 2, 2);
       if (i3 === 0) return n3("The WAVE file has no channels.");
       let r3 = c2(t3, 2);
-      if (r3 === ce2) {
+      if (r3 === le2) {
         if (t3.length < 26) return n3("The WAVE file has an incomplete WAVE_FORMAT_EXTENSIBLE fmt chunk.");
         let e4 = new Uint8Array((r3 = c2(t3, 2, 24)) === 1 ? 16 : 18);
         e4.set(t3.subarray(0, 16)), e4.set([r3 & 255, r3 >> 8]), t3 = e4;
       }
       let a3 = c2(t3, 2, 14);
-      return { kind: "wav", tag: r3, channels: i3, sampleRate: c2(t3, 4, 4), bits: a3, blockAlign: c2(t3, 2, 12), format: Object.keys(le2).find((e4) => le2[e4] === r3 && k2[e4] * 8 === a3), fmt: t3, fact: e3.find((e4) => e4.id === "fact")?.data, data: s3 };
+      return { kind: "wav", tag: r3, channels: i3, sampleRate: c2(t3, 4, 4), bits: a3, blockAlign: c2(t3, 2, 12), format: Object.keys(oe2).find((e4) => oe2[e4] === r3 && k2[e4] * 8 === a3), fmt: t3, fact: e3.find((e4) => e4.id === "fact")?.data, data: s3 };
     }
-    function D2(e3, t3, s3) {
+    function L2(e3, t3, s3) {
       if (e3 === 2) {
         let e4 = s3 - 7 * t3;
         return e4 < 0 ? 0 : 2 + Math.floor(e4 * 2 / t3);
@@ -1044,39 +1044,39 @@
       let n3 = s3 - 4 * t3;
       return n3 < 0 ? 0 : 1 + Math.floor(n3 / (4 * t3)) * 8;
     }
-    function de2(e3) {
+    function ue2(e3) {
       let { format: t3, channels: s3, data: n3, tag: i3, bits: r3, blockAlign: a3, fact: o3 } = e3;
       if (t3) return Math.floor(n3.length / (k2[t3] * s3));
-      let l3 = o3 && o3.length >= 4 ? c2(o3, 4) : void 0, u3 = i3 === 2 || i3 === 17 && r3 === 4 ? D2(i3, s3, a3) : 0;
+      let l3 = o3 && o3.length >= 4 ? c2(o3, 4) : void 0, u3 = i3 === 2 || i3 === 17 && r3 === 4 ? L2(i3, s3, a3) : 0;
       if (u3 === 0) return l3;
-      let p3 = Math.floor(n3.length / a3) * u3 + D2(i3, s3, n3.length % a3);
+      let p3 = Math.floor(n3.length / a3) * u3 + L2(i3, s3, n3.length % a3);
       return Math.min(p3, l3 ?? p3);
     }
-    function he2(e3) {
+    function pe2(e3) {
       if (e3.kind === "damaged") throw Error(e3.error);
       if (!e3.format) throw Error(`Unsupported WAVE format ${e3.tag} with ${e3.bits} bits per sample.`);
     }
-    function ge2(e3, t3, s3, n3) {
-      let i3 = le2[e3], r3 = t3 * k2[e3], a3 = i3 === 1, o3 = new A2(a3 ? 16 : 18);
+    function de2(e3, t3, s3, n3) {
+      let i3 = oe2[e3], r3 = t3 * k2[e3], a3 = i3 === 1, o3 = new A2(a3 ? 16 : 18);
       p2(o3, i3), p2(o3, t3), d2(o3, s3), d2(o3, s3 * r3), p2(o3, r3), p2(o3, k2[e3] * 8);
-      let l3 = [_2.write("fmt ", o3)];
+      let l3 = [Q2.write("fmt ", o3)];
       if (!a3) {
         let e4 = new A2(4);
-        d2(e4, n3), l3.push(_2.write("fact", e4));
+        d2(e4, n3), l3.push(Q2.write("fact", e4));
       }
       return l3;
     }
-    function Ae2(e3, t3, s3, n3, i3, r3) {
-      let a3 = ge2(t3, s3, n3, e3 / (s3 * k2[t3])), o3 = a3.reduce((e4, t4) => e4 + t4.length, 0), l3 = 4 + o3 + 8 + e3 + e3 % 2 + i3;
+    function he2(e3, t3, s3, n3, i3, r3) {
+      let a3 = de2(t3, s3, n3, e3 / (s3 * k2[t3])), o3 = a3.reduce((e4, t4) => e4 + t4.length, 0), l3 = 4 + o3 + 8 + e3 + e3 % 2 + i3;
       if (l3 > 4294967295) throw Error(`${r3} is too long for a WAV file.`);
       let c3 = new A2(12 + o3 + 8);
       b2(c3, "RIFF"), d2(c3, l3), b2(c3, "WAVE");
       for (let e4 of a3) c3.set(e4, c3.currentIndex), c3.currentIndex += e4.length;
       return b2(c3, "data"), d2(c3, e3), c3;
     }
-    let me2 = "The data is damaged or unsupported, or BasicSoundBank.ready wasn't awaited.", M2 = null;
-    function L2(e3) {
-      let t3 = ye2(e3);
+    let ge2 = "The data is damaged or unsupported, or BasicSoundBank.ready wasn't awaited.", T2 = null;
+    function R2(e3) {
+      let t3 = me2(e3);
       switch (t3.kind) {
         case "points":
           return t3.format;
@@ -1088,32 +1088,32 @@
           return "other";
       }
     }
-    function fe2(e3) {
+    function Ae2(e3) {
       if (!e3) return false;
-      let t3 = L2(e3);
+      let t3 = R2(e3);
       return t3 === "vorbis" || t3 === "alaw" || t3 === "other";
     }
-    function ye2(e3) {
+    function me2(e3) {
       if (e3 instanceof Int16Array) {
         let { buffer: t4, byteOffset: s3, byteLength: n3 } = e3;
         return { kind: "points", format: "s16le", channels: 1, data: new Uint8Array(t4, s3, n3) };
       }
-      let t3 = M2.get(e3);
+      let t3 = T2.get(e3);
       if (t3) return t3;
-      if (ue2(e3)) t3 = pe2(Q2(e3, 12));
+      if (ce2(e3)) t3 = M2(D2(e3, 12));
       else {
         let s3 = te2(e3);
         t3 = s3 ? { kind: "vorbis", ...s3, data: e3 } : { kind: "other" };
       }
-      return M2.set(e3, t3), t3;
+      return T2.set(e3, t3), t3;
     }
     function X2(e3) {
-      let t3 = ye2(e3);
+      let t3 = me2(e3);
       switch (t3.kind) {
         case "points":
           return e3.length;
         case "wav":
-          return de2(t3);
+          return ue2(t3);
         case "vorbis":
           return function(e4) {
             let t4 = 0;
@@ -1122,10 +1122,10 @@
           }(t3.data);
       }
     }
-    function be2(e3) {
-      let t3 = ye2(e3);
+    function fe2(e3) {
+      let t3 = me2(e3);
       if (t3.kind === "points") return B2(t3.data, "s16le");
-      if (t3.kind === "wav" || t3.kind === "damaged") return he2(t3), B2(t3.data, t3.format, t3.channels);
+      if (t3.kind === "wav" || t3.kind === "damaged") return pe2(t3), B2(t3.data, t3.format, t3.channels);
       let s3 = t3.kind === "vorbis" ? function(e4) {
         let t4 = x2(e4), s4 = Array();
         for (let e5 of t4) try {
@@ -1147,7 +1147,7 @@
       if (!s3) throw Error("Invalid or unsupported compressed data.");
       return s3;
     }
-    var T2 = class {
+    var P2 = class {
       static infoEnabled = false;
       static warnEnabled = true;
       static groupEnabled = false;
@@ -1196,8 +1196,8 @@
         s3 ? this.info(`%c${e3}%c is now set to %c${t3}%c ${s3}.`, C2.recognized, C2.info, C2.value, C2.info) : this.info(`%c${e3}%c is now set to %c${t3}%c.`, C2.recognized, C2.info, C2.value, C2.info);
       }
     };
-    let ve2 = { ConsoleColors: C2, readBigEndian: o2, readLittleEndian: c2, readLittleEndianIndexed: l2, readBinaryString: m2, readBinaryStringIndexed: f2, readVariableLengthQuantity: v2 }, R2 = { noteOff: 128, noteOn: 144, polyPressure: 160, controllerChange: 176, programChange: 192, channelPressure: 208, pitchWheel: 224, systemExclusive: 240, timecode: 241, songPosition: 242, songSelect: 243, tuneRequest: 246, systemExclusiveEscape: 247, clock: 248, start: 250, continue: 251, stop: 252, activeSensing: 254, reset: 255, sequenceNumber: 0, text: 1, copyright: 2, trackName: 3, instrumentName: 4, lyric: 5, marker: 6, cuePoint: 7, programName: 8, midiChannelPrefix: 32, midiPort: 33, endOfTrack: 47, setTempo: 81, smpteOffset: 84, timeSignature: 88, keySignature: 89, sequenceSpecific: 127 }, P2 = { bankSelect: 0, modulationWheel: 1, breathController: 2, undefinedCC3: 3, footController: 4, portamentoTime: 5, dataEntryMSB: 6, mainVolume: 7, balance: 8, undefinedCC9: 9, pan: 10, expression: 11, effectControl1: 12, effectControl2: 13, undefinedCC14: 14, undefinedCC15: 15, generalPurposeController1: 16, generalPurposeController2: 17, generalPurposeController3: 18, generalPurposeController4: 19, undefinedCC20: 20, undefinedCC21: 21, undefinedCC22: 22, undefinedCC23: 23, undefinedCC24: 24, undefinedCC25: 25, undefinedCC26: 26, undefinedCC27: 27, undefinedCC28: 28, undefinedCC29: 29, undefinedCC30: 30, undefinedCC31: 31, bankSelectLSB: 32, modulationWheelLSB: 33, breathControllerLSB: 34, undefinedCC3LSB: 35, footControllerLSB: 36, portamentoTimeLSB: 37, dataEntryLSB: 38, mainVolumeLSB: 39, balanceLSB: 40, undefinedCC9LSB: 41, panLSB: 42, expressionLSB: 43, effectControl1LSB: 44, effectControl2LSB: 45, undefinedCC14LSB: 46, undefinedCC15LSB: 47, generalPurposeController1LSB: 48, generalPurposeController2LSB: 49, generalPurposeController3LSB: 50, generalPurposeController4LSB: 51, undefinedCC20LSB: 52, undefinedCC21LSB: 53, undefinedCC22LSB: 54, undefinedCC23LSB: 55, undefinedCC24LSB: 56, undefinedCC25LSB: 57, undefinedCC26LSB: 58, undefinedCC27LSB: 59, undefinedCC28LSB: 60, undefinedCC29LSB: 61, undefinedCC30LSB: 62, undefinedCC31LSB: 63, sustainPedal: 64, portamentoOnOff: 65, sostenutoPedal: 66, softPedal: 67, legatoFootswitch: 68, hold2Pedal: 69, soundVariation: 70, filterResonance: 71, releaseTime: 72, attackTime: 73, brightness: 74, decayTime: 75, vibratoRate: 76, vibratoDepth: 77, vibratoDelay: 78, soundController10: 79, generalPurposeController5: 80, generalPurposeController6: 81, generalPurposeController7: 82, generalPurposeController8: 83, portamentoControl: 84, undefinedCC85: 85, undefinedCC86: 86, undefinedCC87: 87, undefinedCC88: 88, undefinedCC89: 89, undefinedCC90: 90, reverbDepth: 91, tremoloDepth: 92, chorusDepth: 93, variationDepth: 94, phaserDepth: 95, dataIncrement: 96, dataDecrement: 97, nonRegisteredParameterLSB: 98, nonRegisteredParameterMSB: 99, registeredParameterLSB: 100, registeredParameterMSB: 101, undefinedCC102: 102, undefinedCC103: 103, undefinedCC104: 104, undefinedCC105: 105, undefinedCC106: 106, undefinedCC107: 107, undefinedCC108: 108, undefinedCC109: 109, undefinedCC110: 110, undefinedCC111: 111, undefinedCC112: 112, undefinedCC113: 113, undefinedCC114: 114, undefinedCC115: 115, undefinedCC116: 116, undefinedCC117: 117, undefinedCC118: 118, undefinedCC119: 119, allSoundOff: 120, resetAllControllers: 121, localControlOnOff: 122, allNotesOff: 123, omniModeOff: 124, omniModeOn: 125, monoModeOn: 126, polyModeOn: 127, undefinedCC16LSB: 48, undefinedCC17LSB: 49, undefinedCC18LSB: 50, undefinedCC19LSB: 51, undefinedCC102LSB: 102, undefinedCC103LSB: 103, undefinedCC104LSB: 104, undefinedCC105LSB: 105, undefinedCC106LSB: 106, undefinedCC107LSB: 107, undefinedCC108LSB: 108, undefinedCC109LSB: 109, undefinedCC110LSB: 110, undefinedCC111LSB: 111, undefinedCC112LSB: 112, undefinedCC113LSB: 113, undefinedCC114LSB: 114, undefinedCC115LSB: 115, undefinedCC116LSB: 116, undefinedCC117LSB: 117, undefinedCC118LSB: 118, undefinedCC119LSB: 119 }, Ie2 = { partParameter: 1, drumPitch: 24, drumPitchFine: 25, drumLevel: 26, drumPan: 28, drumReverb: 29, drumChorus: 30, drumVariation: 31, awe32: 127, SF2: 120 }, O2 = { vibratoRate: 8, vibratoDepth: 9, vibratoDelay: 10, tvfCutoffFrequency: 32, tvfResonance: 33, envelopeAttackTime: 99, envelopeDecayTime: 100, envelopeReleaseTime: 102 };
-    var Ce2 = class e3 {
+    let ye2 = { ConsoleColors: C2, readBigEndian: o2, readLittleEndian: c2, readLittleEndianIndexed: l2, readBinaryString: m2, readBinaryStringIndexed: f2, readVariableLengthQuantity: v2 }, O2 = { noteOff: 128, noteOn: 144, polyPressure: 160, controllerChange: 176, programChange: 192, channelPressure: 208, pitchWheel: 224, systemExclusive: 240, timecode: 241, songPosition: 242, songSelect: 243, tuneRequest: 246, systemExclusiveEscape: 247, clock: 248, start: 250, continue: 251, stop: 252, activeSensing: 254, reset: 255, sequenceNumber: 0, text: 1, copyright: 2, trackName: 3, instrumentName: 4, lyric: 5, marker: 6, cuePoint: 7, programName: 8, midiChannelPrefix: 32, midiPort: 33, endOfTrack: 47, setTempo: 81, smpteOffset: 84, timeSignature: 88, keySignature: 89, sequenceSpecific: 127 }, N2 = { bankSelect: 0, modulationWheel: 1, breathController: 2, undefinedCC3: 3, footController: 4, portamentoTime: 5, dataEntryMSB: 6, mainVolume: 7, balance: 8, undefinedCC9: 9, pan: 10, expression: 11, effectControl1: 12, effectControl2: 13, undefinedCC14: 14, undefinedCC15: 15, generalPurposeController1: 16, generalPurposeController2: 17, generalPurposeController3: 18, generalPurposeController4: 19, undefinedCC20: 20, undefinedCC21: 21, undefinedCC22: 22, undefinedCC23: 23, undefinedCC24: 24, undefinedCC25: 25, undefinedCC26: 26, undefinedCC27: 27, undefinedCC28: 28, undefinedCC29: 29, undefinedCC30: 30, undefinedCC31: 31, bankSelectLSB: 32, modulationWheelLSB: 33, breathControllerLSB: 34, undefinedCC3LSB: 35, footControllerLSB: 36, portamentoTimeLSB: 37, dataEntryLSB: 38, mainVolumeLSB: 39, balanceLSB: 40, undefinedCC9LSB: 41, panLSB: 42, expressionLSB: 43, effectControl1LSB: 44, effectControl2LSB: 45, undefinedCC14LSB: 46, undefinedCC15LSB: 47, generalPurposeController1LSB: 48, generalPurposeController2LSB: 49, generalPurposeController3LSB: 50, generalPurposeController4LSB: 51, undefinedCC20LSB: 52, undefinedCC21LSB: 53, undefinedCC22LSB: 54, undefinedCC23LSB: 55, undefinedCC24LSB: 56, undefinedCC25LSB: 57, undefinedCC26LSB: 58, undefinedCC27LSB: 59, undefinedCC28LSB: 60, undefinedCC29LSB: 61, undefinedCC30LSB: 62, undefinedCC31LSB: 63, sustainPedal: 64, portamentoOnOff: 65, sostenutoPedal: 66, softPedal: 67, legatoFootswitch: 68, hold2Pedal: 69, soundVariation: 70, filterResonance: 71, releaseTime: 72, attackTime: 73, brightness: 74, decayTime: 75, vibratoRate: 76, vibratoDepth: 77, vibratoDelay: 78, soundController10: 79, generalPurposeController5: 80, generalPurposeController6: 81, generalPurposeController7: 82, generalPurposeController8: 83, portamentoControl: 84, undefinedCC85: 85, undefinedCC86: 86, undefinedCC87: 87, undefinedCC88: 88, undefinedCC89: 89, undefinedCC90: 90, reverbDepth: 91, tremoloDepth: 92, chorusDepth: 93, variationDepth: 94, phaserDepth: 95, dataIncrement: 96, dataDecrement: 97, nonRegisteredParameterLSB: 98, nonRegisteredParameterMSB: 99, registeredParameterLSB: 100, registeredParameterMSB: 101, undefinedCC102: 102, undefinedCC103: 103, undefinedCC104: 104, undefinedCC105: 105, undefinedCC106: 106, undefinedCC107: 107, undefinedCC108: 108, undefinedCC109: 109, undefinedCC110: 110, undefinedCC111: 111, undefinedCC112: 112, undefinedCC113: 113, undefinedCC114: 114, undefinedCC115: 115, undefinedCC116: 116, undefinedCC117: 117, undefinedCC118: 118, undefinedCC119: 119, allSoundOff: 120, resetAllControllers: 121, localControlOnOff: 122, allNotesOff: 123, omniModeOff: 124, omniModeOn: 125, monoModeOn: 126, polyModeOn: 127, undefinedCC16LSB: 48, undefinedCC17LSB: 49, undefinedCC18LSB: 50, undefinedCC19LSB: 51, undefinedCC102LSB: 102, undefinedCC103LSB: 103, undefinedCC104LSB: 104, undefinedCC105LSB: 105, undefinedCC106LSB: 106, undefinedCC107LSB: 107, undefinedCC108LSB: 108, undefinedCC109LSB: 109, undefinedCC110LSB: 110, undefinedCC111LSB: 111, undefinedCC112LSB: 112, undefinedCC113LSB: 113, undefinedCC114LSB: 114, undefinedCC115LSB: 115, undefinedCC116LSB: 116, undefinedCC117LSB: 117, undefinedCC118LSB: 118, undefinedCC119LSB: 119 }, be2 = { partParameter: 1, drumPitch: 24, drumPitchFine: 25, drumLevel: 26, drumPan: 28, drumReverb: 29, drumChorus: 30, drumVariation: 31, awe32: 127, SF2: 120 }, F2 = { vibratoRate: 8, vibratoDepth: 9, vibratoDelay: 10, tvfCutoffFrequency: 32, tvfResonance: 33, envelopeAttackTime: 99, envelopeDecayTime: 100, envelopeReleaseTime: 102 };
+    var ve2 = class e3 {
       ticks;
       statusByte;
       data;
@@ -1205,39 +1205,39 @@
         this.ticks = e4, this.statusByte = t3, this.data = s3;
       }
       static pitchWheel(t3, s3, n3) {
-        return new e3(t3, R2.pitchWheel | s3 % 16, new Uint8Array([n3 & 127, n3 >> 7 & 127]));
+        return new e3(t3, O2.pitchWheel | s3 % 16, new Uint8Array([n3 & 127, n3 >> 7 & 127]));
       }
       static channelPressure(t3, s3, n3) {
-        return new e3(t3, R2.channelPressure | s3 % 16, new Uint8Array([n3]));
+        return new e3(t3, O2.channelPressure | s3 % 16, new Uint8Array([n3]));
       }
       static programChange(t3, s3, n3) {
-        return new e3(t3, R2.programChange | s3 % 16, new Uint8Array([n3]));
+        return new e3(t3, O2.programChange | s3 % 16, new Uint8Array([n3]));
       }
       static controllerChange(t3, s3, n3, i3) {
-        return new e3(t3, R2.controllerChange | s3 % 16, new Uint8Array([n3, i3]));
+        return new e3(t3, O2.controllerChange | s3 % 16, new Uint8Array([n3, i3]));
       }
       static systemExclusive(t3, s3) {
-        return new e3(t3, R2.systemExclusive, new Uint8Array(s3));
+        return new e3(t3, O2.systemExclusive, new Uint8Array(s3));
       }
       static registeredParameter(t3, s3, n3, i3) {
         if (n3 > 16383 || n3 < 0 || i3 > 16383 || i3 < 0) throw Error("Parameter and value must be between 0 and 16383.");
-        return [e3.controllerChange(t3, s3, P2.registeredParameterMSB, n3 >> 7), e3.controllerChange(t3, s3, P2.registeredParameterLSB, n3 & 127), e3.controllerChange(t3, s3, P2.dataEntryMSB, i3 >> 7), e3.controllerChange(t3, s3, P2.dataEntryLSB, i3 & 127)];
+        return [e3.controllerChange(t3, s3, N2.registeredParameterMSB, n3 >> 7), e3.controllerChange(t3, s3, N2.registeredParameterLSB, n3 & 127), e3.controllerChange(t3, s3, N2.dataEntryMSB, i3 >> 7), e3.controllerChange(t3, s3, N2.dataEntryLSB, i3 & 127)];
       }
       static nonRegisteredParameter(t3, s3, n3, i3) {
         if (n3 > 16383 || n3 < 0 || i3 > 16383 || i3 < 0) throw Error("Parameter and value must be between 0 and 16383.");
-        return [e3.controllerChange(t3, s3, P2.nonRegisteredParameterMSB, n3 >> 7), e3.controllerChange(t3, s3, P2.nonRegisteredParameterLSB, n3 & 127), e3.controllerChange(t3, s3, P2.dataEntryMSB, i3 >> 7), e3.controllerChange(t3, s3, P2.dataEntryLSB, i3 & 127)];
+        return [e3.controllerChange(t3, s3, N2.nonRegisteredParameterMSB, n3 >> 7), e3.controllerChange(t3, s3, N2.nonRegisteredParameterLSB, n3 & 127), e3.controllerChange(t3, s3, N2.dataEntryMSB, i3 >> 7), e3.controllerChange(t3, s3, N2.dataEntryLSB, i3 & 127)];
       }
     };
-    function ke2(e3) {
+    function Ie2(e3) {
       return e3.toISOString().split(".")[0] + "Z";
     }
-    let we2 = null;
-    function Ee2(e3) {
+    let Ce2 = null;
+    function ke2(e3) {
       if ((e3 = e3.trim()).length === 0) return;
       let t3 = new Date(e3.replaceAll(/\b(\d+)(st|nd|rd|th)\b/g, "$1").replace(/\s+at\s+/i, " "));
       if (Number.isNaN(t3.getTime())) {
         let t4 = function(e4) {
-          for (let t5 of we2) {
+          for (let t5 of Ce2) {
             let s4 = e4;
             for (let [e5, n5] of t5.entries()) {
               let t6 = RegExp(e5, "gi");
@@ -1269,23 +1269,23 @@
           if (t5) return new Date(t5[0]);
         }(e3);
         if (i3) return i3;
-        T2.warn(`Invalid date: "${e3}".`);
+        P2.warn(`Invalid date: "${e3}".`);
         return;
       }
       return t3;
     }
-    function Be2(e3) {
+    function we2(e3) {
       if (!e3 || Number.isNaN(e3.getTime())) return;
       let t3 = e3.getUTCFullYear();
-      if (!(t3 < 0 || t3 > 9999)) return ke2(e3);
+      if (!(t3 < 0 || t3 > 9999)) return Ie2(e3);
     }
-    function Se2(e3) {
+    function Ee2(e3) {
       if (!/^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:\d{2}Z)?$/.test(e3)) return;
       let t3 = new Date(e3);
-      return Be2(t3)?.startsWith(e3.replace("Z", "")) ? t3 : void 0;
+      return we2(t3)?.startsWith(e3.replace("Z", "")) ? t3 : void 0;
     }
     `SPESSASYNTH_EMBEDDED_BANK_${Math.random()}_DO_NOT_DELETE`;
-    var _e2 = class {
+    var Be2 = class {
       static getDefaultBank(e3) {
         return e3 === "gm2" ? 121 : 0;
       }
@@ -1312,11 +1312,11 @@
         return this.isXGDrum(e3) && s3 ? e3 : Math.max(0, e3 - t3);
       }
     };
-    let N2 = Object.freeze({ invalid: -1, startAddrsOffset: 0, endAddrOffset: 1, startloopAddrsOffset: 2, endloopAddrsOffset: 3, startAddrsCoarseOffset: 4, modLfoToPitch: 5, vibLfoToPitch: 6, modEnvToPitch: 7, initialFilterFc: 8, initialFilterQ: 9, modLfoToFilterFc: 10, modEnvToFilterFc: 11, endAddrsCoarseOffset: 12, modLfoToVolume: 13, chorusEffectsSend: 15, reverbEffectsSend: 16, pan: 17, delayModLFO: 21, freqModLFO: 22, delayVibLFO: 23, freqVibLFO: 24, delayModEnv: 25, attackModEnv: 26, holdModEnv: 27, decayModEnv: 28, sustainModEnv: 29, releaseModEnv: 30, keyNumToModEnvHold: 31, keyNumToModEnvDecay: 32, delayVolEnv: 33, attackVolEnv: 34, holdVolEnv: 35, decayVolEnv: 36, sustainVolEnv: 37, releaseVolEnv: 38, keyNumToVolEnvHold: 39, keyNumToVolEnvDecay: 40, instrument: 41, keyRange: 43, velRange: 44, startloopAddrsCoarseOffset: 45, keyNum: 46, velocity: 47, initialAttenuation: 48, endloopAddrsCoarseOffset: 50, coarseTune: 51, fineTune: 52, sampleID: 53, sampleModes: 54, scaleTuning: 56, exclusiveClass: 57, overridingRootKey: 58, endOper: 60, filterType: 61, maxFilterFc: 62, filterQOffset: 63, vibLfoToFilterFc: 64, vibLfoToVolume: 65, modLfoToAmplitude: 66, vibLfoToAmplitude: 67, fadeModLFO: 68, fadeVibLFO: 69, modLfoWaveform: 70, vibLfoWaveform: 71, modLfoStartPhase: 72, vibLfoStartPhase: 73, modEnv2ToPitch: 74, modEnv2ToFilterFc: 75, delayModEnv2: 76, attackModEnv2: 77, holdModEnv2: 78, decayModEnv2: 79, sustainModEnv2: 80, releaseModEnv2: 81, keyNumToModEnv2Hold: 82, keyNumToModEnv2Decay: 83, decay2VolEnv: 84, sustain2VolEnv: 85, gain: 86, delayVoice: 87, ignoreNoteOff: 88, variationEffectsSend: 89, instrumentMSB: 90, sampleIDMSB: 91 }), Qe = Math.max(...Object.values(N2)), xe = Qe + 1, De2 = /* @__PURE__ */ new Set([N2.startAddrsOffset, N2.endAddrOffset, N2.startloopAddrsOffset, N2.endloopAddrsOffset, N2.startAddrsCoarseOffset, N2.endAddrsCoarseOffset, N2.startloopAddrsCoarseOffset, N2.endloopAddrsCoarseOffset, N2.keyNum, N2.velocity, N2.sampleModes, N2.exclusiveClass, N2.overridingRootKey, N2.ignoreNoteOff, N2.vibLfoWaveform, N2.modLfoWaveform, N2.filterType]), Me2 = [N2.filterType, N2.modLfoWaveform, N2.vibLfoWaveform, N2.ignoreNoteOff], Le2 = Object.freeze({ [N2.invalid]: { min: 0, max: 0, def: 0, nrpn: 0 }, [N2.endOper]: { min: 0, max: 0, def: 0, nrpn: 0 }, [N2.instrument]: { min: 0, max: 0, def: 0, nrpn: 0 }, [N2.sampleID]: { min: 0, max: 0, def: 0, nrpn: 0 }, [N2.instrumentMSB]: { min: 0, max: 65535, def: 0, nrpn: 0 }, [N2.sampleIDMSB]: { min: 0, max: 65535, def: 0, nrpn: 0 }, [N2.keyRange]: { min: 0, max: 0, def: 0, nrpn: 0 }, [N2.velRange]: { min: 0, max: 0, def: 0, nrpn: 0 }, [N2.startAddrsOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [N2.endAddrOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [N2.startloopAddrsOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [N2.endloopAddrsOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [N2.startAddrsCoarseOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [N2.modLfoToPitch]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [N2.vibLfoToPitch]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [N2.modEnvToPitch]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [N2.initialFilterFc]: { min: 1500, max: 13500, def: 13500, nrpn: 2 }, [N2.initialFilterQ]: { min: 0, max: 960, def: 0, nrpn: 1 }, [N2.modLfoToFilterFc]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [N2.modEnvToFilterFc]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [N2.endAddrsCoarseOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [N2.modLfoToVolume]: { min: -960, max: 960, def: 0, nrpn: 1 }, [N2.chorusEffectsSend]: { min: 0, max: 1e3, def: 0, nrpn: 1 }, [N2.reverbEffectsSend]: { min: 0, max: 1e3, def: 0, nrpn: 1 }, [N2.pan]: { min: -500, max: 500, def: 0, nrpn: 1 }, [N2.delayModLFO]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [N2.freqModLFO]: { min: -16e3, max: 4500, def: 0, nrpn: 4 }, [N2.delayVibLFO]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [N2.freqVibLFO]: { min: -16e3, max: 4500, def: 0, nrpn: 4 }, [N2.delayModEnv]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [N2.attackModEnv]: { min: -32768, max: 8e3, def: -12e3, nrpn: 2 }, [N2.holdModEnv]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [N2.decayModEnv]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [N2.sustainModEnv]: { min: 0, max: 1e3, def: 0, nrpn: 1 }, [N2.releaseModEnv]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [N2.keyNumToModEnvHold]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [N2.keyNumToModEnvDecay]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [N2.delayVolEnv]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [N2.attackVolEnv]: { min: -32768, max: 8e3, def: -12e3, nrpn: 2 }, [N2.holdVolEnv]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [N2.decayVolEnv]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [N2.sustainVolEnv]: { min: 0, max: 1440, def: 0, nrpn: 1 }, [N2.releaseVolEnv]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [N2.keyNumToVolEnvHold]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [N2.keyNumToVolEnvDecay]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [N2.startloopAddrsCoarseOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [N2.keyNum]: { min: -1, max: 127, def: -1, nrpn: 1 }, [N2.velocity]: { min: -1, max: 127, def: -1, nrpn: 1 }, [N2.initialAttenuation]: { min: 0, max: 1440, def: 0, nrpn: 1 }, [N2.endloopAddrsCoarseOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [N2.coarseTune]: { min: -120, max: 120, def: 0, nrpn: 1 }, [N2.fineTune]: { min: -12700, max: 12700, def: 0, nrpn: 1 }, [N2.scaleTuning]: { min: 0, max: 1200, def: 100, nrpn: 1 }, [N2.exclusiveClass]: { min: 0, max: 32767, def: 0, nrpn: 0 }, [N2.overridingRootKey]: { min: -1, max: 127, def: -1, nrpn: 0 }, [N2.sampleModes]: { min: 0, max: 4, def: 0, nrpn: 0 }, [N2.filterType]: { min: 0, max: 4, def: 0, nrpn: 0 }, [N2.vibLfoToFilterFc]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [N2.vibLfoToVolume]: { min: -960, max: 960, def: 0, nrpn: 1 }, [N2.modLfoToAmplitude]: { min: -1e3, max: 1e3, def: 0, nrpn: 1 }, [N2.vibLfoToAmplitude]: { min: -1e3, max: 1e3, def: 0, nrpn: 1 }, [N2.gain]: { min: -1440, max: 1440, def: 0, nrpn: 1 }, [N2.ignoreNoteOff]: { min: 0, max: 1, def: 0, nrpn: 0 }, [N2.variationEffectsSend]: { min: 0, max: 1e3, def: 0, nrpn: 1 }, [N2.delayVoice]: { min: -32768, max: 5e3, def: -32768, nrpn: 2 }, [N2.fadeVibLFO]: { min: -32768, max: 5e3, def: -32768, nrpn: 2 }, [N2.fadeModLFO]: { min: -32768, max: 5e3, def: -32768, nrpn: 2 }, [N2.vibLfoWaveform]: { min: 0, max: 3, def: 0, nrpn: 0 }, [N2.modLfoWaveform]: { min: 0, max: 3, def: 0, nrpn: 0 }, [N2.vibLfoStartPhase]: { min: 0, max: 360, def: 0, nrpn: 1 }, [N2.modLfoStartPhase]: { min: 0, max: 360, def: 0, nrpn: 1 }, [N2.filterQOffset]: { min: -960, max: 960, def: 0, nrpn: 1 }, [N2.maxFilterFc]: { min: 1500, max: 13500, def: 13500, nrpn: 2 }, [N2.decay2VolEnv]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [N2.sustain2VolEnv]: { min: -1440, max: 1440, def: 0, nrpn: 1 }, [N2.delayModEnv2]: { min: -32768, max: 5e3, def: -32768, nrpn: 2 }, [N2.attackModEnv2]: { min: -32768, max: 8e3, def: -32768, nrpn: 2 }, [N2.holdModEnv2]: { min: -32768, max: 5e3, def: -32768, nrpn: 2 }, [N2.decayModEnv2]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [N2.sustainModEnv2]: { min: 0, max: 1e3, def: 0, nrpn: 1 }, [N2.releaseModEnv2]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [N2.keyNumToModEnv2Hold]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [N2.keyNumToModEnv2Decay]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [N2.modEnv2ToPitch]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [N2.modEnv2ToFilterFc]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 } }), Te2 = /* @__PURE__ */ new Set([N2.keyRange, N2.velRange, N2.keyNum, N2.velocity, N2.instrument, N2.sampleID, N2.instrumentMSB, N2.sampleIDMSB]), F2 = null, q2 = { noController: 0, noteOnVelocity: 2, noteOnKeyNum: 3, polyPressure: 10, channelPressure: 13, pitchWheel: 14, pitchWheelRange: 16, modulationDepthRange: 17, link: 127 }, G2 = { linear: 0, concave: 1, convex: 2, switch: 3, custom: 4 }, Re2 = null, Pe2 = new Int16Array(128).fill(0), Oe2 = (e3, t3) => Pe2[e3] = t3 << 7;
-    Oe2(P2.mainVolume, 100), Oe2(P2.balance, 64), Oe2(P2.expression, 127), Oe2(P2.pan, 64), Oe2(P2.filterResonance, 64), Oe2(P2.releaseTime, 64), Oe2(P2.attackTime, 64), Oe2(P2.brightness, 64), Oe2(P2.decayTime, 64), Oe2(P2.vibratoRate, 64), Oe2(P2.vibratoDepth, 64), Oe2(P2.vibratoDelay, 64), Oe2(P2.generalPurposeController6, 64), Oe2(P2.generalPurposeController8, 64), Oe2(P2.reverbDepth, 40), Oe2(P2.registeredParameterLSB, 127), Oe2(P2.registeredParameterMSB, 127), Oe2(P2.nonRegisteredParameterLSB, 127), Oe2(P2.nonRegisteredParameterMSB, 127);
-    let Ne2 = new Int8Array(128).fill(127);
-    Ne2[35] = 0, Ne2[36] = 0, P2.modulationWheel, P2.modulationWheelLSB, P2.expression, P2.expressionLSB, P2.sustainPedal, P2.portamentoOnOff, P2.sostenutoPedal, P2.softPedal, P2.registeredParameterMSB, P2.registeredParameterLSB, P2.nonRegisteredParameterMSB, P2.nonRegisteredParameterLSB, class {
-      static DEFAULT_DATA = Array.from({ length: 128 }, (e3, t3) => ({ pitchCoarse: 0, pitchFine: 0, level: 120, assignGroup: 0, pan: 64, reverbSend: Ne2[t3], chorusSend: 0, variationSend: 0, rxNoteOn: true, rxNoteOff: false }));
+    let q2 = Object.freeze({ invalid: -1, startAddrsOffset: 0, endAddrOffset: 1, startloopAddrsOffset: 2, endloopAddrsOffset: 3, startAddrsCoarseOffset: 4, modLfoToPitch: 5, vibLfoToPitch: 6, modEnvToPitch: 7, initialFilterFc: 8, initialFilterQ: 9, modLfoToFilterFc: 10, modEnvToFilterFc: 11, endAddrsCoarseOffset: 12, modLfoToVolume: 13, chorusEffectsSend: 15, reverbEffectsSend: 16, pan: 17, delayModLFO: 21, freqModLFO: 22, delayVibLFO: 23, freqVibLFO: 24, delayModEnv: 25, attackModEnv: 26, holdModEnv: 27, decayModEnv: 28, sustainModEnv: 29, releaseModEnv: 30, keyNumToModEnvHold: 31, keyNumToModEnvDecay: 32, delayVolEnv: 33, attackVolEnv: 34, holdVolEnv: 35, decayVolEnv: 36, sustainVolEnv: 37, releaseVolEnv: 38, keyNumToVolEnvHold: 39, keyNumToVolEnvDecay: 40, instrument: 41, keyRange: 43, velRange: 44, startloopAddrsCoarseOffset: 45, keyNum: 46, velocity: 47, initialAttenuation: 48, endloopAddrsCoarseOffset: 50, coarseTune: 51, fineTune: 52, sampleID: 53, sampleModes: 54, scaleTuning: 56, exclusiveClass: 57, overridingRootKey: 58, endOper: 60, filterType: 61, maxFilterFc: 62, filterQOffset: 63, vibLfoToFilterFc: 64, vibLfoToVolume: 65, modLfoToAmplitude: 66, vibLfoToAmplitude: 67, fadeModLFO: 68, fadeVibLFO: 69, modLfoWaveform: 70, vibLfoWaveform: 71, modLfoStartPhase: 72, vibLfoStartPhase: 73, modEnv2ToPitch: 74, modEnv2ToFilterFc: 75, delayModEnv2: 76, attackModEnv2: 77, holdModEnv2: 78, decayModEnv2: 79, sustainModEnv2: 80, releaseModEnv2: 81, keyNumToModEnv2Hold: 82, keyNumToModEnv2Decay: 83, decay2VolEnv: 84, sustain2VolEnv: 85, gain: 86, delayVoice: 87, ignoreNoteOff: 88, variationEffectsSend: 89, instrumentMSB: 90, sampleIDMSB: 91 }), Se = Math.max(...Object.values(q2)), _e = Se + 1, Qe2 = /* @__PURE__ */ new Set([q2.startAddrsOffset, q2.endAddrOffset, q2.startloopAddrsOffset, q2.endloopAddrsOffset, q2.startAddrsCoarseOffset, q2.endAddrsCoarseOffset, q2.startloopAddrsCoarseOffset, q2.endloopAddrsCoarseOffset, q2.keyNum, q2.velocity, q2.sampleModes, q2.exclusiveClass, q2.overridingRootKey, q2.ignoreNoteOff, q2.vibLfoWaveform, q2.modLfoWaveform, q2.filterType]), xe2 = [q2.filterType, q2.modLfoWaveform, q2.vibLfoWaveform, q2.ignoreNoteOff], De2 = Object.freeze({ [q2.invalid]: { min: 0, max: 0, def: 0, nrpn: 0 }, [q2.endOper]: { min: 0, max: 0, def: 0, nrpn: 0 }, [q2.instrument]: { min: 0, max: 0, def: 0, nrpn: 0 }, [q2.sampleID]: { min: 0, max: 0, def: 0, nrpn: 0 }, [q2.instrumentMSB]: { min: 0, max: 65535, def: 0, nrpn: 0 }, [q2.sampleIDMSB]: { min: 0, max: 65535, def: 0, nrpn: 0 }, [q2.keyRange]: { min: 0, max: 0, def: 0, nrpn: 0 }, [q2.velRange]: { min: 0, max: 0, def: 0, nrpn: 0 }, [q2.startAddrsOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [q2.endAddrOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [q2.startloopAddrsOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [q2.endloopAddrsOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [q2.startAddrsCoarseOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [q2.modLfoToPitch]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [q2.vibLfoToPitch]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [q2.modEnvToPitch]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [q2.initialFilterFc]: { min: 1500, max: 13500, def: 13500, nrpn: 2 }, [q2.initialFilterQ]: { min: 0, max: 960, def: 0, nrpn: 1 }, [q2.modLfoToFilterFc]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [q2.modEnvToFilterFc]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [q2.endAddrsCoarseOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [q2.modLfoToVolume]: { min: -960, max: 960, def: 0, nrpn: 1 }, [q2.chorusEffectsSend]: { min: 0, max: 1e3, def: 0, nrpn: 1 }, [q2.reverbEffectsSend]: { min: 0, max: 1e3, def: 0, nrpn: 1 }, [q2.pan]: { min: -500, max: 500, def: 0, nrpn: 1 }, [q2.delayModLFO]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [q2.freqModLFO]: { min: -16e3, max: 4500, def: 0, nrpn: 4 }, [q2.delayVibLFO]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [q2.freqVibLFO]: { min: -16e3, max: 4500, def: 0, nrpn: 4 }, [q2.delayModEnv]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [q2.attackModEnv]: { min: -32768, max: 8e3, def: -12e3, nrpn: 2 }, [q2.holdModEnv]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [q2.decayModEnv]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [q2.sustainModEnv]: { min: 0, max: 1e3, def: 0, nrpn: 1 }, [q2.releaseModEnv]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [q2.keyNumToModEnvHold]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [q2.keyNumToModEnvDecay]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [q2.delayVolEnv]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [q2.attackVolEnv]: { min: -32768, max: 8e3, def: -12e3, nrpn: 2 }, [q2.holdVolEnv]: { min: -32768, max: 5e3, def: -12e3, nrpn: 2 }, [q2.decayVolEnv]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [q2.sustainVolEnv]: { min: 0, max: 1440, def: 0, nrpn: 1 }, [q2.releaseVolEnv]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [q2.keyNumToVolEnvHold]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [q2.keyNumToVolEnvDecay]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [q2.startloopAddrsCoarseOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [q2.keyNum]: { min: -1, max: 127, def: -1, nrpn: 1 }, [q2.velocity]: { min: -1, max: 127, def: -1, nrpn: 1 }, [q2.initialAttenuation]: { min: 0, max: 1440, def: 0, nrpn: 1 }, [q2.endloopAddrsCoarseOffset]: { min: -32768, max: 32767, def: 0, nrpn: 1 }, [q2.coarseTune]: { min: -120, max: 120, def: 0, nrpn: 1 }, [q2.fineTune]: { min: -12700, max: 12700, def: 0, nrpn: 1 }, [q2.scaleTuning]: { min: 0, max: 1200, def: 100, nrpn: 1 }, [q2.exclusiveClass]: { min: 0, max: 32767, def: 0, nrpn: 0 }, [q2.overridingRootKey]: { min: -1, max: 127, def: -1, nrpn: 0 }, [q2.sampleModes]: { min: 0, max: 4, def: 0, nrpn: 0 }, [q2.filterType]: { min: 0, max: 4, def: 0, nrpn: 0 }, [q2.vibLfoToFilterFc]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [q2.vibLfoToVolume]: { min: -960, max: 960, def: 0, nrpn: 1 }, [q2.modLfoToAmplitude]: { min: -1e3, max: 1e3, def: 0, nrpn: 1 }, [q2.vibLfoToAmplitude]: { min: -1e3, max: 1e3, def: 0, nrpn: 1 }, [q2.gain]: { min: -1440, max: 1440, def: 0, nrpn: 1 }, [q2.ignoreNoteOff]: { min: 0, max: 1, def: 0, nrpn: 0 }, [q2.variationEffectsSend]: { min: 0, max: 1e3, def: 0, nrpn: 1 }, [q2.delayVoice]: { min: -32768, max: 5e3, def: -32768, nrpn: 2 }, [q2.fadeVibLFO]: { min: -32768, max: 5e3, def: -32768, nrpn: 2 }, [q2.fadeModLFO]: { min: -32768, max: 5e3, def: -32768, nrpn: 2 }, [q2.vibLfoWaveform]: { min: 0, max: 3, def: 0, nrpn: 0 }, [q2.modLfoWaveform]: { min: 0, max: 3, def: 0, nrpn: 0 }, [q2.vibLfoStartPhase]: { min: 0, max: 360, def: 0, nrpn: 1 }, [q2.modLfoStartPhase]: { min: 0, max: 360, def: 0, nrpn: 1 }, [q2.filterQOffset]: { min: -960, max: 960, def: 0, nrpn: 1 }, [q2.maxFilterFc]: { min: 1500, max: 13500, def: 13500, nrpn: 2 }, [q2.decay2VolEnv]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [q2.sustain2VolEnv]: { min: -1440, max: 1440, def: 0, nrpn: 1 }, [q2.delayModEnv2]: { min: -32768, max: 5e3, def: -32768, nrpn: 2 }, [q2.attackModEnv2]: { min: -32768, max: 8e3, def: -32768, nrpn: 2 }, [q2.holdModEnv2]: { min: -32768, max: 5e3, def: -32768, nrpn: 2 }, [q2.decayModEnv2]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [q2.sustainModEnv2]: { min: 0, max: 1e3, def: 0, nrpn: 1 }, [q2.releaseModEnv2]: { min: -12e3, max: 8e3, def: -12e3, nrpn: 2 }, [q2.keyNumToModEnv2Hold]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [q2.keyNumToModEnv2Decay]: { min: -1200, max: 1200, def: 0, nrpn: 1 }, [q2.modEnv2ToPitch]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 }, [q2.modEnv2ToFilterFc]: { min: -12e3, max: 12e3, def: 0, nrpn: 2 } }), Me2 = /* @__PURE__ */ new Set([q2.keyRange, q2.velRange, q2.keyNum, q2.velocity, q2.instrument, q2.sampleID, q2.instrumentMSB, q2.sampleIDMSB]), G2 = null, U2 = { noController: 0, noteOnVelocity: 2, noteOnKeyNum: 3, polyPressure: 10, channelPressure: 13, pitchWheel: 14, pitchWheelRange: 16, modulationDepthRange: 17, link: 127 }, K2 = { linear: 0, concave: 1, convex: 2, switch: 3, custom: 4 }, Le2 = null, Te2 = new Int16Array(128).fill(0), Re2 = (e3, t3) => Te2[e3] = t3 << 7;
+    Re2(N2.mainVolume, 100), Re2(N2.balance, 64), Re2(N2.expression, 127), Re2(N2.pan, 64), Re2(N2.filterResonance, 64), Re2(N2.releaseTime, 64), Re2(N2.attackTime, 64), Re2(N2.brightness, 64), Re2(N2.decayTime, 64), Re2(N2.vibratoRate, 64), Re2(N2.vibratoDepth, 64), Re2(N2.vibratoDelay, 64), Re2(N2.generalPurposeController6, 64), Re2(N2.generalPurposeController8, 64), Re2(N2.reverbDepth, 40), Re2(N2.registeredParameterLSB, 127), Re2(N2.registeredParameterMSB, 127), Re2(N2.nonRegisteredParameterLSB, 127), Re2(N2.nonRegisteredParameterMSB, 127);
+    let Pe2 = new Int8Array(128).fill(127);
+    Pe2[35] = 0, Pe2[36] = 0, N2.modulationWheel, N2.modulationWheelLSB, N2.expression, N2.expressionLSB, N2.sustainPedal, N2.portamentoOnOff, N2.sostenutoPedal, N2.softPedal, N2.registeredParameterMSB, N2.registeredParameterLSB, N2.nonRegisteredParameterMSB, N2.nonRegisteredParameterLSB, class {
+      static DEFAULT_DATA = Array.from({ length: 128 }, (e3, t3) => ({ pitchCoarse: 0, pitchFine: 0, level: 120, assignGroup: 0, pan: 64, reverbSend: Pe2[t3], chorusSend: 0, variationSend: 0, rxNoteOn: true, rxNoteOff: false }));
       static DEFAULT_USER_DATA = Array.from({ length: 128 }, (e3, t3) => ({ ...this.DEFAULT_DATA[t3], sourceNoteNumber: t3, sourceDrumSet: 2, program: 0 }));
       static copyInto(e3, t3) {
         t3.pitchCoarse = e3.pitchCoarse, t3.pitchFine = e3.pitchFine, t3.level = e3.level, t3.assignGroup = e3.assignGroup, t3.pan = e3.pan, t3.reverbSend = e3.reverbSend, t3.chorusSend = e3.chorusSend, t3.variationSend = e3.variationSend, t3.rxNoteOff = e3.rxNoteOff, t3.rxNoteOn = e3.rxNoteOn;
@@ -1333,7 +1333,7 @@
         this.copyInto(e3, t3), t3.sourceDrumSet = e3.sourceDrumSet, t3.sourceNoteNumber = e3.sourceNoteNumber, t3.program = e3.program;
       }
     };
-    var Fe2 = class e3 {
+    var Oe2 = class e3 {
       static toMIDIString(e4) {
         return e4.isGMGSDrum ? `DRUM:${e4.bankMSB}:${e4.bankLSB}:${e4.program}` : `${e4.bankLSB}:${e4.bankMSB}:${e4.program}`;
       }
@@ -1367,11 +1367,11 @@
       }
       static selectPatch(t3, s3, n3, i3 = false) {
         if (t3.length === 0) throw Error("No presets!");
-        if (s3.isGMGSDrum && _e2.isSystemXG(n3)) s3 = { ...s3, isGMGSDrum: false, bankLSB: 0, bankMSB: _e2.getDrumBank(n3) };
-        let { isGMGSDrum: r3, bankLSB: a3, bankMSB: o3, program: l3 } = s3, c3 = _e2.isSystemXG(n3), u3 = _e2.isXGDrum(o3) && c3, p3 = u3 || i3 && n3 === "xg" && o3 === 126, d3 = t3.find((e4) => this.matches(e4, s3));
+        if (s3.isGMGSDrum && Be2.isSystemXG(n3)) s3 = { ...s3, isGMGSDrum: false, bankLSB: 0, bankMSB: Be2.getDrumBank(n3) };
+        let { isGMGSDrum: r3, bankLSB: a3, bankMSB: o3, program: l3 } = s3, c3 = Be2.isSystemXG(n3), u3 = Be2.isXGDrum(o3) && c3, p3 = u3 || i3 && n3 === "xg" && o3 === 126, d3 = t3.find((e4) => this.matches(e4, s3));
         if (d3 && (!u3 || u3 && this.isXGDrum(d3))) return d3;
         let h3 = (t4) => {
-          T2.info(`%cPreset %c${e3.toMIDIString(s3)}%c not found. (${n3}) Replaced with %c${this.toFullMIDIString(t4)}`, C2.warn, C2.unrecognized, C2.warn, C2.value);
+          P2.info(`%cPreset %c${e3.toMIDIString(s3)}%c not found. (${n3}) Replaced with %c${this.toFullMIDIString(t4)}`, C2.warn, C2.unrecognized, C2.warn, C2.value);
         };
         if (r3) {
           let e4 = t3.find((e5) => e5.isGMGSDrum && e5.program === l3 && e5.bankLSB === a3) ?? t3.find((e5) => e5.isGMGSDrum && e5.program === l3);
@@ -1383,7 +1383,7 @@
         }
         let g3 = t3.filter((e4) => e4.program === l3 && !e4.isDrum);
         if (g3.length === 0) return h3(t3[0]), t3[0];
-        d3 = c3 ? (o3 === 0 && a3 !== 48 && a3 !== 64 && a3 !== 126 && !g3.some((e4) => e4.bankMSB === 0 && e4.bankLSB !== 0) ? g3.find((e4) => e4.bankMSB === a3 && e4.bankLSB === 0) : void 0) ?? (o3 === 64 || o3 === 126 ? g3.find((e4) => e4.bankMSB === o3 && e4.bankLSB === 0) : void 0) ?? g3.find((e4) => e4.bankMSB === _e2.getDefaultBank(n3) && e4.bankLSB === 0) ?? g3.find((e4) => e4.bankMSB === 0 && e4.bankLSB === 0) : g3.find((e4) => e4.bankMSB === 0 && e4.bankLSB === a3);
+        d3 = c3 ? (o3 === 0 && a3 !== 48 && a3 !== 64 && a3 !== 126 && !g3.some((e4) => e4.bankMSB === 0 && e4.bankLSB !== 0) ? g3.find((e4) => e4.bankMSB === a3 && e4.bankLSB === 0) : void 0) ?? (o3 === 64 || o3 === 126 ? g3.find((e4) => e4.bankMSB === o3 && e4.bankLSB === 0) : void 0) ?? g3.find((e4) => e4.bankMSB === Be2.getDefaultBank(n3) && e4.bankLSB === 0) ?? g3.find((e4) => e4.bankMSB === 0 && e4.bankLSB === 0) : g3.find((e4) => e4.bankMSB === 0 && e4.bankLSB === a3);
         if (d3) return h3(d3), d3;
         if (d3 = c3 ? g3.find((e4) => e4.bankLSB === a3) : g3.find((e4) => e4.bankMSB === o3)) return h3(d3), d3;
         if (a3 !== 64 || !c3) {
@@ -1397,11 +1397,11 @@
         return s3 ? s3 : e4.find((e5) => e5.isDrum) ?? e4[0];
       }
     };
-    let qe2 = { sendLevelToReverb: 23, sendLevelToChorus: 24, sendLevelToDelay: 25, controlSource1: 27, controlDepth1: 28, controlSource2: 29, controlDepth2: 30, sendEQSwitch: 31 }, U2 = { lowFrequency: 0, lowGain: 1, highFrequency: 2, highGain: 3 };
-    O2.vibratoRate, P2.vibratoRate, O2.vibratoDepth, P2.vibratoDepth, O2.vibratoDelay, P2.vibratoDelay, O2.tvfCutoffFrequency, P2.brightness, O2.tvfResonance, P2.filterResonance, O2.envelopeAttackTime, P2.attackTime, O2.envelopeDecayTime, P2.decayTime, O2.envelopeReleaseTime, P2.releaseTime;
-    let Ge2 = { pitchCoarse: Ie2.drumPitch, pitchFine: Ie2.drumPitchFine, level: Ie2.drumLevel, pan: Ie2.drumPan, reverbSend: Ie2.drumReverb, chorusSend: Ie2.drumChorus, variationSend: Ie2.drumVariation };
-    new Map(Object.entries(Ge2).map(([e3, t3]) => [t3, e3])), new Map(Object.entries(U2).map(([e3, t3]) => [t3, e3])), new Map(Object.entries(qe2).map(([e3, t3]) => [t3, e3])), Object.freeze({ type: "Other" });
-    var K2 = class e3 {
+    let Ne2 = { sendLevelToReverb: 23, sendLevelToChorus: 24, sendLevelToDelay: 25, controlSource1: 27, controlDepth1: 28, controlSource2: 29, controlDepth2: 30, sendEQSwitch: 31 }, z2 = { lowFrequency: 0, lowGain: 1, highFrequency: 2, highGain: 3 };
+    F2.vibratoRate, N2.vibratoRate, F2.vibratoDepth, N2.vibratoDepth, F2.vibratoDelay, N2.vibratoDelay, F2.tvfCutoffFrequency, N2.brightness, F2.tvfResonance, N2.filterResonance, F2.envelopeAttackTime, N2.attackTime, F2.envelopeDecayTime, N2.decayTime, F2.envelopeReleaseTime, N2.releaseTime;
+    let Fe2 = { pitchCoarse: be2.drumPitch, pitchFine: be2.drumPitchFine, level: be2.drumLevel, pan: be2.drumPan, reverbSend: be2.drumReverb, chorusSend: be2.drumChorus, variationSend: be2.drumVariation };
+    new Map(Object.entries(Fe2).map(([e3, t3]) => [t3, e3])), new Map(Object.entries(z2).map(([e3, t3]) => [t3, e3])), new Map(Object.entries(Ne2).map(([e3, t3]) => [t3, e3])), Object.freeze({ type: "Other" });
+    var H2 = class e3 {
       name = "";
       port = 0;
       channels = /* @__PURE__ */ new Set();
@@ -1411,7 +1411,7 @@
         return s3.copyFrom(t3), s3;
       }
       copyFrom(e4) {
-        this.name = e4.name, this.port = e4.port, this.channels = new Set(e4.channels), this.events = e4.events.map((e5) => new Ce2(e5.ticks, e5.statusByte, new A2(e5.data)));
+        this.name = e4.name, this.port = e4.port, this.channels = new Set(e4.channels), this.events = e4.events.map((e5) => new ve2(e5.ticks, e5.statusByte, new A2(e5.data)));
       }
       addEvents(e4, ...t3) {
         this.events.splice(e4, 0, ...t3);
@@ -1423,59 +1423,59 @@
         this.events.push(...e4);
       }
     };
-    let Ue2 = new Int8Array(64);
+    let qe2 = new Int8Array(64);
     new Int8Array([98, -127, -43, 88, 102, 41, -65, -94, 125, 20, -71, -86, -70, -32, -16, -96, 17, 72, 107, -5, 116, -69, -62, -40, 10, -61, 65, 109, -18, -38, -13, -76, -23, 88, 21, -94, 8, 106, 21, -112, 6, 109, 20, -88, -30, 9, -127, 118, 42, -34, 89, -4, -51, -72, 21, -29, 112, 123, 84, -101, -92, 98, -54, -95]);
-    for (let e3 = 0; e3 < 64; e3++) Ue2[e3] = Math.round(127 * Math.sin(e3 * Math.PI / 32));
-    P2.undefinedCC21, P2.undefinedCC24, P2.undefinedCC20, P2.undefinedCC25, P2.undefinedCC21LSB, P2.undefinedCC26, P2.undefinedCC22, P2.undefinedCC27, P2.undefinedCC23, P2.undefinedCC28;
-    function Ke2(e3, t3) {
-      let s3 = e3.getRawData(), n3 = s3 && ye2(s3), i3 = e3.sampleLength * k2[t3];
+    for (let e3 = 0; e3 < 64; e3++) qe2[e3] = Math.round(127 * Math.sin(e3 * Math.PI / 32));
+    N2.undefinedCC21, N2.undefinedCC24, N2.undefinedCC20, N2.undefinedCC25, N2.undefinedCC21LSB, N2.undefinedCC26, N2.undefinedCC22, N2.undefinedCC27, N2.undefinedCC23, N2.undefinedCC28;
+    function Ge2(e3, t3) {
+      let s3 = e3.getRawData(), n3 = s3 && me2(s3), i3 = e3.sampleLength * k2[t3];
       return (n3?.kind === "points" || n3?.kind === "wav" && n3.channels === 1) && n3.format === t3 && n3.data.length >= i3 ? n3.data.subarray(0, i3) : void 0;
     }
-    function ze2(e3) {
+    function Ue2(e3) {
       let t3 = e3.isDecoded, s3 = e3.getPlayableAudio();
       if (!t3) e3.releaseDecoded();
       return s3;
     }
-    function He2(e3, t3) {
-      let s3 = Ke2(e3, t3);
+    function Ke2(e3, t3) {
+      let s3 = Ge2(e3, t3);
       if (s3) return { data: s3, format: t3, silent: false };
-      let n3 = ze2(e3), i3 = w2(t3);
+      let n3 = Ue2(e3), i3 = w2(t3);
       return { data: ee2([n3 ?? new Float32Array(1)], i3), format: i3, silent: n3 === void 0 };
     }
-    function Je2(e3, t3) {
+    function ze2(e3, t3) {
       return (e3 >> t3 & 1) > 0;
     }
-    function Ve2(e3) {
+    function He2(e3) {
       return +!!e3;
     }
-    let je2 = new Uint16Array(128);
-    for (let e3 = 0; e3 < 128; e3++) je2[e3] = e3 <= 64 ? e3 * 128 : Math.round(8192 + 8192 * (e3 - 64) / 63);
-    let Ye2 = new Uint16Array(16384);
-    for (let e3 = 0; e3 < 16384; e3++) Ye2[e3] = e3 <= 8192 ? e3 : Math.round(8192 + 8192 * (e3 - 8192) / 8191);
-    let We2 = new Float32Array(16385), $e2 = new Float32Array(16385);
-    We2[0] = 0, We2[We2.length - 1] = 1, $e2[0] = 0, $e2[$e2.length - 1] = 1;
+    let Je2 = new Uint16Array(128);
+    for (let e3 = 0; e3 < 128; e3++) Je2[e3] = e3 <= 64 ? e3 * 128 : Math.round(8192 + 8192 * (e3 - 64) / 63);
+    let Ve2 = new Uint16Array(16384);
+    for (let e3 = 0; e3 < 16384; e3++) Ve2[e3] = e3 <= 8192 ? e3 : Math.round(8192 + 8192 * (e3 - 8192) / 8191);
+    let je2 = new Float32Array(16385), Ye2 = new Float32Array(16385);
+    je2[0] = 0, je2[je2.length - 1] = 1, Ye2[0] = 0, Ye2[Ye2.length - 1] = 1;
     for (let e3 = 1; e3 < 16384; e3++) {
-      let t3 = Math.min(1, -400 / 960 * Math.log(e3 / (We2.length - 1)) / Math.LN10);
-      $e2[e3] = 1 - t3, We2[We2.length - 1 - e3] = t3;
+      let t3 = Math.min(1, -400 / 960 * Math.log(e3 / (je2.length - 1)) / Math.LN10);
+      Ye2[e3] = 1 - t3, je2[je2.length - 1 - e3] = t3;
     }
-    var Ze2 = class {
+    var We2 = class {
       type;
       tables = Array();
       constructor(e3) {
         this.type = e3;
       }
       static fromType(e3) {
-        let t3 = it2[e3];
+        let t3 = st2[e3];
         if (t3) return t3;
-        let s3 = rt2.get(e3);
-        if (!s3) s3 = new nt2(e3), rt2.set(e3, s3);
+        let s3 = nt2.get(e3);
+        if (!s3) s3 = new tt2(e3), nt2.set(e3, s3);
         return s3;
       }
       isIdentical(e3) {
-        return e3 === this || e3.type === this.type && this.type !== G2.custom;
+        return e3 === this || e3.type === this.type && this.type !== K2.custom;
       }
       toString() {
-        return Object.keys(G2).find((e3) => G2[e3] === this.type) ?? this.type.toString();
+        return Object.keys(K2).find((e3) => K2[e3] === this.type) ?? this.type.toString();
       }
       buildTables() {
         for (let e3 = 0; e3 < 4; e3++) {
@@ -1487,32 +1487,32 @@
           this.tables[e3] = n3;
         }
       }
-    }, Xe2 = class extends Ze2 {
+    }, $e2 = class extends We2 {
       constructor() {
-        super(G2.linear), this.buildTables();
+        super(K2.linear), this.buildTables();
       }
       evaluate(e3, t3) {
         return t3 ? e3 * 2 - 1 : e3;
       }
-    }, et2 = class extends Ze2 {
+    }, Ze2 = class extends We2 {
       constructor() {
-        super(G2.concave), this.buildTables();
+        super(K2.concave), this.buildTables();
       }
       evaluate(e3, t3) {
-        if (t3 && (e3 = e3 * 2 - 1) < 0) return -We2[Math.trunc(e3 * -16384)];
-        return We2[Math.trunc(e3 * 16384)];
+        if (t3 && (e3 = e3 * 2 - 1) < 0) return -je2[Math.trunc(e3 * -16384)];
+        return je2[Math.trunc(e3 * 16384)];
       }
-    }, tt2 = class extends Ze2 {
+    }, Xe2 = class extends We2 {
       constructor() {
-        super(G2.convex), this.buildTables();
+        super(K2.convex), this.buildTables();
       }
       evaluate(e3, t3) {
-        if (t3 && (e3 = e3 * 2 - 1) < 0) return -$e2[Math.trunc(e3 * -16384)];
-        return $e2[Math.trunc(e3 * 16384)];
+        if (t3 && (e3 = e3 * 2 - 1) < 0) return -Ye2[Math.trunc(e3 * -16384)];
+        return Ye2[Math.trunc(e3 * 16384)];
       }
-    }, st2 = class extends Ze2 {
+    }, et2 = class extends We2 {
       constructor() {
-        super(G2.switch), this.buildTables();
+        super(K2.switch), this.buildTables();
       }
       evaluate(e3, t3) {
         return e3 = +(e3 >= 0.5), t3 ? e3 * 2 - 1 : e3;
@@ -1527,7 +1527,7 @@
           this.tables[e3] = n3;
         }
       }
-    }, nt2 = class extends Ze2 {
+    }, tt2 = class extends We2 {
       constructor(e3) {
         super(e3), this.buildTables();
       }
@@ -1535,23 +1535,23 @@
         return 0;
       }
     };
-    let it2 = [new Xe2(), new et2(), new tt2(), new st2()], rt2 = /* @__PURE__ */ new Map(), at2, ot2 = /* @__PURE__ */ new WeakMap();
-    var lt2 = class e3 extends Ze2 {
+    let st2 = [new $e2(), new Ze2(), new Xe2(), new et2()], nt2 = /* @__PURE__ */ new Map(), it2, rt2 = /* @__PURE__ */ new WeakMap();
+    var at2 = class e3 extends We2 {
       name;
       linkedTo = Array();
       data;
       constructor(t3, s3 = "") {
-        super(G2.custom), this.name = s3, at2 ? (this.data = at2, at2 = void 0) : this.data = e3.pack(t3);
+        super(K2.custom), this.name = s3, it2 ? (this.data = it2, it2 = void 0) : this.data = e3.pack(t3);
       }
       get useCount() {
         return this.linkedTo.length;
       }
       get points() {
-        let e4 = ot2.get(this);
+        let e4 = rt2.get(this);
         if (!e4) {
           let t3 = this.pointCount, s3 = Array(t3);
           for (let e5 = 0; e5 < t3; e5++) s3[e5] = Object.freeze({ x: this.data[33 + e5], y: this.data[33 + t3 + e5] });
-          e4 = Object.freeze(s3), ot2.set(this, e4);
+          e4 = Object.freeze(s3), rt2.set(this, e4);
         }
         return e4;
       }
@@ -1571,7 +1571,7 @@
         return e3.fromPacked(t3.data, t3.name);
       }
       static fromPacked(t3, s3) {
-        return at2 = t3, new e3([], s3);
+        return it2 = t3, new e3([], s3);
       }
       static pack(t3) {
         if (t3.length > 65535) throw Error(`A custom curve can have at most 65535 points, got ${t3.length}.`);
@@ -1602,10 +1602,10 @@
       }
       unlinkFrom(e4) {
         let t3 = this.linkedTo.indexOf(e4);
-        t3 === -1 ? T2.warn(`Cannot unlink ${"soundBankInfo" in e4 ? "the default modulators" : e4.name} from curve ${this.toString()}: not linked.`) : this.linkedTo.splice(t3, 1);
+        t3 === -1 ? P2.warn(`Cannot unlink ${"soundBankInfo" in e4 ? "the default modulators" : e4.name} from curve ${this.toString()}: not linked.`) : this.linkedTo.splice(t3, 1);
       }
       setPoints(t3) {
-        this.data = e3.pack(t3), ot2.delete(this);
+        this.data = e3.pack(t3), rt2.delete(this);
       }
       isIdentical(t3) {
         if (t3 === this) return true;
@@ -1642,15 +1642,15 @@
       evaluate(e4, t3) {
         return this.getValue(Math.round(e4 * 16384), t3, false);
       }
-    }, ct2 = class e3 {
+    }, ot2 = class e3 {
       isBipolar;
       isNegative;
       index;
       isCC;
       user;
       storedCurve;
-      constructor(e4 = q2.noController, t3 = G2.linear, s3 = false, n3 = false, i3 = false) {
-        this.isBipolar = n3, this.isNegative = i3, this.index = e4, this.isCC = s3, this.storedCurve = "number" == typeof t3 ? Ze2.fromType(t3) : t3;
+      constructor(e4 = U2.noController, t3 = K2.linear, s3 = false, n3 = false, i3 = false) {
+        this.isBipolar = n3, this.isNegative = i3, this.index = e4, this.isCC = s3, this.storedCurve = "number" == typeof t3 ? We2.fromType(t3) : t3;
       }
       get curve() {
         return this.storedCurve;
@@ -1658,8 +1658,8 @@
       set curve(e4) {
         let t3 = this.user;
         if (t3) {
-          if (this.storedCurve instanceof lt2) this.storedCurve.unlinkFrom(t3);
-          if (e4 instanceof lt2) e4.linkTo(t3);
+          if (this.storedCurve instanceof at2) this.storedCurve.unlinkFrom(t3);
+          if (e4 instanceof at2) e4.linkTo(t3);
         }
         this.storedCurve = e4;
       }
@@ -1667,24 +1667,24 @@
         return this.curve.type;
       }
       set curveType(e4) {
-        this.curve = Ze2.fromType(e4);
+        this.curve = We2.fromType(e4);
       }
       get sourceName() {
-        return this.isCC ? Object.keys(P2).find((e4) => P2[e4] === this.index) ?? this.index.toString() : Object.keys(q2).find((e4) => q2[e4] === this.index) ?? this.index.toString();
+        return this.isCC ? Object.keys(N2).find((e4) => N2[e4] === this.index) ?? this.index.toString() : Object.keys(U2).find((e4) => U2[e4] === this.index) ?? this.index.toString();
       }
       static fromSourceEnum(t3) {
-        let s3 = Je2(t3, 9), n3 = Je2(t3, 8), i3 = Je2(t3, 7), r3 = t3 & 127, a3 = t3 >> 10 & 63;
+        let s3 = ze2(t3, 9), n3 = ze2(t3, 8), i3 = ze2(t3, 7), r3 = t3 & 127, a3 = t3 >> 10 & 63;
         return new e3(r3, a3, i3, s3, n3);
       }
       static copyFrom(t3) {
         let s3 = t3.curve;
-        return new e3(t3.index, s3 instanceof lt2 && Object.isFrozen(s3) ? lt2.copyFrom(s3) : s3, t3.isCC, t3.isBipolar, t3.isNegative);
+        return new e3(t3.index, s3 instanceof at2 && Object.isFrozen(s3) ? at2.copyFrom(s3) : s3, t3.isCC, t3.isBipolar, t3.isNegative);
       }
       toString() {
         return `${this.sourceName} ${this.curve.toString()} ${this.isBipolar ? "bipolar" : "unipolar"} ${this.isNegative ? "negative" : "positive"}`;
       }
       toSourceEnum() {
-        return this.curveType << 10 | Ve2(this.isBipolar) << 9 | Ve2(this.isNegative) << 8 | Ve2(this.isCC) << 7 | this.index;
+        return this.curveType << 10 | He2(this.isBipolar) << 9 | He2(this.isNegative) << 8 | He2(this.isCC) << 7 | this.index;
       }
       isIdentical(e4) {
         return this.index === e4.index && this.isNegative === e4.isNegative && this.isCC === e4.isCC && this.isBipolar === e4.isBipolar && this.curve.isIdentical(e4.curve);
@@ -1694,57 +1694,57 @@
       }
       getValue(e4, t3, s3) {
         let n3;
-        if (this.isCC) n3 = je2[e4.midiControllers[this.index] >> 7];
+        if (this.isCC) n3 = Je2[e4.midiControllers[this.index] >> 7];
         else switch (this.index) {
           default:
             n3 = 16384;
             break;
-          case q2.noteOnVelocity:
-            n3 = je2[s3.velocity];
+          case U2.noteOnVelocity:
+            n3 = Je2[s3.velocity];
             break;
-          case q2.noteOnKeyNum:
-            n3 = je2[s3.targetKey];
+          case U2.noteOnKeyNum:
+            n3 = Je2[s3.targetKey];
             break;
-          case q2.polyPressure:
-            n3 = je2[e4.polyPressures[s3.midiNote]];
+          case U2.polyPressure:
+            n3 = Je2[e4.polyPressures[s3.midiNote]];
             break;
-          case q2.channelPressure:
-            n3 = je2[e4.midiParameters.pressure];
+          case U2.channelPressure:
+            n3 = Je2[e4.midiParameters.pressure];
             break;
-          case q2.pitchWheel:
-            n3 = Ye2[t3];
+          case U2.pitchWheel:
+            n3 = Ve2[t3];
             break;
-          case q2.pitchWheelRange:
-            n3 = Ye2[Math.min(16383, Math.floor(e4.midiParameters.pitchWheelRange * 128))];
+          case U2.pitchWheelRange:
+            n3 = Ve2[Math.min(16383, Math.floor(e4.midiParameters.pitchWheelRange * 128))];
             break;
-          case q2.modulationDepthRange:
-            n3 = Ye2[Math.min(16383, Math.round(e4.midiParameters.modulationDepth * 1.28) * 8)];
+          case U2.modulationDepthRange:
+            n3 = Ve2[Math.min(16383, Math.round(e4.midiParameters.modulationDepth * 1.28) * 8)];
         }
         let i3 = this.storedCurve;
-        return i3 instanceof lt2 ? i3.getValue(n3, this.isBipolar, this.isNegative) : i3.tables[(this.isBipolar ? 2 : 0) | (this.isNegative ? 1 : 0)][n3];
+        return i3 instanceof at2 ? i3.getValue(n3, this.isBipolar, this.isNegative) : i3.tables[(this.isBipolar ? 2 : 0) | (this.isNegative ? 1 : 0)][n3];
       }
     };
-    function ut2(e3, t3, s3, n3, i3) {
-      return new ct2(i3, e3, n3, t3, s3).toSourceEnum();
+    function lt2(e3, t3, s3, n3, i3) {
+      return new ot2(i3, e3, n3, t3, s3).toSourceEnum();
     }
-    let pt2 = ut2(G2.linear, true, false, true, P2.filterResonance), dt2 = ut2(G2.switch, false, false, true, P2.filterResonance);
-    var z2 = class e3 {
+    let ct2 = lt2(K2.linear, true, false, true, N2.filterResonance), ut2 = lt2(K2.switch, false, false, true, N2.filterResonance);
+    var J2 = class e3 {
       destination;
       transformAmount = 0;
       transformType = 0;
       primarySource;
       secondarySource;
-      constructor(e4 = new ct2(), t3 = new ct2(), s3 = N2.invalid, n3 = 0, i3 = 0) {
+      constructor(e4 = new ot2(), t3 = new ot2(), s3 = q2.invalid, n3 = 0, i3 = 0) {
         this.primarySource = e4, this.secondarySource = t3, this.destination = s3, this.transformAmount = n3, this.transformType = i3;
       }
       get usesCustomCurve() {
-        return this.primarySource.curveType === G2.custom || this.secondarySource.curveType === G2.custom;
+        return this.primarySource.curveType === K2.custom || this.secondarySource.curveType === K2.custom;
       }
       get isMissingCurve() {
-        return this.primarySource.curveType === G2.custom && !(this.primarySource.curve instanceof lt2) || this.secondarySource.curveType === G2.custom && !(this.secondarySource.curve instanceof lt2);
+        return this.primarySource.curveType === K2.custom && !(this.primarySource.curve instanceof at2) || this.secondarySource.curveType === K2.custom && !(this.secondarySource.curve instanceof at2);
       }
       get destinationName() {
-        return Object.keys(N2).find((e4) => N2[e4] === this.destination);
+        return Object.keys(q2).find((e4) => q2[e4] === this.destination);
       }
       static isIdentical(e4, t3, s3 = false) {
         return e4.primarySource.isIdentical(t3.primarySource) && e4.secondarySource.isIdentical(t3.secondarySource) && e4.destination === t3.destination && e4.transformType === t3.transformType && (!s3 || e4.transformAmount === t3.transformAmount);
@@ -1753,25 +1753,25 @@
         return t3.filter((s3, n3) => !t3.some((t4, i3) => i3 > n3 && e3.isIdentical(s3, t4)));
       }
       static copyFrom(t3) {
-        return new e3(ct2.copyFrom(t3.primarySource), ct2.copyFrom(t3.secondarySource), t3.destination, t3.transformAmount, t3.transformType);
+        return new e3(ot2.copyFrom(t3.primarySource), ot2.copyFrom(t3.secondarySource), t3.destination, t3.transformAmount, t3.transformType);
       }
       static checkAddable(e4, t3 = []) {
         let s3 = /* @__PURE__ */ new Set();
         for (let n3 of e4) {
           if (Object.isFrozen(n3)) throw Error("The standard default modulators are for comparing only. Add copies of them instead, and the custom curves of the copies to the sound bank.");
-          if (s3.has(n3) || !t3.includes(n3) && (n3.primarySource.user || n3.secondarySource.user)) throw Error(Ct2);
+          if (s3.has(n3) || !t3.includes(n3) && (n3.primarySource.user || n3.secondarySource.user)) throw Error(vt2);
           s3.add(n3);
         }
       }
       linkCurves(e4) {
-        if (this.primarySource.user || this.secondarySource.user) throw Error(Ct2);
-        for (let t3 of [this.primarySource, this.secondarySource]) t3.user = e4, t3.curve instanceof lt2 && t3.curve.linkTo(e4);
+        if (this.primarySource.user || this.secondarySource.user) throw Error(vt2);
+        for (let t3 of [this.primarySource, this.secondarySource]) t3.user = e4, t3.curve instanceof at2 && t3.curve.linkTo(e4);
       }
       unlinkCurves() {
         for (let e4 of [this.primarySource, this.secondarySource]) {
           let t3 = e4.user;
           if (t3) {
-            if (e4.curve instanceof lt2) e4.curve.unlinkFrom(t3);
+            if (e4.curve instanceof at2) e4.curve.unlinkFrom(t3);
             e4.user = void 0;
           }
         }
@@ -1789,36 +1789,36 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       }
       writeExtended(e4, t3) {
         let s3 = this.primarySource, n3 = this.secondarySource;
-        d2(e4, s3.curveType === G2.custom ? t3(s3.curve) : 0), d2(e4, n3.curveType === G2.custom ? t3(n3.curve) : 0), d2(e4, 0), d2(e4, 0);
+        d2(e4, s3.curveType === K2.custom ? t3(s3.curve) : 0), d2(e4, n3.curveType === K2.custom ? t3(n3.curve) : 0), d2(e4, 0), d2(e4, 0);
       }
       sumTransform(t3) {
         let s3 = e3.copyFrom(this);
         return s3.transformAmount += t3.transformAmount, s3;
       }
     };
-    let ht2 = /* @__PURE__ */ new Set([q2.noController, q2.noteOnVelocity, q2.noteOnKeyNum, q2.polyPressure, q2.channelPressure, q2.pitchWheel, q2.pitchWheelRange, q2.modulationDepthRange]), gt2 = (e3) => e3.isCC ? e3.index === 0 || e3.index === 6 || e3.index === 32 || e3.index === 38 || e3.index >= 98 && e3.index <= 101 || e3.index >= 120 : !ht2.has(e3.index);
-    var At2 = class extends z2 {
+    let pt2 = /* @__PURE__ */ new Set([U2.noController, U2.noteOnVelocity, U2.noteOnKeyNum, U2.polyPressure, U2.channelPressure, U2.pitchWheel, U2.pitchWheelRange, U2.modulationDepthRange]), dt2 = (e3) => e3.isCC ? e3.index === 0 || e3.index === 6 || e3.index === 32 || e3.index === 38 || e3.index >= 98 && e3.index <= 101 || e3.index >= 120 : !pt2.has(e3.index);
+    var ht2 = class extends J2 {
       constructor(e3, t3, s3, n3, i3) {
-        super(ct2.fromSourceEnum(e3), ct2.fromSourceEnum(t3), s3, n3, i3);
-        if (this.destination > Qe || gt2(this.primarySource) || gt2(this.secondarySource)) this.destination = N2.invalid;
+        super(ot2.fromSourceEnum(e3), ot2.fromSourceEnum(t3), s3, n3, i3);
+        if (this.destination > Se || dt2(this.primarySource) || dt2(this.secondarySource)) this.destination = q2.invalid;
       }
     };
-    let mt2 = [new At2(ut2(G2.concave, false, true, false, q2.noteOnVelocity), 0, N2.initialAttenuation, 960, 0), new At2(129, q2.modulationDepthRange, N2.vibLfoToPitch, 1600, 0), new At2(ut2(G2.concave, false, true, true, P2.mainVolume), 0, N2.initialAttenuation, 960, 0), new At2(526, 16, N2.fineTune, 12700, 0), new At2(650, 0, N2.pan, 500, 0), new At2(ut2(G2.concave, false, true, true, P2.expression), 0, N2.initialAttenuation, 960, 0), new At2(219, 0, N2.reverbEffectsSend, 1e3, 0), new At2(221, 0, N2.chorusEffectsSend, 1e3, 0)], ft2 = (e3, t3) => new lt2(t3.map(([e4, y3]) => ({ x: je2[e4], y: y3 })), e3), yt2 = ft2("Attack time", [[0, 0], [64, 8192], [69, 8192], [70, 8260], [72, 8453], [74, 8661], [77, 8988], [81, 9444], [87, 10149], [95, 11112], [105, 12337], [119, 14075], [127, 15074]]), bt2 = ft2("Decay and release time", [[0, 0], [64, 8192], [65, 8263], [66, 8290], [67, 8297], [110, 8297], [111, 8309], [113, 8387], [114, 8434], [115, 8488], [116, 8548], [117, 8618], [118, 8697], [119, 8789], [120, 8896], [121, 9023], [122, 9176], [123, 9363], [124, 9601], [125, 9919], [126, 10384], [127, 11205]]), vt2 = (e3, t3, s3) => new z2(new ct2(e3, t3, true, true), new ct2(), s3, 9600), It2 = [vt2(P2.attackTime, yt2, N2.attackVolEnv), vt2(P2.decayTime, bt2, N2.decayVolEnv), vt2(P2.releaseTime, bt2, N2.releaseVolEnv), new At2(ut2(G2.linear, true, false, true, P2.brightness), 0, N2.initialFilterFc, 4800, 0), new At2(pt2, dt2, N2.filterQOffset, 250, 0), new At2(ut2(G2.switch, false, false, true, P2.softPedal), 0, N2.initialFilterFc, -1200, 0), new At2(222, 0, N2.variationEffectsSend, 1e3, 0)], Ct2 = "This modulator already belongs to a zone or to the default modulators. Add a copy instead.", kt2 = Object.freeze([...mt2, ...It2]);
-    for (let e3 of kt2) Object.freeze(e3.primarySource.curve), Object.freeze(e3.secondarySource.curve), Object.freeze(e3.primarySource), Object.freeze(e3.secondarySource), Object.freeze(e3);
-    function wt(e3) {
+    let gt2 = [new ht2(lt2(K2.concave, false, true, false, U2.noteOnVelocity), 0, q2.initialAttenuation, 960, 0), new ht2(129, U2.modulationDepthRange, q2.vibLfoToPitch, 1600, 0), new ht2(lt2(K2.concave, false, true, true, N2.mainVolume), 0, q2.initialAttenuation, 960, 0), new ht2(526, 16, q2.fineTune, 12700, 0), new ht2(650, 0, q2.pan, 500, 0), new ht2(lt2(K2.concave, false, true, true, N2.expression), 0, q2.initialAttenuation, 960, 0), new ht2(219, 0, q2.reverbEffectsSend, 1e3, 0), new ht2(221, 0, q2.chorusEffectsSend, 1e3, 0)], At2 = (e3, t3) => new at2(t3.map(([e4, y3]) => ({ x: Je2[e4], y: y3 })), e3), mt2 = At2("Attack time", [[0, 0], [64, 8192], [69, 8192], [70, 8260], [72, 8453], [74, 8661], [77, 8988], [81, 9444], [87, 10149], [95, 11112], [105, 12337], [119, 14075], [127, 15074]]), ft2 = At2("Decay and release time", [[0, 0], [64, 8192], [65, 8263], [66, 8290], [67, 8297], [110, 8297], [111, 8309], [113, 8387], [114, 8434], [115, 8488], [116, 8548], [117, 8618], [118, 8697], [119, 8789], [120, 8896], [121, 9023], [122, 9176], [123, 9363], [124, 9601], [125, 9919], [126, 10384], [127, 11205]]), yt2 = (e3, t3, s3) => new J2(new ot2(e3, t3, true, true), new ot2(), s3, 9600), bt2 = [yt2(N2.attackTime, mt2, q2.attackVolEnv), yt2(N2.decayTime, ft2, q2.decayVolEnv), yt2(N2.releaseTime, ft2, q2.releaseVolEnv), new ht2(lt2(K2.linear, true, false, true, N2.brightness), 0, q2.initialFilterFc, 4800, 0), new ht2(ct2, ut2, q2.filterQOffset, 250, 0), new ht2(lt2(K2.switch, false, false, true, N2.softPedal), 0, q2.initialFilterFc, -1200, 0), new ht2(222, 0, q2.variationEffectsSend, 1e3, 0)], vt2 = "This modulator already belongs to a zone or to the default modulators. Add a copy instead.", It2 = Object.freeze([...gt2, ...bt2]);
+    for (let e3 of It2) Object.freeze(e3.primarySource.curve), Object.freeze(e3.secondarySource.curve), Object.freeze(e3.primarySource), Object.freeze(e3.secondarySource), Object.freeze(e3);
+    function Ct(e3) {
       let t3 = /* @__PURE__ */ new Map(), s3 = (e4) => {
         let s4 = e4.curve;
-        if (!(s4 instanceof lt2)) return ct2.copyFrom(e4);
+        if (!(s4 instanceof at2)) return ot2.copyFrom(e4);
         let n3 = t3.get(s4);
-        if (!n3) n3 = lt2.copyFrom(s4), t3.set(s4, n3);
-        return new ct2(e4.index, n3, e4.isCC, e4.isBipolar, e4.isNegative);
+        if (!n3) n3 = at2.copyFrom(s4), t3.set(s4, n3);
+        return new ot2(e4.index, n3, e4.isCC, e4.isBipolar, e4.isNegative);
       };
-      return { modulators: e3.map((e4) => new z2(s3(e4.primarySource), s3(e4.secondarySource), e4.destination, e4.transformAmount, e4.transformType)), curves: [...t3.values()] };
+      return { modulators: e3.map((e4) => new J2(s3(e4.primarySource), s3(e4.secondarySource), e4.destination, e4.transformAmount, e4.transformType)), curves: [...t3.values()] };
     }
-    function Et2() {
-      return wt(kt2);
+    function kt2() {
+      return Ct(It2);
     }
-    var Bt2 = class {
+    var wt2 = class {
       type;
       value = 0;
       constructor(e3, t3, s3 = true) {
@@ -1826,7 +1826,7 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         if (t3 === void 0) throw Error("No value provided.");
         this.value = Math.round(t3);
         if (s3) {
-          let t4 = Le2[e3];
+          let t4 = De2[e3];
           if (t4 !== void 0) this.value = Math.max(t4.min, Math.min(t4.max, this.value));
         }
       }
@@ -1834,111 +1834,111 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         p2(e3, this.type), p2(e3, this.value);
       }
       toString() {
-        return `${Object.keys(N2).find((e3) => N2[e3] === this.type)}: ${this.value}`;
+        return `${Object.keys(q2).find((e3) => q2[e3] === this.type)}: ${this.value}`;
       }
     };
-    let St2 = 5, _t2 = 0.4, Qt2 = () => new At2(pt2, dt2, N2.filterQOffset, 0, 0);
+    let Et2 = 5, Bt2 = 0.4, St2 = () => new ht2(ct2, ut2, q2.filterQOffset, 0, 0);
+    function _t2(e3) {
+      return e3.some((e4) => !Yt2(e4) && e4.destination === q2.initialFilterQ && e4.primarySource.isController(N2.filterResonance) && e4.primarySource.curveType <= K2.switch && e4.secondarySource.curveType <= K2.switch);
+    }
+    function Qt2(e3) {
+      return e3.isController(N2.attackTime) || e3.isController(N2.decayTime) || e3.isController(N2.releaseTime);
+    }
     function xt2(e3) {
-      return e3.some((e4) => !$t2(e4) && e4.destination === N2.initialFilterQ && e4.primarySource.isController(P2.filterResonance) && e4.primarySource.curveType <= G2.switch && e4.secondarySource.curveType <= G2.switch);
-    }
-    function Dt2(e3) {
-      return e3.isController(P2.attackTime) || e3.isController(P2.decayTime) || e3.isController(P2.releaseTime);
-    }
-    function Mt2(e3) {
       if (e3.transformType !== 0 || e3.secondarySource.toSourceEnum() !== 0) return false;
       let t3 = e3.primarySource.toSourceEnum();
-      return t3 === 219 && e3.destination === N2.reverbEffectsSend || t3 === 221 && e3.destination === N2.chorusEffectsSend;
+      return t3 === 219 && e3.destination === q2.reverbEffectsSend || t3 === 221 && e3.destination === q2.chorusEffectsSend;
     }
-    let Lt2 = 32;
+    let Dt2 = 32;
+    function Mt2(e3) {
+      return !e3.isCC && e3.index === U2.modulationDepthRange;
+    }
+    function Lt2(e3) {
+      return e3.destination === q2.modLfoToPitch || e3.destination === q2.vibLfoToPitch;
+    }
     function Tt2(e3) {
-      return !e3.isCC && e3.index === q2.modulationDepthRange;
+      if (!e3.primarySource.isController(N2.modulationWheel) || e3.secondarySource.toSourceEnum() !== 0 || !Lt2(e3) || e3.transformAmount < -1023 || e3.transformAmount > 1023) return;
+      e3.secondarySource.index = U2.modulationDepthRange, e3.transformAmount *= Dt2;
     }
     function Rt2(e3) {
-      return e3.destination === N2.modLfoToPitch || e3.destination === N2.vibLfoToPitch;
+      if (Mt2(e3.primarySource)) return;
+      if (!Mt2(e3.secondarySource)) return e3;
+      if (!e3.primarySource.isController(N2.modulationWheel) || !Lt2(e3) || e3.secondarySource.toSourceEnum() !== U2.modulationDepthRange) return;
+      let t3 = J2.copyFrom(e3);
+      return t3.secondarySource.index = U2.noController, t3.secondarySource.curveType = K2.linear, t3.secondarySource.isBipolar = false, t3.secondarySource.isNegative = false, t3.transformAmount = Math.max(-1023, Math.min(1023, Math.round(e3.transformAmount / Dt2))), t3;
     }
     function Pt2(e3) {
-      if (!e3.primarySource.isController(P2.modulationWheel) || e3.secondarySource.toSourceEnum() !== 0 || !Rt2(e3) || e3.transformAmount < -1023 || e3.transformAmount > 1023) return;
-      e3.secondarySource.index = q2.modulationDepthRange, e3.transformAmount *= Lt2;
+      return e3 <= q2.endOper;
     }
     function Ot2(e3) {
-      if (Tt2(e3.primarySource)) return;
-      if (!Tt2(e3.secondarySource)) return e3;
-      if (!e3.primarySource.isController(P2.modulationWheel) || !Rt2(e3) || e3.secondarySource.toSourceEnum() !== q2.modulationDepthRange) return;
-      let t3 = z2.copyFrom(e3);
-      return t3.secondarySource.index = q2.noController, t3.secondarySource.curveType = G2.linear, t3.secondarySource.isBipolar = false, t3.secondarySource.isNegative = false, t3.transformAmount = Math.max(-1023, Math.min(1023, Math.round(e3.transformAmount / Lt2))), t3;
-    }
-    function Nt2(e3) {
-      return e3 <= N2.endOper;
-    }
-    function Ft2(e3) {
       return e3.sampleRate !== 0;
     }
-    function qt2(e3, t3 = false) {
-      return !$t2(e3, t3) && e3.destination <= N2.endOper && !e3.usesCustomCurve && Ot2(e3) !== void 0;
+    function Nt2(e3, t3 = false) {
+      return !Yt2(e3, t3) && e3.destination <= q2.endOper && !e3.usesCustomCurve && Rt2(e3) !== void 0;
+    }
+    function Ft2(e3) {
+      return Math.max(-32768, Math.min(1e3, e3 * Et2));
+    }
+    function qt2(e3) {
+      return Math.round(e3 / Et2);
     }
     function Gt2(e3) {
-      return Math.max(-32768, Math.min(1e3, e3 * St2));
+      return Math.round(e3 * Bt2);
     }
-    function Ut2(e3) {
-      return Math.round(e3 / St2);
-    }
-    function Kt2(e3) {
-      return Math.round(e3 * _t2);
-    }
-    function zt2(e3, t3 = false) {
+    function Ut2(e3, t3 = false) {
       let s3 = Array();
       for (let n3 of e3) {
-        if (!qt2(n3, t3)) continue;
-        let e4 = Ot2(n3) ?? n3, i3 = Mt2(e4) ? Ut2(e4.transformAmount) : e4.transformAmount;
+        if (!Nt2(n3, t3)) continue;
+        let e4 = Rt2(n3) ?? n3, i3 = xt2(e4) ? qt2(e4.transformAmount) : e4.transformAmount;
         if (i3 === e4.transformAmount) s3.push(e4);
         else {
-          let t4 = z2.copyFrom(e4);
+          let t4 = J2.copyFrom(e4);
           t4.transformAmount = i3, s3.push(t4);
         }
       }
       return s3;
     }
-    function Ht2(e3) {
+    function Kt2(e3) {
       let t3 = [...e3.defaultModulators];
-      for (let e4 of kt2) {
-        let s3 = t3.findIndex((t4) => z2.isIdentical(e4, t4, true));
+      for (let e4 of It2) {
+        let s3 = t3.findIndex((t4) => J2.isIdentical(e4, t4, true));
         if (s3 === -1) return true;
         t3.splice(s3, 1);
       }
       return t3.length > 0;
     }
-    function Jt2(e3) {
+    function zt2(e3) {
       return e3.isGMGSDrum ? 128 : Math.max(0, Math.min(127, e3.bankMSB === 0 ? e3.bankLSB : e3.bankMSB));
     }
-    function Vt2(e3) {
+    function Ht2(e3) {
       for (let t3 of e3) {
-        Pt2(t3);
-        if (Mt2(t3)) t3.transformAmount = Gt2(t3.transformAmount);
+        Tt2(t3);
+        if (xt2(t3)) t3.transformAmount = Ft2(t3.transformAmount);
       }
     }
-    function jt2(e3) {
+    function Jt2(e3) {
       if (e3.length === 0) return { modulators: [], curves: [] };
-      let t3 = Et2(), s3 = e3.filter((e4) => !$t2(e4)), n3 = s3.some((e4) => Dt2(e4.primarySource) || Dt2(e4.secondarySource)), i3 = s3.some((e4) => e4.primarySource.isController(P2.variationDepth) || e4.secondarySource.isController(P2.variationDepth)), r3 = t3.modulators.filter((e4) => e4.destination === N2.variationEffectsSend ? !i3 : !n3 && Dt2(e4.primarySource));
+      let t3 = kt2(), s3 = e3.filter((e4) => !Yt2(e4)), n3 = s3.some((e4) => Qt2(e4.primarySource) || Qt2(e4.secondarySource)), i3 = s3.some((e4) => e4.primarySource.isController(N2.variationDepth) || e4.secondarySource.isController(N2.variationDepth)), r3 = t3.modulators.filter((e4) => e4.destination === q2.variationEffectsSend ? !i3 : !n3 && Qt2(e4.primarySource));
       return { modulators: r3, curves: t3.curves.filter((e4) => r3.some((t4) => t4.primarySource.curve === e4 || t4.secondarySource.curve === e4)) };
     }
-    function Yt2(e3, t3, s3 = false) {
-      let n3 = e3.filter((e4) => qt2(e4, s3));
+    function Vt2(e3, t3, s3 = false) {
+      let n3 = e3.filter((e4) => Nt2(e4, s3));
       return { lost: e3.filter((e4) => {
-        if ($t2(e4, s3)) return false;
-        if (!qt2(e4, s3)) return !t3.some((t4) => z2.isIdentical(t4, e4, true));
-        if (!Tt2(e4.secondarySource)) return false;
-        let n4 = z2.copyFrom(Ot2(e4) ?? e4);
-        Pt2(n4);
-        return !z2.isIdentical(n4, e4, true);
-      }), added: t3.filter((t4) => !e3.some((e4) => z2.isIdentical(t4, e4, true))).length, changedSends: n3.filter((e4) => Mt2(e4) && Gt2(Ut2(e4.transformAmount)) !== e4.transformAmount).length };
+        if (Yt2(e4, s3)) return false;
+        if (!Nt2(e4, s3)) return !t3.some((t4) => J2.isIdentical(t4, e4, true));
+        if (!Mt2(e4.secondarySource)) return false;
+        let n4 = J2.copyFrom(Rt2(e4) ?? e4);
+        Tt2(n4);
+        return !J2.isIdentical(n4, e4, true);
+      }), added: t3.filter((t4) => !e3.some((e4) => J2.isIdentical(t4, e4, true))).length, changedSends: n3.filter((e4) => xt2(e4) && Ft2(qt2(e4.transformAmount)) !== e4.transformAmount).length };
     }
-    let Wt2 = new Set(Object.values(N2));
-    Wt2.delete(N2.invalid), Wt2.delete(N2.endOper);
-    function $t2(e3, t3 = false) {
-      return !Wt2.has(e3.destination) || Te2.has(e3.destination) || t3 && De2.has(e3.destination) || e3.transformType !== Re2.linear && e3.transformType !== Re2.absolute || [e3.primarySource, e3.secondarySource].some((e4) => e4.curveType > G2.custom || gt2(e4));
+    let jt2 = new Set(Object.values(q2));
+    jt2.delete(q2.invalid), jt2.delete(q2.endOper);
+    function Yt2(e3, t3 = false) {
+      return !jt2.has(e3.destination) || Me2.has(e3.destination) || t3 && Qe2.has(e3.destination) || e3.transformType !== Le2.linear && e3.transformType !== Le2.absolute || [e3.primarySource, e3.secondarySource].some((e4) => e4.curveType > K2.custom || dt2(e4));
     }
-    let Zt2 = (e3) => `Sample decoding error in "${e3}". The data is damaged or unsupported, or BasicSoundBank.ready wasn't awaited.`, Xt2 = (e3) => `Sample "${e3}" has no audio data. It was loaded without sample data or its data was released.`;
-    var es2 = class {
+    let Wt2 = (e3) => `Sample decoding error in "${e3}". The data is damaged or unsupported, or BasicSoundBank.ready wasn't awaited.`, $t2 = (e3) => `Sample "${e3}" has no audio data. It was loaded without sample data or its data was released.`;
+    var Zt2 = class {
       name;
       sampleRate;
       originalKey;
@@ -1962,7 +1962,7 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         return this.length;
       }
       get isLinked() {
-        return this.sampleType === F2.rightSample || this.sampleType === F2.leftSample || this.sampleType === F2.linkedSample;
+        return this.sampleType === G2.rightSample || this.sampleType === G2.leftSample || this.sampleType === G2.linkedSample;
       }
       get useCount() {
         return this.linkedTo.length;
@@ -2000,22 +2000,22 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         }
       }
       unlinkSample() {
-        this.setSampleType(F2.monoSample);
+        this.setSampleType(G2.monoSample);
       }
       setLinkedSample(e3, t3) {
         if (e3.linkedSample) throw Error(`${e3.name} is linked to ${e3.linkedSample.name}. Unlink it first.`);
         if (this === e3) throw Error(`${e3.name} cannot be linked to itself.`);
-        if (t3 !== F2.leftSample && t3 !== F2.rightSample && t3 !== F2.linkedSample) throw Error("Invalid sample type: " + t3);
+        if (t3 !== G2.leftSample && t3 !== G2.rightSample && t3 !== G2.linkedSample) throw Error("Invalid sample type: " + t3);
         this.linkedSample = e3, e3.linkedSample = this;
         switch (t3) {
-          case F2.leftSample:
-            this.setSampleType(F2.leftSample), e3.setSampleType(F2.rightSample);
+          case G2.leftSample:
+            this.setSampleType(G2.leftSample), e3.setSampleType(G2.rightSample);
             break;
-          case F2.rightSample:
-            this.setSampleType(F2.rightSample), e3.setSampleType(F2.leftSample);
+          case G2.rightSample:
+            this.setSampleType(G2.rightSample), e3.setSampleType(G2.leftSample);
             break;
-          case F2.linkedSample:
-            this.setSampleType(F2.linkedSample), e3.setSampleType(F2.linkedSample);
+          case G2.linkedSample:
+            this.setSampleType(G2.linkedSample), e3.setSampleType(G2.linkedSample);
         }
       }
       linkTo(e3) {
@@ -2023,42 +2023,42 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       }
       unlinkFrom(e3) {
         let t3 = this.linkedTo.indexOf(e3);
-        t3 === -1 ? T2.warn(`Cannot unlink ${e3.name} from ${this.name}: not linked.`) : this.linkedTo.splice(t3, 1);
+        t3 === -1 ? P2.warn(`Cannot unlink ${e3.name} from ${this.name}: not linked.`) : this.linkedTo.splice(t3, 1);
       }
       getAudioData() {
-        if (!this.hasData) throw Error(Xt2(this.name));
+        if (!this.hasData) throw Error($t2(this.name));
         let e3 = this.getPlayableAudio();
-        if (!e3) throw Error(Zt2(this.name));
+        if (!e3) throw Error(Wt2(this.name));
         return e3;
       }
       getPlayableAudio() {
         if (this.audioData || this.decodeFailed) return this.audioData;
         if (this.rawData) try {
           return this.audioData = function(e3, t3) {
-            let s3 = ye2(e3);
+            let s3 = me2(e3);
             if ((s3.kind === "wav" || s3.kind === "vorbis") && s3.channels !== 1) throw Error(`Expected one channel, got ${s3.channels}.`);
-            let [n3] = be2(e3);
+            let [n3] = fe2(e3);
             if (n3.length === t3) return n3;
             let i3 = new Float32Array(t3);
             return i3.set(n3.subarray(0, t3)), i3;
           }(this.rawData, this.length), this.audioData;
         } catch (e3) {
-          T2.warn(`${Zt2(this.name)} Reason: ${e3.message}`);
+          P2.warn(`${Wt2(this.name)} Reason: ${e3.message}`);
         }
-        else T2.warn(`${Xt2(this.name)} It plays as silence.`);
+        else P2.warn(`${$t2(this.name)} It plays as silence.`);
         this.decodeFailed = true;
       }
       setAudioData(e3, t3) {
         this.rawData = void 0, this.audioData = e3, this.length = e3.length, this.sampleRate = t3, this.decodeFailed = false;
       }
-    }, ts2 = class extends class {
+    }, Xt2 = class extends class {
     } {
       constructor() {
-        super("", 44100, 60, 0, F2.monoSample, 0, 0);
+        super("", 44100, 60, 0, G2.monoSample, 0, 0);
       }
     };
-    let ss2 = 32768;
-    var ns2 = class extends class {
+    let es2 = 32768;
+    var ts2 = class extends class {
     } {
       linkedSampleIndex;
       constructor(e3, t3, s3, n3, i3, r3, a3, o3) {
@@ -2067,10 +2067,10 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       getLinkedSample(e3) {
         if (this.linkedSample || !this.isLinked) return;
         let t3 = e3[this.linkedSampleIndex];
-        t3 ? t3.linkedSample ? (T2.info(`%cInvalid linked sample for ${this.name}: ${t3.name} is already linked to ${t3.linkedSample.name}`, C2.warn), this.unlinkSample()) : t3 === this ? (T2.info(`%cInvalid linked sample for ${this.name}: linked to itself.`, C2.warn), this.unlinkSample()) : e3[t3.linkedSampleIndex] === this ? this.setLinkedSample(t3, this.sampleType) : (T2.info(`%cInvalid linked sample for ${this.name}: ${t3.name} doesn't link back to it.`, C2.warn), this.unlinkSample()) : (T2.info(`%cInvalid linked sample for ${this.name}. Setting to mono.`, C2.warn), this.unlinkSample());
+        t3 ? t3.linkedSample ? (P2.info(`%cInvalid linked sample for ${this.name}: ${t3.name} is already linked to ${t3.linkedSample.name}`, C2.warn), this.unlinkSample()) : t3 === this ? (P2.info(`%cInvalid linked sample for ${this.name}: linked to itself.`, C2.warn), this.unlinkSample()) : e3[t3.linkedSampleIndex] === this ? this.setLinkedSample(t3, this.sampleType) : (P2.info(`%cInvalid linked sample for ${this.name}: ${t3.name} doesn't link back to it.`, C2.warn), this.unlinkSample()) : (P2.info(`%cInvalid linked sample for ${this.name}. Setting to mono.`, C2.warn), this.unlinkSample());
       }
     };
-    function is2(e3, t3, s3, n3, i3) {
+    function ss2(e3, t3, s3, n3, i3) {
       let r3 = e3.currentIndex, a3 = f2(e3, 20);
       if (i3 && a3.length === 20) a3 += m2(i3, 20, r3);
       let o3 = l2(e3, 4), u3 = l2(e3, 4), p3 = l2(e3, 4), d3 = l2(e3, 4), h3 = l2(e3, 4), g3 = e3[e3.currentIndex++];
@@ -2084,8 +2084,8 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       }
       let C3 = !(t3 instanceof A2), k3 = !n3 && !C3 && (v3 & 16) > 0;
       if (!n3 && !k3) p3 = Math.max(0, p3 - o3), d3 = Math.max(0, d3 - o3);
-      let w3 = new ns2(a3, h3, g3, y3, b3, v3 & ~(16 | (n3 ? ss2 : 0)), p3, d3);
-      if (h3 === 0) T2.warn(`Sample ${a3} is invalid: Sample rate is 0 Hz.`);
+      let w3 = new ts2(a3, h3, g3, y3, b3, v3 & ~(16 | (n3 ? es2 : 0)), p3, d3);
+      if (h3 === 0) P2.warn(`Sample ${a3} is invalid: Sample rate is 0 Hz.`);
       let E3;
       if (C3 || n3 || k3) E3 = t3.subarray(o3, u3);
       else {
@@ -2096,25 +2096,25 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
           let e5 = new Int16Array(i4);
           e5.set(E3), E3 = e5;
         } catch {
-          T2.warn(`Sample ${a3} plays as silence: its ${i4} points don't fit in memory.`), E3 = new Int16Array(0);
+          P2.warn(`Sample ${a3} plays as silence: its ${i4} points don't fit in memory.`), E3 = new Int16Array(0);
         }
       }
-      if (n3 && (o3 > u3 || u3 > t3.length)) T2.warn(`Sample ${a3} is invalid: Data is not inside the smpl chunk.`), E3 = new Uint8Array(0), I3 = 0;
+      if (n3 && (o3 > u3 || u3 > t3.length)) P2.warn(`Sample ${a3} is invalid: Data is not inside the smpl chunk.`), E3 = new Uint8Array(0), I3 = 0;
       if (s3.sampleData && s3.copySampleData) E3 = E3.slice();
       if (E3 instanceof Float32Array) w3.setAudioData(E3, h3);
       else if (E3 instanceof Int16Array) w3.setRawData(E3);
       else {
         let e4 = I3 ?? X2(E3) ?? 0;
         if (s3.sampleData && E3.length > 0) {
-          if (L2(E3) === "other") T2.warn(`Sample ${a3} plays as silence: Core can't play its data.`);
-          else if (I3 === void 0 && e4 === 0) T2.warn(`Sample ${a3} plays as silence: Its data has no sample points that core can read.`);
+          if (R2(E3) === "other") P2.warn(`Sample ${a3} plays as silence: Core can't play its data.`);
+          else if (I3 === void 0 && e4 === 0) P2.warn(`Sample ${a3} plays as silence: Its data has no sample points that core can read.`);
         }
         w3.setRawData(E3, e4);
       }
       if (!s3.sampleData) w3.releaseData();
       return w3;
     }
-    var rs2 = class {
+    var ns2 = class {
       velRange = { min: -1, max: 127 };
       keyRange = { min: -1, max: 127 };
       generators = [];
@@ -2130,27 +2130,27 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         return this.velRange.min !== -1;
       }
       get fineTuning() {
-        let e3 = this.getGenerator(N2.coarseTune, 0), t3 = this.getGenerator(N2.fineTune, 0);
+        let e3 = this.getGenerator(q2.coarseTune, 0), t3 = this.getGenerator(q2.fineTune, 0);
         return e3 * 100 + t3;
       }
       set fineTuning(e3) {
         let t3 = Math.trunc(e3 / 100), s3 = e3 % 100;
-        this.setGenerator(N2.coarseTune, t3), this.setGenerator(N2.fineTune, s3);
+        this.setGenerator(q2.coarseTune, t3), this.setGenerator(q2.fineTune, s3);
       }
       addToGenerator(e3, t3, s3 = true) {
-        let n3 = this.getGenerator(e3, Le2[e3].def);
+        let n3 = this.getGenerator(e3, De2[e3].def);
         this.setGenerator(e3, t3 + n3, s3);
       }
       setGenerator(e3, t3, s3 = true) {
         switch (e3) {
-          case N2.sampleID:
-          case N2.sampleIDMSB:
+          case q2.sampleID:
+          case q2.sampleIDMSB:
             throw Error("Use setSample()");
-          case N2.instrument:
-          case N2.instrumentMSB:
+          case q2.instrument:
+          case q2.instrumentMSB:
             throw Error("Use setInstrument()");
-          case N2.velRange:
-          case N2.keyRange:
+          case q2.velRange:
+          case q2.keyRange:
             throw Error("Set the range manually");
         }
         if (t3 === null) {
@@ -2158,28 +2158,28 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
           return;
         }
         let n3 = this.generators.findIndex((t4) => t4.type === e3);
-        n3 === -1 ? this.addGenerators(new Bt2(e3, t3, s3)) : this.generators[n3] = new Bt2(e3, t3, s3);
+        n3 === -1 ? this.addGenerators(new wt2(e3, t3, s3)) : this.generators[n3] = new wt2(e3, t3, s3);
       }
       addGenerators(...e3) {
         for (let t3 of e3) switch (t3.type) {
           default:
             this.generators.push(t3);
             break;
-          case N2.invalid:
-          case N2.sampleID:
-          case N2.instrument:
-          case N2.sampleIDMSB:
-          case N2.instrumentMSB:
+          case q2.invalid:
+          case q2.sampleID:
+          case q2.instrument:
+          case q2.sampleIDMSB:
+          case q2.instrumentMSB:
             break;
-          case N2.velRange:
+          case q2.velRange:
             this.velRange.min = t3.value & 127, this.velRange.max = t3.value >> 8 & 127;
             break;
-          case N2.keyRange:
+          case q2.keyRange:
             this.keyRange.min = t3.value & 127, this.keyRange.max = t3.value >> 8 & 127;
         }
       }
       addModulators(...e3) {
-        z2.checkAddable(e3);
+        J2.checkAddable(e3);
         if (this.curveUser) for (let t3 of e3) t3.linkCurves(this.curveUser);
         this.storedModulators.push(...e3);
       }
@@ -2188,7 +2188,7 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         return t3 !== -1 && (e3.unlinkCurves(), this.storedModulators.splice(t3, 1), true);
       }
       setModulators(e3) {
-        z2.checkAddable(e3, this.storedModulators);
+        J2.checkAddable(e3, this.storedModulators);
         for (let e4 of this.storedModulators) e4.unlinkCurves();
         this.storedModulators = [], this.addModulators(...e3);
       }
@@ -2207,13 +2207,13 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         return this.generators.find((t4) => t4.type === e3)?.value ?? t3;
       }
       copyFrom(e3) {
-        this.generators = e3.generators.map((e4) => new Bt2(e4.type, e4.value, false)), this.setModulators(e3.modulators.map(z2.copyFrom.bind(z2))), this.velRange = { ...e3.velRange }, this.keyRange = { ...e3.keyRange };
+        this.generators = e3.generators.map((e4) => new wt2(e4.type, e4.value, false)), this.setModulators(e3.modulators.map(J2.copyFrom.bind(J2))), this.velRange = { ...e3.velRange }, this.keyRange = { ...e3.keyRange };
       }
       getWriteGenerators(e3) {
-        let t3 = this.generators.filter((e4) => e4.type !== N2.sampleID && e4.type !== N2.instrument && e4.type !== N2.keyRange && e4.type !== N2.velRange);
+        let t3 = this.generators.filter((e4) => e4.type !== q2.sampleID && e4.type !== q2.instrument && e4.type !== q2.keyRange && e4.type !== q2.velRange);
         if (!e3) throw Error("No bank provided! ");
-        if (this.hasVelRange) t3.unshift(new Bt2(N2.velRange, this.velRange.max << 8 | Math.max(this.velRange.min, 0), false));
-        if (this.hasKeyRange) t3.unshift(new Bt2(N2.keyRange, this.keyRange.max << 8 | Math.max(this.keyRange.min, 0), false));
+        if (this.hasVelRange) t3.unshift(new wt2(q2.velRange, this.velRange.max << 8 | Math.max(this.velRange.min, 0), false));
+        if (this.hasKeyRange) t3.unshift(new wt2(q2.keyRange, this.keyRange.max << 8 | Math.max(this.keyRange.min, 0), false));
         return t3;
       }
     };
@@ -2235,18 +2235,18 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       getWriteGenerators(e3) {
         let t3 = super.getWriteGenerators(e3), s3 = this.getChildList(e3).indexOf(this.child);
         if (s3 === -1) throw Error(`${this.child.name} does not exist in ${e3.soundBankInfo.name}! Cannot write the zone.`);
-        if (s3 > 65535) t3.push(new Bt2(this.childMSBGenerator, s3 >>> 16, false));
-        return t3.push(new Bt2(this.childGenerator, s3 & 65535, false)), t3;
+        if (s3 > 65535) t3.push(new wt2(this.childMSBGenerator, s3 >>> 16, false));
+        return t3.push(new wt2(this.childGenerator, s3 & 65535, false)), t3;
       }
       setChild(e3) {
         this.unlinkChild(), this.child = e3, this.linkChild();
       }
     });
-    var as2 = class extends class {
+    var is2 = class extends class {
     } {
       useCount;
-      childGenerator = N2.sampleID;
-      childMSBGenerator = N2.sampleIDMSB;
+      childGenerator = q2.sampleID;
+      childMSBGenerator = q2.sampleIDMSB;
       constructor(e3, t3, s3 = true) {
         super(e3, t3, s3), this.useCount = e3.useCount;
       }
@@ -2262,10 +2262,10 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       getChildList(e3) {
         return e3.samples;
       }
-    }, os2 = class extends class {
+    }, rs2 = class extends class {
     } {
-      childGenerator = N2.instrument;
-      childMSBGenerator = N2.instrumentMSB;
+      childGenerator = q2.instrument;
+      childMSBGenerator = q2.instrumentMSB;
       constructor(e3, t3, s3 = true) {
         super(e3, t3, s3);
       }
@@ -2282,12 +2282,12 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         return e3.instruments;
       }
     };
-    let ls2 = new Int16Array(xe);
-    for (let e3 = 0; e3 < ls2.length; e3++) if (Le2[e3]) ls2[e3] = Le2[e3].def;
-    function cs2(e3) {
-      return !De2.has(e3.destination);
+    let as2 = new Int16Array(_e);
+    for (let e3 = 0; e3 < as2.length; e3++) if (De2[e3]) as2[e3] = De2[e3].def;
+    function os2(e3) {
+      return !Qe2.has(e3.destination);
     }
-    var us2 = class e3 {
+    var ls2 = class e3 {
       parentSoundBank;
       name = "";
       program = 0;
@@ -2299,18 +2299,18 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       library = 0;
       genre = 0;
       morphology = 0;
-      constructor(e4, t3 = new rs2()) {
+      constructor(e4, t3 = new ns2()) {
         this.parentSoundBank = e4, this.globalZone = t3, t3.setCurveUser(this);
       }
       get isDrum() {
         let e4 = this.parentSoundBank.isXGBank;
-        return this.isGMGSDrum || e4 && _e2.isXGDrum(this.bankMSB);
+        return this.isGMGSDrum || e4 && Be2.isXGDrum(this.bankMSB);
       }
       static isInRange(e4, t3) {
         return t3 >= e4.min && t3 <= e4.max;
       }
       static addUniqueModulators(e4, t3) {
-        for (let s3 of t3) if (!e4.some((e5) => z2.isIdentical(s3, e5))) e4.push(s3);
+        for (let s3 of t3) if (!e4.some((e5) => J2.isIdentical(s3, e5))) e4.push(s3);
       }
       static subtractRanges(e4, t3) {
         return { min: Math.max(e4.min, t3.min), max: Math.min(e4.max, t3.max) };
@@ -2328,14 +2328,14 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         t3?.unlinkChild(), t3?.unlinkCurves(), this.zones.splice(e4, 1);
       }
       createZone(e4, t3 = true) {
-        let s3 = new os2(this, e4, t3);
+        let s3 = new rs2(this, e4, t3);
         return this.zones.push(s3), s3;
       }
       preload(e4, t3) {
         for (let s3 = e4; s3 < t3 + 1; s3++) for (let e5 = 0; e5 < 128; e5++) for (let t4 of this.getVoiceParameters(s3, e5)) t4.sample.getPlayableAudio();
       }
       matches(e4) {
-        return Fe2.matches(this, e4);
+        return Oe2.matches(this, e4);
       }
       getVoiceParameters(t3, s3) {
         let n3 = Array(), i3 = this.parentSoundBank.effectiveDefaultModulators;
@@ -2343,26 +2343,26 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
           if (!e3.isInRange(r3.hasKeyRange ? r3.keyRange : this.globalZone.keyRange, t3) || !e3.isInRange(r3.hasVelRange ? r3.velRange : this.globalZone.velRange, s3)) continue;
           let a3 = r3.instrument;
           if (!a3 || a3.zones.length === 0) continue;
-          let o3 = new Int16Array(xe);
-          for (let e4 of this.globalZone.generators) De2.has(e4.type) || (o3[e4.type] = e4.value);
-          for (let e4 of r3.generators) De2.has(e4.type) || (o3[e4.type] = e4.value);
-          let l3 = z2.getLatestOnly(r3.modulators.filter((e4) => cs2(e4)));
-          e3.addUniqueModulators(l3, z2.getLatestOnly(this.globalZone.modulators.filter((e4) => cs2(e4))));
-          let c3 = z2.getLatestOnly(a3.globalZone.modulators);
+          let o3 = new Int16Array(_e);
+          for (let e4 of this.globalZone.generators) Qe2.has(e4.type) || (o3[e4.type] = e4.value);
+          for (let e4 of r3.generators) Qe2.has(e4.type) || (o3[e4.type] = e4.value);
+          let l3 = J2.getLatestOnly(r3.modulators.filter((e4) => os2(e4)));
+          e3.addUniqueModulators(l3, J2.getLatestOnly(this.globalZone.modulators.filter((e4) => os2(e4))));
+          let c3 = J2.getLatestOnly(a3.globalZone.modulators);
           for (let r4 of a3.zones) {
             if (!e3.isInRange(r4.hasKeyRange ? r4.keyRange : a3.globalZone.keyRange, t3) || !e3.isInRange(r4.hasVelRange ? r4.velRange : a3.globalZone.velRange, s3)) continue;
-            let u3 = z2.getLatestOnly(r4.modulators);
+            let u3 = J2.getLatestOnly(r4.modulators);
             e3.addUniqueModulators(u3, c3), e3.addUniqueModulators(u3, i3);
             for (let e4 of l3) {
-              let t4 = u3.findIndex((t5) => z2.isIdentical(e4, t5));
+              let t4 = u3.findIndex((t5) => J2.isIdentical(e4, t5));
               t4 === -1 ? u3.push(e4) : u3[t4] = u3[t4].sumTransform(e4);
             }
-            let p3 = new Int16Array(ls2);
+            let p3 = new Int16Array(as2);
             for (let e4 of a3.globalZone.generators) p3[e4.type] = e4.value;
             for (let e4 of r4.generators) p3[e4.type] = e4.value;
             for (let e4 = 0; e4 < p3.length; e4++) p3[e4] = Math.max(-32768, Math.min(32767, p3[e4] + o3[e4]));
-            for (let e4 of Me2) {
-              let t4 = Le2[e4];
+            for (let e4 of xe2) {
+              let t4 = De2[e4];
               if (p3[e4] < t4.min || p3[e4] > t4.max) p3[e4] = t4.def;
             }
             n3.push({ sample: r4.sample, generators: p3, modulators: u3 });
@@ -2371,20 +2371,20 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         return n3;
       }
       toMIDIString() {
-        return Fe2.toMIDIString(this);
+        return Oe2.toMIDIString(this);
       }
       toString() {
-        return Fe2.toFullMIDIString(this);
+        return Oe2.toFullMIDIString(this);
       }
       toFlattenedInstrument() {
         let t3 = (e4, t4) => {
           e4.push(...t4.filter((t5) => !e4.some((e5) => e5.type === t5.type)));
         }, s3 = (e4, t4) => {
-          e4.push(...t4.filter((t5) => !e4.some((e5) => z2.isIdentical(t5, e5))));
-        }, n3 = new ds2();
+          e4.push(...t4.filter((t5) => !e4.some((e5) => J2.isIdentical(t5, e5))));
+        }, n3 = new us2();
         n3.name = this.name;
         let i3 = this.parentSoundBank.effectiveDefaultModulators, r3 = [], a3 = [], o3 = this.globalZone;
-        r3.push(...o3.generators), a3.push(...z2.getLatestOnly(o3.modulators.filter((e4) => cs2(e4))));
+        r3.push(...o3.generators), a3.push(...J2.getLatestOnly(o3.modulators.filter((e4) => os2(e4))));
         let l3 = o3.keyRange, c3 = o3.velRange;
         for (let o4 of this.zones) {
           if (!o4.instrument) throw Error("No instrument in a preset zone.");
@@ -2392,12 +2392,12 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
           if (!o4.hasKeyRange) u3 = l3;
           let p3 = o4.velRange;
           if (!o4.hasVelRange) p3 = c3;
-          let d3 = o4.generators.map((e4) => new Bt2(e4.type, e4.value, false));
+          let d3 = o4.generators.map((e4) => new wt2(e4.type, e4.value, false));
           t3(d3, r3);
-          let h3 = z2.getLatestOnly(o4.modulators.filter((e4) => cs2(e4)));
+          let h3 = J2.getLatestOnly(o4.modulators.filter((e4) => os2(e4)));
           s3(h3, a3);
           let g3 = o4.instrument, A3 = g3.zones, m3 = [], f3 = [], y3 = g3.globalZone;
-          m3.push(...y3.generators), f3.push(...z2.getLatestOnly(y3.modulators));
+          m3.push(...y3.generators), f3.push(...J2.getLatestOnly(y3.modulators));
           let b3 = y3.keyRange, v3 = y3.velRange;
           for (let r4 of A3) {
             if (!r4.sample) throw Error("No sample in an instrument zone.");
@@ -2407,55 +2407,55 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
             if (!r4.hasVelRange) o5 = v3;
             a4 = e3.subtractRanges(a4, u3), o5 = e3.subtractRanges(o5, p3);
             if (a4.max < a4.min || o5.max < o5.min) continue;
-            let l4 = r4.generators.map((e4) => new Bt2(e4.type, e4.value, false));
+            let l4 = r4.generators.map((e4) => new wt2(e4.type, e4.value, false));
             t3(l4, m3);
-            let c4 = z2.getLatestOnly(r4.modulators);
+            let c4 = J2.getLatestOnly(r4.modulators);
             s3(c4, f3);
             let g4 = [...c4];
             for (let e4 of h3) {
-              let t4 = g4.findIndex((t5) => z2.isIdentical(e4, t5));
+              let t4 = g4.findIndex((t5) => J2.isIdentical(e4, t5));
               if (t4 === -1) {
-                let t5 = i3.find((t6) => z2.isIdentical(e4, t6));
+                let t5 = i3.find((t6) => J2.isIdentical(e4, t6));
                 g4.push(t5 ? t5.sumTransform(e4) : e4);
               } else g4[t4] = g4[t4].sumTransform(e4);
             }
-            let A4 = l4.map((e4) => new Bt2(e4.type, e4.value));
+            let A4 = l4.map((e4) => new wt2(e4.type, e4.value));
             for (let e4 of d3) {
-              if (e4.type === N2.velRange || e4.type === N2.keyRange || e4.type === N2.instrument || e4.type === N2.endOper || De2.has(e4.type) || !Object.hasOwn(Le2, e4.type)) continue;
+              if (e4.type === q2.velRange || e4.type === q2.keyRange || e4.type === q2.instrument || e4.type === q2.endOper || Qe2.has(e4.type) || !Object.hasOwn(De2, e4.type)) continue;
               let t4 = l4.findIndex((t5) => t5.type === e4.type);
               if (t4 === -1) {
-                let t5 = Le2[e4.type].def + e4.value;
-                A4.push(new Bt2(e4.type, t5));
+                let t5 = De2[e4.type].def + e4.value;
+                A4.push(new wt2(e4.type, t5));
               } else {
                 let s4 = l4[t4].value + e4.value;
-                A4[t4] = new Bt2(e4.type, s4);
+                A4[t4] = new wt2(e4.type, s4);
               }
             }
-            A4 = A4.filter((e4) => e4.type !== N2.sampleID && e4.type !== N2.keyRange && e4.type !== N2.velRange && e4.type !== N2.endOper && e4.type !== N2.instrument && (!(e4.type in Le2) || e4.value !== Le2[e4.type].def));
+            A4 = A4.filter((e4) => e4.type !== q2.sampleID && e4.type !== q2.keyRange && e4.type !== q2.velRange && e4.type !== q2.endOper && e4.type !== q2.instrument && (!(e4.type in De2) || e4.value !== De2[e4.type].def));
             let y4 = n3.createZone(r4.sample, false);
             y4.keyRange = a4, y4.velRange = o5;
             if (y4.keyRange.min === 0 && y4.keyRange.max === 127) y4.keyRange.min = -1;
             if (y4.velRange.min === 0 && y4.velRange.max === 127) y4.velRange.min = -1;
-            y4.addGenerators(...A4), y4.addModulators(...g4.map((e4) => z2.copyFrom(e4)));
+            y4.addGenerators(...A4), y4.addModulators(...g4.map((e4) => J2.copyFrom(e4)));
           }
         }
         return n3;
       }
       write(e4, t3, s3) {
-        T2.info(`%cWriting ${this.name}...`, C2.info), b2(e4.pdta, this.name.slice(0, 20), 20), b2(e4.xdta, this.name.slice(20), 20), p2(e4.pdta, this.program);
+        P2.info(`%cWriting ${this.name}...`, C2.info), b2(e4.pdta, this.name.slice(0, 20), 20), b2(e4.xdta, this.name.slice(20), 20), p2(e4.pdta, this.program);
         let n3;
         if (s3 === "sfe") {
           n3 = Math.max(0, Math.min(127, this.bankMSB)) | Math.max(0, Math.min(127, this.bankLSB)) << 8;
           if (this.isGMGSDrum) n3 |= 128;
-        } else n3 = Jt2(this);
+        } else n3 = zt2(this);
         p2(e4.pdta, n3), e4.xdta.currentIndex += 4, p2(e4.pdta, t3 & 65535), p2(e4.xdta, t3 >> 16), d2(e4.pdta, this.library), d2(e4.pdta, this.genre), d2(e4.pdta, this.morphology), e4.xdta.currentIndex += 12;
       }
     };
-    let ps2 = /* @__PURE__ */ new Set([N2.velRange, N2.keyRange, N2.instrument, N2.sampleID, N2.exclusiveClass, N2.endOper, N2.sampleModes, N2.startloopAddrsOffset, N2.startloopAddrsCoarseOffset, N2.endloopAddrsOffset, N2.endloopAddrsCoarseOffset, N2.startAddrsOffset, N2.startAddrsCoarseOffset, N2.endAddrOffset, N2.endAddrsCoarseOffset, N2.initialAttenuation, N2.fineTune, N2.coarseTune, N2.keyNumToVolEnvHold, N2.keyNumToVolEnvDecay, N2.keyNumToModEnvHold, N2.keyNumToModEnvDecay]);
-    var ds2 = class {
+    let cs2 = /* @__PURE__ */ new Set([q2.velRange, q2.keyRange, q2.instrument, q2.sampleID, q2.exclusiveClass, q2.endOper, q2.sampleModes, q2.startloopAddrsOffset, q2.startloopAddrsCoarseOffset, q2.endloopAddrsOffset, q2.endloopAddrsCoarseOffset, q2.startAddrsOffset, q2.startAddrsCoarseOffset, q2.endAddrOffset, q2.endAddrsCoarseOffset, q2.initialAttenuation, q2.fineTune, q2.coarseTune, q2.keyNumToVolEnvHold, q2.keyNumToVolEnvDecay, q2.keyNumToModEnvHold, q2.keyNumToModEnvDecay]);
+    var us2 = class {
       name = "";
       zones = [];
-      globalZone = new rs2();
+      globalZone = new ns2();
       linkedTo = [];
       constructor() {
         this.globalZone.setCurveUser(this);
@@ -2464,7 +2464,7 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         return this.linkedTo.length;
       }
       createZone(e3, t3 = true) {
-        let s3 = new as2(this, e3, t3);
+        let s3 = new is2(this, e3, t3);
         return this.zones.push(s3), s3;
       }
       linkTo(e3) {
@@ -2474,7 +2474,7 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       unlinkFrom(e3) {
         let t3 = this.linkedTo.indexOf(e3);
         if (t3 === -1) {
-          T2.warn(`Cannot unlink ${e3.name} from ${this.name}: not linked.`);
+          P2.warn(`Cannot unlink ${e3.name} from ${this.name}: not linked.`);
           return;
         }
         this.linkedTo.splice(t3, 1);
@@ -2502,26 +2502,26 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       }
       globalize() {
         let e3 = this.globalZone;
-        for (let t4 = 0; t4 <= N2.overridingRootKey; t4++) {
+        for (let t4 = 0; t4 <= q2.overridingRootKey; t4++) {
           let s3 = t4;
-          if (ps2.has(s3)) continue;
-          let n3 = Le2[s3];
+          if (cs2.has(s3)) continue;
+          let n3 = De2[s3];
           if (!n3) continue;
           let i3 = n3.def, r3;
           switch (s3) {
             default:
               break;
-            case N2.decayVolEnv:
-              r3 = N2.keyNumToVolEnvDecay;
+            case q2.decayVolEnv:
+              r3 = q2.keyNumToVolEnvDecay;
               break;
-            case N2.holdVolEnv:
-              r3 = N2.keyNumToVolEnvHold;
+            case q2.holdVolEnv:
+              r3 = q2.keyNumToVolEnvHold;
               break;
-            case N2.decayModEnv:
-              r3 = N2.keyNumToModEnvDecay;
+            case q2.decayModEnv:
+              r3 = q2.keyNumToModEnvDecay;
               break;
-            case N2.holdModEnv:
-              r3 = N2.keyNumToModEnvHold;
+            case q2.holdModEnv:
+              r3 = q2.keyNumToModEnvHold;
           }
           if (r3 !== void 0 && [e3, ...this.zones].some((e4) => e4.getGenerator(r3, void 0) !== void 0)) continue;
           let a3 = e3.getGenerator(s3, i3), o3 = this.zones.map((e4) => e4.getGenerator(s3, a3));
@@ -2538,34 +2538,34 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
             this.zones[e4].setGenerator(s3, t5 === c3 ? null : t5, false);
           }
         }
-        let t3 = this.zones.length === 0 ? [] : this.zones[0].modulators.map((e4) => z2.copyFrom(e4));
+        let t3 = this.zones.length === 0 ? [] : this.zones[0].modulators.map((e4) => J2.copyFrom(e4));
         for (let s3 of t3) {
           let t4 = true;
-          for (let e4 of this.zones) if (t4 && !e4.modulators.find((e5) => z2.isIdentical(e5, s3))) t4 = false;
+          for (let e4 of this.zones) if (t4 && !e4.modulators.find((e5) => J2.isIdentical(e5, s3))) t4 = false;
           if (t4) {
-            let t5 = e3.modulators.find((e4) => z2.isIdentical(e4, s3));
-            t5 ? t5.transformAmount = s3.transformAmount : e3.addModulators(z2.copyFrom(s3));
+            let t5 = e3.modulators.find((e4) => J2.isIdentical(e4, s3));
+            t5 ? t5.transformAmount = s3.transformAmount : e3.addModulators(J2.copyFrom(s3));
             for (let e4 of this.zones) {
-              let t6 = e4.modulators.find((e5) => z2.isIdentical(e5, s3));
+              let t6 = e4.modulators.find((e5) => J2.isIdentical(e5, s3));
               if (t6 && t6.transformAmount === s3.transformAmount) e4.deleteModulator(t6);
             }
           }
         }
       }
       write(e3, t3) {
-        T2.info(`%cWriting ${this.name}...`, C2.info), b2(e3.pdta, this.name.slice(0, 20), 20), b2(e3.xdta, this.name.slice(20), 20), p2(e3.pdta, t3 & 65535), p2(e3.xdta, t3 >>> 16);
+        P2.info(`%cWriting ${this.name}...`, C2.info), b2(e3.pdta, this.name.slice(0, 20), 20), b2(e3.xdta, this.name.slice(20), 20), p2(e3.pdta, t3 & 65535), p2(e3.xdta, t3 >>> 16);
       }
     };
-    function hs2(e3, t3, s3, n3, i3) {
+    function ps2(e3, t3, s3, n3, i3) {
       let r3 = n3 ? e3.presets : e3.instruments, a3 = n3 ? "pgen" : "igen", o3 = n3 ? "pmod" : "imod", l3 = n3 ? "pbag" : "ibag", c3 = n3 ? "phdr" : "inst", u3 = 0, d3 = Array(), h3 = 0, g3 = Array(), m3 = Array(), f3 = Array(), y3 = 0, v3 = Array(), I3 = (s4) => {
         d3.push(u3);
         let i4 = s4.getWriteGenerators(e3), r4 = s4.modulators;
         if (t3 === "sfe") r4 = r4.filter((e4) => !e4.isMissingCurve);
         else {
-          if (i4.some((e4) => e4.type === N2.instrumentMSB || e4.type === N2.sampleIDMSB)) throw Error("A zone refers to an instrument or a sample above index 65535, which SF2 can't store. Write the bank as SFe.");
-          i4 = i4.filter((e4) => Nt2(e4.type)).map((e4) => function(e5) {
-            return e5.type === N2.initialAttenuation ? new Bt2(e5.type, Math.max(-32768, Math.min(32767, Math.round(e5.value / _t2))), false) : e5.type === N2.sampleModes && (e5.value < 0 || e5.value > 3) ? new Bt2(e5.type, +(e5.value === 4), false) : e5;
-          }(e4)), r4 = zt2(r4, n3);
+          if (i4.some((e4) => e4.type === q2.instrumentMSB || e4.type === q2.sampleIDMSB)) throw Error("A zone refers to an instrument or a sample above index 65535, which SF2 can't store. Write the bank as SFe.");
+          i4 = i4.filter((e4) => Pt2(e4.type)).map((e4) => function(e5) {
+            return e5.type === q2.initialAttenuation ? new wt2(e5.type, Math.max(-32768, Math.min(32767, Math.round(e5.value / Bt2))), false) : e5.type === q2.sampleModes && (e5.value < 0 || e5.value > 3) ? new wt2(e5.type, +(e5.value === 4), false) : e5;
+          }(e4)), r4 = Ut2(r4, n3);
         }
         u3 += i4.length, m3.push(...i4), g3.push(h3), h3 += r4.length, f3.push(...r4);
       };
@@ -2574,7 +2574,7 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         for (let t4 of e4.zones) I3(t4);
         y3 += e4.zones.length + 1;
       }
-      m3.push(new Bt2(0, 0, false)), f3.push(new At2(0, 0, 0, 0, 0)), d3.push(u3), g3.push(h3), v3.push(y3);
+      m3.push(new wt2(0, 0, false)), f3.push(new ht2(0, 0, 0, 0, 0)), d3.push(u3), g3.push(h3), v3.push(y3);
       let C3 = new A2(m3.length * 4);
       for (let e4 of m3) e4.write(C3);
       let k3 = new A2(f3.length * 10);
@@ -2590,32 +2590,32 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       for (let [e4, s4] of r3.entries()) s4.write(x3, v3[e4], t3);
       n3 ? (b2(x3.pdta, "EOP", 20), x3.pdta.currentIndex += 4, p2(x3.pdta, y3 & 65535), x3.pdta.currentIndex += 12, b2(x3.xdta, "", 20), x3.xdta.currentIndex += 4, p2(x3.xdta, y3 >> 16), x3.xdta.currentIndex += 12) : (b2(x3.pdta, "EOI", 20), p2(x3.pdta, y3 & 65535), b2(x3.xdta, "", 20), p2(x3.xdta, y3 >> 16));
       let se3 = Math.max(u3, h3, y3) > 65535;
-      return { writeXdta: E3 || se3, indexOverflow: se3, gen: { pdta: _2.write(a3, C3, s3), xdta: _2.write(a3, new A2(4), s3) }, mod: { pdta: _2.write(o3, k3, s3), xdta: _2.write(o3, B3, s3) }, bag: { pdta: _2.write(l3, S3.pdta, s3), xdta: _2.write(l3, S3.xdta, s3) }, hdr: { pdta: _2.write(c3, x3.pdta, s3), xdta: _2.write(c3, x3.xdta, s3) } };
+      return { writeXdta: E3 || se3, indexOverflow: se3, gen: { pdta: Q2.write(a3, C3, s3), xdta: Q2.write(a3, new A2(4), s3) }, mod: { pdta: Q2.write(o3, k3, s3), xdta: Q2.write(o3, B3, s3) }, bag: { pdta: Q2.write(l3, S3.pdta, s3), xdta: Q2.write(l3, S3.xdta, s3) }, hdr: { pdta: Q2.write(c3, x3.pdta, s3), xdta: Q2.write(c3, x3.xdta, s3) } };
     }
-    function gs2(...e3) {
-      T2.groupCollapsed("%cSaving soundbank...", C2.info);
+    function ds2(...e3) {
+      P2.groupCollapsed("%cSaving soundbank...", C2.info);
       try {
         return function(e4, t3, s3, n3, i3, r3, a3) {
           let o3 = t3 === "sfe";
-          T2.info("%cWriting INFO...", C2.info);
+          P2.info("%cWriting INFO...", C2.info);
           let l3 = [], c3 = (e5, t4) => {
             if (t4 === void 0) return;
-            let s4 = o3 ? ae2(t4) : re2(t4, e5 === "ICMT" ? 65535 : 255), n4 = new Uint8Array(s4.length + 2 - s4.length % 2);
-            n4.set(s4), l3.push(..._2.getParts(e5, [n4], r3));
+            let s4 = o3 ? re2(t4) : _2(t4, e5 === "ICMT" ? 65535 : 255), n4 = new Uint8Array(s4.length + 2 - s4.length % 2);
+            n4.set(s4), l3.push(...Q2.getParts(e5, [n4], r3));
           }, h3 = e4.soundBankInfo;
           {
             let e5 = new A2(4), s4 = o3 ? 4 : t3 === "sf3" ? 3 : 2;
-            p2(e5, s4), p2(e5, s4 === 2 ? 4 : 0), l3.push(_2.write("ifil", e5, r3));
+            p2(e5, s4), p2(e5, s4 === 2 ? 4 : 0), l3.push(Q2.write("ifil", e5, r3));
           }
           let g3 = h3.soundEngine && h3.soundEngine !== "SFe 4" ? h3.soundEngine : "EMU8000";
           c3("isng", o3 ? "SFe 4" : g3), c3("INAM", h3.name ?? "");
           if (!o3) c3("irom", h3.romInfo);
           if (h3.romVersion && !o3) {
             let e5 = new A2(4);
-            p2(e5, h3.romVersion.major), p2(e5, h3.romVersion.minor), l3.push(_2.write("iver", e5, r3));
+            p2(e5, h3.romVersion.major), p2(e5, h3.romVersion.minor), l3.push(Q2.write("iver", e5, r3));
           }
-          c3("ICRD", Be2(h3.creationDate)), c3("IENG", h3.engineer), c3("IPRD", h3.product), c3("ICOP", h3.copyright), c3("ICMT", h3.subject ? (h3.comment ? h3.comment + "\n" : "") + h3.subject : h3.comment), c3("ISFT", s3);
-          let m3 = n3 && (o3 || Ht2(e4)), f3 = o3 ? e4.customCurves : [], v3;
+          c3("ICRD", we2(h3.creationDate)), c3("IENG", h3.engineer), c3("IPRD", h3.product), c3("ICOP", h3.copyright), c3("ICMT", h3.subject ? (h3.comment ? h3.comment + "\n" : "") + h3.subject : h3.comment), c3("ISFT", s3);
+          let m3 = n3 && (o3 || Kt2(e4)), f3 = o3 ? e4.customCurves : [], v3;
           if (o3) {
             let e5 = /* @__PURE__ */ new Map();
             for (let [t4, s4] of f3.entries()) e5.set(s4, t4);
@@ -2626,44 +2626,44 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
             };
           }
           if (m3) {
-            let t4 = o3 ? e4.defaultModulators.filter((e5) => !e5.isMissingCurve) : zt2(e4.defaultModulators);
-            T2.info(`%cWriting %c${t4.length}%c default modulators...`, C2.info, C2.recognized, C2.info);
+            let t4 = o3 ? e4.defaultModulators.filter((e5) => !e5.isMissingCurve) : Ut2(e4.defaultModulators);
+            P2.info(`%cWriting %c${t4.length}%c default modulators...`, C2.info, C2.recognized, C2.info);
             let s4 = new A2(10 + t4.length * 10);
             for (let e5 of t4) e5.write(s4, void 0, o3);
-            u2(s4, 0, 10), l3.push(..._2.getParts("DMOD", [s4], r3));
+            u2(s4, 0, 10), l3.push(...Q2.getParts("DMOD", [s4], r3));
             let n4 = t4.filter((e5) => e5.usesCustomCurve);
             if (v3 && n4.length > 0) {
               let e5 = new A2((n4.length + 1) * 16);
               for (let t5 of n4) t5.writeExtended(e5, v3);
-              l3.push(..._2.getParts("XMOD", [e5], r3));
+              l3.push(...Q2.getParts("XMOD", [e5], r3));
             }
           }
           if (f3.length > 0) {
-            T2.info(`%cWriting %c${f3.length}%c custom curves...`, C2.info, C2.recognized, C2.info);
+            P2.info(`%cWriting %c${f3.length}%c custom curves...`, C2.info, C2.recognized, C2.info);
             let e5 = new A2(4 + f3.reduce((e6, t4) => e6 + 42 + t4.pointCount * 4, 0));
             d2(e5, f3.length);
             for (let t4 of f3) t4.write(e5);
-            l3.push(..._2.getParts("CURV", [e5], r3));
+            l3.push(...Q2.getParts("CURV", [e5], r3));
           }
-          T2.info("%cWriting instruments...", C2.info);
-          let I3 = hs2(e4, t3, r3, false, v3);
-          T2.info("%cWriting presets...", C2.info);
-          let E3 = hs2(e4, t3, r3, true, v3), B3 = new Map(e4.samples.map((e5, t4) => [e5, t4])), ee3 = e4.samples.some((e5) => e5.linkedSample !== void 0 && (B3.get(e5.linkedSample) ?? 0) > 65535);
+          P2.info("%cWriting instruments...", C2.info);
+          let I3 = ps2(e4, t3, r3, false, v3);
+          P2.info("%cWriting presets...", C2.info);
+          let E3 = ps2(e4, t3, r3, true, v3), B3 = new Map(e4.samples.map((e5, t4) => [e5, t4])), ee3 = e4.samples.some((e5) => e5.linkedSample !== void 0 && (B3.get(e5.linkedSample) ?? 0) > 65535);
           if (!i3 && (I3.indexOverflow || E3.indexOverflow || ee3)) throw Error("The bank has more zones, generators, modulators or samples than 16-bit indices allow. Enable writeExtendedLimits to write it.");
-          T2.info("%cWriting SDTA...", C2.info);
+          P2.info("%cWriting SDTA...", C2.info);
           let { sdta: S3, addresses: te3 } = function(e5, t4, s4, n4) {
             let i4 = e5.samples.map((s5, i5) => {
               let r5 = function(e6, t5) {
                 let s6 = e6.getRawData(), n5 = t5 === "sfe";
-                if (!n5 && !Ft2(e6)) return { parts: [new Uint8Array(2)], length: 1, inBytes: false, silent: true };
-                let i6 = (t6) => ({ parts: [t6], length: e6.sampleLength, inBytes: true, silent: false }), r6 = s6 instanceof Uint8Array ? L2(s6) : void 0, a5 = n5 && r6 !== void 0 && r6 !== "vorbis" && r6 !== "other" && w2(r6) !== r6 ? w2(r6) : void 0;
-                if (s6 instanceof Uint8Array && !a5 && (n5 || t5 === "sf3" && fe2(s6))) return i6(s6);
-                let o5 = a5 ?? (!n5 || s6 instanceof Int16Array ? "s16le" : "f32le"), { data: l5, silent: c5 } = He2(e6, o5);
+                if (!n5 && !Ot2(e6)) return { parts: [new Uint8Array(2)], length: 1, inBytes: false, silent: true };
+                let i6 = (t6) => ({ parts: [t6], length: e6.sampleLength, inBytes: true, silent: false }), r6 = s6 instanceof Uint8Array ? R2(s6) : void 0, a5 = n5 && r6 !== void 0 && r6 !== "vorbis" && r6 !== "other" && w2(r6) !== r6 ? w2(r6) : void 0;
+                if (s6 instanceof Uint8Array && !a5 && (n5 || t5 === "sf3" && Ae2(s6))) return i6(s6);
+                let o5 = a5 ?? (!n5 || s6 instanceof Int16Array ? "s16le" : "f32le"), { data: l5, silent: c5 } = Ke2(e6, o5);
                 if (c5 && s6 instanceof Uint8Array && (t5 === "sf3" || a5)) return i6(s6);
                 let u4 = l5.length / k2[o5];
-                return n5 ? { parts: [Ae2(l5.length, o5, 1, e6.sampleRate, 0, `Sample "${e6.name}"`), l5], length: u4, inBytes: true, silent: c5 } : { parts: [l5], length: u4, inBytes: false, silent: c5 };
+                return n5 ? { parts: [he2(l5.length, o5, 1, e6.sampleRate, 0, `Sample "${e6.name}"`), l5], length: u4, inBytes: true, silent: c5 } : { parts: [l5], length: u4, inBytes: false, silent: c5 };
               }(s5, t4);
-              return n4?.((i5 + 1) / e5.samples.length), T2.info(`%cWrote sample %c${i5 + 1}. ${s5.name}%c of %c${e5.samples.length}.`, C2.info, C2.recognized, C2.info, C2.recognized), r5;
+              return n4?.((i5 + 1) / e5.samples.length), P2.info(`%cWrote sample %c${i5 + 1}. ${s5.name}%c of %c${e5.samples.length}.`, C2.info, C2.recognized, C2.info, C2.recognized), r5;
             }), r4 = [...e5.samples.keys()], a4 = [...r4.filter((e6) => !i4[e6].inBytes), ...r4.filter((e6) => i4[e6].inBytes)], o4 = [], l4 = Array(e5.samples.length), c4 = 0;
             for (let t5 of a4) {
               let { parts: s5, length, inBytes: n5, silent: r5 } = i4[t5], a5 = s5.reduce((e6, t6) => e6 + t6.length, 0);
@@ -2674,10 +2674,10 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
               if (A3) o4.push(new Uint8Array(A3));
               c4 += a5 + A3;
             }
-            let u3 = _2.getParts("smpl", o4, s4);
-            return { sdta: _2.getParts("sdta", u3, s4, true), addresses: l4 };
+            let u3 = Q2.getParts("smpl", o4, s4);
+            return { sdta: Q2.getParts("sdta", u3, s4, true), addresses: l4 };
           }(e4, t3, r3, a3);
-          T2.info("%cWriting PDTA...", C2.info), T2.info("%cWriting SHDR...", C2.info);
+          P2.info("%cWriting PDTA...", C2.info), P2.info("%cWriting SHDR...", C2.info);
           let x3 = function(e5, t4, s4, n4) {
             let i4 = 46 * (e5.samples.length + 1), r4 = new A2(i4), a4 = new A2(i4);
             for (let [n5, i5] of e5.samples.entries()) {
@@ -2685,31 +2685,31 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
               let { start: o4, end: l4, inBytes: c4, length: u3, silent: h4, loopStart: g4, loopEnd: A3 } = t4[n5];
               d2(r4, o4), d2(r4, l4), d2(a4, Math.floor(o4 / 4294967296)), d2(a4, Math.floor(l4 / 4294967296)), d2(r4, g4), d2(r4, A3);
               let m4 = i5.sampleRate;
-              if (h4 && !s4) m4 = Ft2(i5) ? Math.max(400, Math.min(5e4, m4)) : 44100;
+              if (h4 && !s4) m4 = Ot2(i5) ? Math.max(400, Math.min(5e4, m4)) : 44100;
               d2(r4, m4), r4[r4.currentIndex++] = i5.originalKey, r4[r4.currentIndex++] = i5.pitchCorrection, a4.currentIndex += 8, d2(a4, s4 ? u3 : 0), a4.currentIndex += 2;
               let f4 = i5.linkedSample ? e5.samples.indexOf(i5.linkedSample) : 0;
               p2(r4, Math.max(0, f4) & 65535), p2(a4, Math.max(0, f4) >> 16);
               let y3 = i5.sampleType;
-              if (s4 && (y3 & 32768) > 0) y3 = F2.monoSample;
+              if (s4 && (y3 & 32768) > 0) y3 = G2.monoSample;
               if (c4 && !s4) y3 |= 16;
               p2(r4, y3), a4.currentIndex += 2;
             }
             b2(r4, "EOS", 46);
-            return { pdta: _2.write("shdr", r4, n4), xdta: _2.write("shdr", a4, n4) };
-          }(e4, te3, o3, r3), se3 = [E3.hdr, E3.bag, E3.mod, E3.gen, I3.hdr, I3.bag, I3.mod, I3.gen, x3], ne3 = _2.getParts("pdta", se3.map((e5) => e5.pdta), r3, true);
-          if (o3 || i3 && (I3.writeXdta || E3.writeXdta || ee3 || e4.presets.some((e5) => e5.name.length > 20) || e4.instruments.some((e5) => e5.name.length > 20) || e4.samples.some((e5) => e5.name.length > 20))) T2.info("%cWriting the xdta chunk...", C2.info), l3.push(..._2.getParts("xdta", se3.map((e5) => e5.xdta), r3, true));
-          let ie3 = _2.getParts("INFO", l3, r3, true);
-          T2.info("%cWriting the output file...", C2.info);
-          let oe3 = [y2(o3 ? "SFe4" : "sfbk"), ...ie3, ...S3, ...ne3], le3 = oe3.reduce((e5, t4) => e5 + t4.length, 0);
-          if (!r3 && le3 > 4294967295) throw Error(o3 ? "The file is over 4 GB. Enable rf64 to write it." : "The file is over 4 GB, which SF2 can't store. Write it as SFe with rf64 enabled instead.");
-          let ce3 = _2.writeParts(r3 ? "RIFS" : "RIFF", oe3, r3);
-          return T2.info(`%cSaved successfully! Final file size: %c${ce3.length}`, C2.info, C2.recognized), ce3.buffer;
+            return { pdta: Q2.write("shdr", r4, n4), xdta: Q2.write("shdr", a4, n4) };
+          }(e4, te3, o3, r3), se3 = [E3.hdr, E3.bag, E3.mod, E3.gen, I3.hdr, I3.bag, I3.mod, I3.gen, x3], ne3 = Q2.getParts("pdta", se3.map((e5) => e5.pdta), r3, true);
+          if (o3 || i3 && (I3.writeXdta || E3.writeXdta || ee3 || e4.presets.some((e5) => e5.name.length > 20) || e4.instruments.some((e5) => e5.name.length > 20) || e4.samples.some((e5) => e5.name.length > 20))) P2.info("%cWriting the xdta chunk...", C2.info), l3.push(...Q2.getParts("xdta", se3.map((e5) => e5.xdta), r3, true));
+          let ie3 = Q2.getParts("INFO", l3, r3, true);
+          P2.info("%cWriting the output file...", C2.info);
+          let ae3 = [y2(o3 ? "SFe4" : "sfbk"), ...ie3, ...S3, ...ne3], oe3 = ae3.reduce((e5, t4) => e5 + t4.length, 0);
+          if (!r3 && oe3 > 4294967295) throw Error(o3 ? "The file is over 4 GB. Enable rf64 to write it." : "The file is over 4 GB, which SF2 can't store. Write it as SFe with rf64 enabled instead.");
+          let le3 = Q2.writeParts(r3 ? "RIFS" : "RIFF", ae3, r3);
+          return P2.info(`%cSaved successfully! Final file size: %c${le3.length}`, C2.info, C2.recognized), le3.buffer;
         }(...e3);
       } finally {
-        T2.groupEnd();
+        P2.groupEnd();
       }
     }
-    var As2 = class e3 extends class {
+    var hs2 = class e3 extends class {
     } {
       gain = 0;
       unityNote = 60;
@@ -2723,11 +2723,11 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       static read(t3) {
         this.verifyHeader(t3, "wsmp");
         let s3 = new e3(), n3 = l2(t3.data, 4);
-        if (n3 !== 20) T2.warn(`Wsmp cbSize mismatch: got ${n3}, expected 20.`);
+        if (n3 !== 20) P2.warn(`Wsmp cbSize mismatch: got ${n3}, expected 20.`);
         s3.unityNote = l2(t3.data, 2), s3.fineTune = g2(t3.data[t3.data.currentIndex++], t3.data[t3.data.currentIndex++]), s3.gain = l2(t3.data, 4) | 0, s3.fulOptions = l2(t3.data, 4);
         if (l2(t3.data, 4) !== 0) {
           let e4 = l2(t3.data, 4);
-          if (e4 !== 16) T2.warn(`CbSize for loop in wsmp mismatch. Expected 16, got ${e4}.`);
+          if (e4 !== 16) P2.warn(`CbSize for loop in wsmp mismatch. Expected 16, got ${e4}.`);
           let n4 = l2(t3.data, 4), i3 = l2(t3.data, 4), r3 = l2(t3.data, 4);
           s3.loops.push({ loopStart: i3, loopLength: r3, loopType: n4 });
         }
@@ -2742,12 +2742,12 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       }
       static fromSFZone(t3) {
         let s3 = new e3();
-        s3.unityNote = t3.getGenerator(N2.overridingRootKey, t3.sample.originalKey);
-        if (t3.getGenerator(N2.scaleTuning, 100) === 0 && t3.keyRange.max - t3.keyRange.min === 0) s3.unityNote = t3.keyRange.min;
-        s3.fineTune = t3.fineTuning + t3.sample.pitchCorrection, s3.gain = -t3.getGenerator(N2.initialAttenuation, 0) << 16;
-        let n3 = t3.getGenerator(N2.sampleModes, 0);
+        s3.unityNote = t3.getGenerator(q2.overridingRootKey, t3.sample.originalKey);
+        if (t3.getGenerator(q2.scaleTuning, 100) === 0 && t3.keyRange.max - t3.keyRange.min === 0) s3.unityNote = t3.keyRange.min;
+        s3.fineTune = t3.fineTuning + t3.sample.pitchCorrection, s3.gain = -t3.getGenerator(q2.initialAttenuation, 0) << 16;
+        let n3 = t3.getGenerator(q2.sampleModes, 0);
         if (n3 === 1 || n3 === 3 || n3 === 4) {
-          let e4 = t3.sample.loopStart + t3.getGenerator(N2.startloopAddrsOffset, 0) + t3.getGenerator(N2.startloopAddrsCoarseOffset, 0) * 32768, i3 = t3.sample.loopEnd + t3.getGenerator(N2.endloopAddrsOffset, 0) + t3.getGenerator(N2.endloopAddrsCoarseOffset, 0) * 32768, r3;
+          let e4 = t3.sample.loopStart + t3.getGenerator(q2.startloopAddrsOffset, 0) + t3.getGenerator(q2.startloopAddrsCoarseOffset, 0) * 32768, i3 = t3.sample.loopEnd + t3.getGenerator(q2.endloopAddrsOffset, 0) + t3.getGenerator(q2.endloopAddrsCoarseOffset, 0) * 32768, r3;
           r3 = n3 === 3 ? 1 : 0;
           let a3 = this.getLoop(e4, i3, r3);
           if (a3) s3.loops.push(a3);
@@ -2762,24 +2762,24 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       toSFZone(e4, t3) {
         let s3 = 0, n3 = this.loops[0];
         if (n3) s3 = n3.loopType === null.loopAndRelease ? 3 : 1;
-        if (s3 !== 0) e4.setGenerator(N2.sampleModes, s3);
+        if (s3 !== 0) e4.setGenerator(q2.sampleModes, s3);
         let i3 = -(this.gain >> 16);
-        if (i3 !== 0) e4.setGenerator(N2.initialAttenuation, i3);
+        if (i3 !== 0) e4.setGenerator(q2.initialAttenuation, i3);
         e4.fineTuning = this.fineTune - t3.pitchCorrection;
-        if (this.unityNote !== t3.originalKey) e4.setGenerator(N2.overridingRootKey, this.unityNote);
+        if (this.unityNote !== t3.originalKey) e4.setGenerator(q2.overridingRootKey, this.unityNote);
         if (n3) {
           let s4 = n3.loopStart - t3.loopStart, i4 = n3.loopStart + n3.loopLength - t3.loopEnd;
           if (s4 !== 0) {
             let t4 = s4 % 32768;
-            e4.setGenerator(N2.startloopAddrsOffset, t4);
+            e4.setGenerator(q2.startloopAddrsOffset, t4);
             let n4 = Math.trunc(s4 / 32768);
-            if (n4 !== 0) e4.setGenerator(N2.startloopAddrsCoarseOffset, n4);
+            if (n4 !== 0) e4.setGenerator(q2.startloopAddrsCoarseOffset, n4);
           }
           if (i4 !== 0) {
             let t4 = i4 % 32768;
-            e4.setGenerator(N2.endloopAddrsOffset, t4);
+            e4.setGenerator(q2.endloopAddrsOffset, t4);
             let s5 = Math.trunc(i4 / 32768);
-            if (s5 !== 0) e4.setGenerator(N2.endloopAddrsCoarseOffset, s5);
+            if (s5 !== 0) e4.setGenerator(q2.endloopAddrsCoarseOffset, s5);
           }
         }
       }
@@ -2787,21 +2787,21 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         let e4 = new A2(20 + this.loops.length * 16);
         d2(e4, 20), p2(e4, this.unityNote), p2(e4, this.fineTune), d2(e4, this.gain), d2(e4, this.fulOptions), d2(e4, this.loops.length);
         for (let t3 of this.loops) d2(e4, 16), d2(e4, t3.loopType), d2(e4, t3.loopStart), d2(e4, t3.loopLength);
-        return _2.write("wsmp", e4);
+        return Q2.write("wsmp", e4);
       }
     };
-    function ms2(e3, t3) {
+    function gs2(e3, t3) {
       let s3 = e3.fmt.slice(), n3 = new DataView(s3.buffer);
       n3.setUint32(4, t3, true);
       if (e3.sampleRate > 0) {
         let s4 = n3.getUint32(8, true) * t3 / e3.sampleRate;
         n3.setUint32(8, Math.min(4294967295, Math.round(s4)), true);
       }
-      return { formatChunks: [_2.write("fmt ", s3), ...e3.fact ? [_2.write("fact", e3.fact)] : []], data: e3.data, silent: false };
+      return { formatChunks: [Q2.write("fmt ", s3), ...e3.fact ? [Q2.write("fact", e3.fact)] : []], data: e3.data, silent: false };
     }
-    var fs2 = class e3 extends class {
+    var As2 = class e3 extends class {
     } {
-      waveSample = new As2();
+      waveSample = new hs2();
       name = "Unnamed sample";
       sampleRate = 44100;
       canLoop = true;
@@ -2809,62 +2809,62 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       file;
       lengthWithoutData;
       static read(t3, s3 = true) {
-        let n3 = this.verifyAndReadList(t3, "wave"), i3 = new e3(), r3 = _2.findListType(n3, "INFO");
+        let n3 = this.verifyAndReadList(t3, "wave"), i3 = new e3(), r3 = Q2.findListType(n3, "INFO");
         if (r3) {
-          let e4 = _2.read(r3.data);
-          while (e4.header !== "INAM" && r3.data.currentIndex < r3.data.length) e4 = _2.read(r3.data);
+          let e4 = Q2.read(r3.data);
+          while (e4.header !== "INAM" && r3.data.currentIndex < r3.data.length) e4 = Q2.read(r3.data);
           if (e4.header === "INAM") i3.name = ie2(e4.data).trim();
         }
         let a3 = n3.find((e4) => e4.header === "wsmp");
-        if (a3) i3.waveSample = As2.read(a3);
+        if (a3) i3.waveSample = hs2.read(a3);
         let o3;
         if (s3) {
-          let e4 = _2.writeParts("RIFF", [y2("WAVE"), t3.data.subarray(4)]);
-          i3.file = e4, i3.chunks = [e4.subarray(12)], o3 = ye2(e4), L2(e4) === "other" && T2.warn(`Sample ${i3.name} plays as silence: Core can't play its wave.`);
-        } else i3.lengthWithoutData = (o3 = pe2(Q2(t3.data, 4))).kind === "wav" ? de2(o3) ?? 0 : 0;
+          let e4 = Q2.writeParts("RIFF", [y2("WAVE"), t3.data.subarray(4)]);
+          i3.file = e4, i3.chunks = [e4.subarray(12)], o3 = me2(e4), R2(e4) === "other" && P2.warn(`Sample ${i3.name} plays as silence: Core can't play its wave.`);
+        } else i3.lengthWithoutData = (o3 = M2(D2(t3.data, 4))).kind === "wav" ? ue2(o3) ?? 0 : 0;
         if (o3.kind === "wav" || o3.kind === "damaged") i3.sampleRate = o3.sampleRate ?? i3.sampleRate;
         return i3;
       }
       static fromSFSample(t3) {
-        let { formatChunks: s3, data: n3, silent: i3 } = this.getWave(t3), r3 = As2.fromSFSample(t3);
+        let { formatChunks: s3, data: n3, silent: i3 } = this.getWave(t3), r3 = hs2.fromSFSample(t3);
         if (i3) r3.loops.length = 0;
-        let a3 = _2.writeParts("INAM", [re2(t3.name), new Uint8Array(1)]), o3 = new e3();
-        return o3.chunks = [...s3, r3.write(), ..._2.getParts("data", [n3]), _2.write("INFO", a3, false, true)], o3.name = t3.name, o3.sampleRate = t3.sampleRate, o3.waveSample = r3, o3.canLoop = !i3, o3;
+        let a3 = Q2.writeParts("INAM", [_2(t3.name), new Uint8Array(1)]), o3 = new e3();
+        return o3.chunks = [...s3, r3.write(), ...Q2.getParts("data", [n3]), Q2.write("INFO", a3, false, true)], o3.name = t3.name, o3.sampleRate = t3.sampleRate, o3.waveSample = r3, o3.canLoop = !i3, o3;
       }
       static getWave(e4) {
-        let t3 = e4.getRawData(), s3 = t3 && ye2(t3), n3 = t3 && L2(t3), i3 = s3?.kind === "wav" && (s3.tag === 1 ? s3.bits === 8 || s3.bits === 16 : s3.tag !== 3) ? s3 : void 0;
-        if (i3 && n3 === "other") return ms2(i3, e4.sampleRate);
-        let r3 = He2(e4, n3 === "u8" || n3 === "alaw" ? n3 : "s16le");
-        return i3 && r3.silent ? ms2(i3, e4.sampleRate) : { formatChunks: ge2(r3.format, 1, e4.sampleRate, r3.data.length / k2[r3.format]), data: r3.data, silent: r3.silent };
+        let t3 = e4.getRawData(), s3 = t3 && me2(t3), n3 = t3 && R2(t3), i3 = s3?.kind === "wav" && (s3.tag === 1 ? s3.bits === 8 || s3.bits === 16 : s3.tag !== 3) ? s3 : void 0;
+        if (i3 && n3 === "other") return gs2(i3, e4.sampleRate);
+        let r3 = Ke2(e4, n3 === "u8" || n3 === "alaw" ? n3 : "s16le");
+        return i3 && r3.silent ? gs2(i3, e4.sampleRate) : { formatChunks: de2(r3.format, 1, e4.sampleRate, r3.data.length / k2[r3.format]), data: r3.data, silent: r3.silent };
       }
       toSFSample(e4) {
         let t3 = this.waveSample.unityNote, s3 = this.waveSample.fineTune, n3 = Math.trunc(s3 / 100);
         t3 += n3, s3 -= n3 * 100;
         let i3 = 0, r3 = 0, a3 = this.waveSample.loops[0];
         if (a3) i3 = a3.loopStart, r3 = a3.loopStart + a3.loopLength;
-        let o3 = new es2(this.name, this.sampleRate, t3, s3, F2.monoSample, i3, r3);
+        let o3 = new Zt2(this.name, this.sampleRate, t3, s3, G2.monoSample, i3, r3);
         if (this.lengthWithoutData === void 0) {
-          let e5 = this.file ?? _2.writeParts("RIFF", [y2("WAVE"), ...this.chunks]);
+          let e5 = this.file ?? Q2.writeParts("RIFF", [y2("WAVE"), ...this.chunks]);
           o3.setRawData(e5, X2(e5) ?? 0);
         } else o3.setRawData(new Uint8Array(0), this.lengthWithoutData), o3.releaseData();
         e4.addSamples(o3);
       }
       write() {
-        return T2.info(`%cSaved %c${this.name}%c successfully!`, C2.recognized, C2.value, C2.recognized), _2.getParts("wave", this.chunks, false, true);
+        return P2.info(`%cSaved %c${this.name}%c successfully!`, C2.recognized, C2.value, C2.recognized), Q2.getParts("wave", this.chunks, false, true);
       }
-    }, ys2 = class e3 {
+    }, ms2 = class e3 {
       source;
       transform;
       bipolar;
       invert;
-      constructor(e4 = null.none, t3 = G2.linear, s3 = false, n3 = false) {
+      constructor(e4 = null.none, t3 = K2.linear, s3 = false, n3 = false) {
         this.source = e4, this.transform = t3, this.bipolar = s3, this.invert = n3;
       }
       get sourceName() {
         return Object.keys(null).find((e4) => null[e4] === this.source) ?? this.source.toString();
       }
       get transformName() {
-        return Object.keys(G2).find((e4) => G2[e4] === this.transform) ?? this.transform.toString();
+        return Object.keys(K2).find((e4) => K2[e4] === this.transform) ?? this.transform.toString();
       }
       static copyFrom(t3) {
         return new e3(t3.source, t3.transform, t3.bipolar, t3.invert);
@@ -2872,47 +2872,47 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
       static fromSFSource(t3) {
         let s3;
         if (t3.isCC) switch (t3.index) {
-          case P2.modulationWheel:
+          case N2.modulationWheel:
             s3 = null.modulationWheel;
             break;
-          case P2.mainVolume:
+          case N2.mainVolume:
             s3 = null.volume;
             break;
-          case P2.pan:
+          case N2.pan:
             s3 = null.pan;
             break;
-          case P2.expression:
+          case N2.expression:
             s3 = null.expression;
             break;
-          case P2.chorusDepth:
+          case N2.chorusDepth:
             s3 = null.chorus;
             break;
-          case P2.reverbDepth:
+          case N2.reverbDepth:
             s3 = null.reverb;
         }
         else switch (t3.index) {
-          case q2.noController:
+          case U2.noController:
             s3 = null.none;
             break;
-          case q2.noteOnKeyNum:
+          case U2.noteOnKeyNum:
             s3 = null.keyNum;
             break;
-          case q2.noteOnVelocity:
+          case U2.noteOnVelocity:
             s3 = null.velocity;
             break;
-          case q2.pitchWheel:
+          case U2.pitchWheel:
             s3 = null.pitchWheel;
             break;
-          case q2.pitchWheelRange:
+          case U2.pitchWheelRange:
             s3 = null.pitchWheelRange;
             break;
-          case q2.polyPressure:
+          case U2.polyPressure:
             s3 = null.polyPressure;
             break;
-          case q2.channelPressure:
+          case U2.channelPressure:
             s3 = null.channelPressure;
         }
-        if (s3 === void 0 || t3.curveType === G2.custom) return;
+        if (s3 === void 0 || t3.curveType === K2.custom) return;
         return new e3(s3, t3.curveType, t3.isBipolar, t3.isNegative);
       }
       toString() {
@@ -2932,56 +2932,56 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
           case null.modEnv:
             return;
           case null.keyNum:
-            e4 = q2.noteOnKeyNum;
+            e4 = U2.noteOnKeyNum;
             break;
           case null.none:
-            e4 = q2.noController;
+            e4 = U2.noController;
             break;
           case null.modulationWheel:
-            e4 = P2.modulationWheel, t3 = true;
+            e4 = N2.modulationWheel, t3 = true;
             break;
           case null.pan:
-            e4 = P2.pan, t3 = true;
+            e4 = N2.pan, t3 = true;
             break;
           case null.reverb:
-            e4 = P2.reverbDepth, t3 = true;
+            e4 = N2.reverbDepth, t3 = true;
             break;
           case null.chorus:
-            e4 = P2.chorusDepth, t3 = true;
+            e4 = N2.chorusDepth, t3 = true;
             break;
           case null.expression:
-            e4 = P2.expression, t3 = true;
+            e4 = N2.expression, t3 = true;
             break;
           case null.volume:
-            e4 = P2.mainVolume, t3 = true;
+            e4 = N2.mainVolume, t3 = true;
             break;
           case null.velocity:
-            e4 = q2.noteOnVelocity;
+            e4 = U2.noteOnVelocity;
             break;
           case null.polyPressure:
-            e4 = q2.polyPressure;
+            e4 = U2.polyPressure;
             break;
           case null.channelPressure:
-            e4 = q2.channelPressure;
+            e4 = U2.channelPressure;
             break;
           case null.pitchWheel:
-            e4 = q2.pitchWheel;
+            e4 = U2.pitchWheel;
             break;
           case null.pitchWheelRange:
-            e4 = q2.pitchWheelRange;
+            e4 = U2.pitchWheelRange;
         }
         if (e4 === void 0) return;
-        return new ct2(e4, this.transform, t3, this.bipolar, this.invert);
+        return new ot2(e4, this.transform, t3, this.bipolar, this.invert);
       }
     };
-    let bs2 = new At2(219, 0, N2.reverbEffectsSend, 1e3, 0), vs2 = new At2(221, 0, N2.chorusEffectsSend, 1e3, 0), Is2 = /* @__PURE__ */ new Set([N2.sampleModes, N2.initialAttenuation, N2.keyRange, N2.velRange, N2.sampleID, N2.fineTune, N2.coarseTune, N2.startAddrsOffset, N2.startAddrsCoarseOffset, N2.endAddrOffset, N2.endAddrsCoarseOffset, N2.startloopAddrsOffset, N2.startloopAddrsCoarseOffset, N2.endloopAddrsOffset, N2.endloopAddrsCoarseOffset, N2.overridingRootKey, N2.exclusiveClass]);
-    var Cs2 = class e3 {
+    let fs2 = new ht2(219, 0, q2.reverbEffectsSend, 1e3, 0), ys2 = new ht2(221, 0, q2.chorusEffectsSend, 1e3, 0), bs2 = /* @__PURE__ */ new Set([q2.sampleModes, q2.initialAttenuation, q2.keyRange, q2.velRange, q2.sampleID, q2.fineTune, q2.coarseTune, q2.startAddrsOffset, q2.startAddrsCoarseOffset, q2.endAddrOffset, q2.endAddrsCoarseOffset, q2.startloopAddrsOffset, q2.startloopAddrsCoarseOffset, q2.endloopAddrsOffset, q2.endloopAddrsCoarseOffset, q2.overridingRootKey, q2.exclusiveClass]);
+    var vs2 = class e3 {
       source;
       control;
       destination;
       scale;
       transform;
-      constructor(e4 = new ys2(), t3 = new ys2(), s3, n3, i3) {
+      constructor(e4 = new ms2(), t3 = new ms2(), s3, n3, i3) {
         this.source = e4, this.control = t3, this.destination = s3, this.transform = n3, this.scale = i3;
       }
       get isStaticParameter() {
@@ -2991,21 +2991,21 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
         return this.scale >> 16;
       }
       get transformName() {
-        return Object.keys(G2).find((e4) => G2[e4] === this.transform) ?? this.transform.toString();
+        return Object.keys(K2).find((e4) => K2[e4] === this.transform) ?? this.transform.toString();
       }
       get destinationName() {
         return Object.keys(null).find((e4) => null[e4] === this.destination) ?? this.destination.toString();
       }
       static read(t3) {
-        let s3 = l2(t3, 2), n3 = l2(t3, 2), i3 = l2(t3, 2), r3 = l2(t3, 2), a3 = l2(t3, 4) | 0, o3 = r3 & 15, c3 = new ys2(n3, r3 >> 4 & 15, Je2(r3, 8), Je2(r3, 9)), u3 = new ys2(s3, r3 >> 10 & 15, Je2(r3, 14), Je2(r3, 15));
+        let s3 = l2(t3, 2), n3 = l2(t3, 2), i3 = l2(t3, 2), r3 = l2(t3, 2), a3 = l2(t3, 4) | 0, o3 = r3 & 15, c3 = new ms2(n3, r3 >> 4 & 15, ze2(r3, 8), ze2(r3, 9)), u3 = new ms2(s3, r3 >> 10 & 15, ze2(r3, 14), ze2(r3, 15));
         return new e3(u3, c3, i3, o3, a3);
       }
       static fromSFModulator(t3, s3) {
         let n3 = (e4) => {
-          T2.warn(`Failed converting SF modulator into DLS:
+          P2.warn(`Failed converting SF modulator into DLS:
  ${t3.toString()} 
 (${e4})`);
-        }, i3 = Ot2(t3);
+        }, i3 = Rt2(t3);
         if (!i3) {
           n3("Modulation Depth Range is not supported");
           return;
@@ -3014,13 +3014,13 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
           n3("Absolute transform type is not supported");
           return;
         }
-        if (z2.isIdentical(i3, vs2, true) || z2.isIdentical(i3, bs2, true) || i3.transformAmount === 0 && i3.destination === N2.filterQOffset && i3.primarySource.isController(P2.filterResonance)) return;
-        let r3 = ys2.fromSFSource(i3.primarySource);
+        if (J2.isIdentical(i3, ys2, true) || J2.isIdentical(i3, fs2, true) || i3.transformAmount === 0 && i3.destination === q2.filterQOffset && i3.primarySource.isController(N2.filterResonance)) return;
+        let r3 = ms2.fromSFSource(i3.primarySource);
         if (!r3) {
           n3("Invalid primary source");
           return;
         }
-        let a3 = ys2.fromSFSource(i3.secondarySource);
+        let a3 = ms2.fromSFSource(i3.secondarySource);
         if (!a3) {
           n3("Invalid secondary source");
           return;
@@ -3040,100 +3040,100 @@ amount: ${this.transformAmount}` + (this.transformType === 2 ? "absolute value" 
               return;
             }
             if (r3.source !== null.none) a3 = r3;
-            r3 = new ys2(o3.source, G2.linear, o3.isBipolar);
+            r3 = new ms2(o3.source, K2.linear, o3.isBipolar);
           }
         }
         let u3 = new e3(r3, a3, c3, 0, l3 << 16);
         s3.connectionBlocks.push(u3);
       }
       static copyFrom(t3) {
-        return new e3(ys2.copyFrom(t3.source), ys2.copyFrom(t3.control), t3.destination, t3.transform, t3.scale);
+        return new e3(ms2.copyFrom(t3.source), ms2.copyFrom(t3.control), t3.destination, t3.transform, t3.scale);
       }
       static fromSFGenerator(t3, s3) {
-        if (Is2.has(t3.type)) return;
+        if (bs2.has(t3.type)) return;
         let n3 = e3.fromSFDestination(t3.type, t3.value);
         if (n3 === void 0) {
-          T2.warn(`Failed converting SF2 generator into DLS:
+          P2.warn(`Failed converting SF2 generator into DLS:
  ${t3.toString()} 
 (Invalid type)`);
           return;
         }
-        let i3 = new ys2(), r3, a3 = t3.value;
-        "number" == typeof n3 ? r3 = n3 : (r3 = n3.destination, a3 = n3.amount, i3.source = n3.source, i3.bipolar = n3.isBipolar), s3.connectionBlocks.push(new e3(i3, new ys2(), r3, 0, a3 << 16));
+        let i3 = new ms2(), r3, a3 = t3.value;
+        "number" == typeof n3 ? r3 = n3 : (r3 = n3.destination, a3 = n3.amount, i3.source = n3.source, i3.bipolar = n3.isBipolar), s3.connectionBlocks.push(new e3(i3, new ms2(), r3, 0, a3 << 16));
       }
       static fromSFDestination(e4, t3, s3 = false) {
         switch (e4) {
           default:
             return;
-          case N2.initialAttenuation:
+          case q2.initialAttenuation:
             return { destination: null.gain, amount: -t3, isBipolar: false, source: null.none };
-          case N2.fineTune:
+          case q2.fineTune:
             return null.pitch;
-          case N2.pan:
+          case q2.pan:
             return null.pan;
-          case N2.keyNum:
+          case q2.keyNum:
             return null.keyNum;
-          case N2.reverbEffectsSend:
+          case q2.reverbEffectsSend:
             return null.reverbSend;
-          case N2.chorusEffectsSend:
+          case q2.chorusEffectsSend:
             return null.chorusSend;
-          case N2.freqModLFO:
+          case q2.freqModLFO:
             return null.modLfoFreq;
-          case N2.delayModLFO:
+          case q2.delayModLFO:
             return null.modLfoDelay;
-          case N2.delayVibLFO:
+          case q2.delayVibLFO:
             return null.vibLfoDelay;
-          case N2.freqVibLFO:
+          case q2.freqVibLFO:
             return null.vibLfoFreq;
-          case N2.delayVolEnv:
+          case q2.delayVolEnv:
             return null.volEnvDelay;
-          case N2.attackVolEnv:
+          case q2.attackVolEnv:
             return null.volEnvAttack;
-          case N2.holdVolEnv:
+          case q2.holdVolEnv:
             return null.volEnvHold;
-          case N2.decayVolEnv:
+          case q2.decayVolEnv:
             return null.volEnvDecay;
-          case N2.sustainVolEnv:
+          case q2.sustainVolEnv:
             return { destination: null.volEnvSustain, amount: s3 ? -t3 : 1e3 - t3, isBipolar: false, source: null.none };
-          case N2.releaseVolEnv:
+          case q2.releaseVolEnv:
             return null.volEnvRelease;
-          case N2.delayModEnv:
+          case q2.delayModEnv:
             return null.modEnvDelay;
-          case N2.attackModEnv:
+          case q2.attackModEnv:
             return null.modEnvAttack;
-          case N2.holdModEnv:
+          case q2.holdModEnv:
             return null.modEnvHold;
-          case N2.decayModEnv:
+          case q2.decayModEnv:
             return null.modEnvDecay;
-          case N2.sustainModEnv:
+          case q2.sustainModEnv:
             return { destination: null.modEnvSustain, amount: s3 ? -t3 : 1e3 - t3, isBipolar: false, source: null.none };
-          case N2.releaseModEnv:
+          case q2.releaseModEnv:
             return null.modEnvRelease;
-          case N2.initialFilterFc:
+          case q2.initialFilterFc:
             return null.filterCutoff;
-          case N2.initialFilterQ:
+          case q2.initialFilterQ:
             return null.filterQ;
-          case N2.modEnvToFilterFc:
+          case q2.modEnvToFilterFc:
             return { source: null.modEnv, destination: null.filterCutoff, amount: t3, isBipolar: false };
-          case N2.modEnvToPitch:
+          case q2.modEnvToPitch:
             return { source: null.modEnv, destination: null.pitch, amount: t3, isBipolar: false };
-          case N2.modLfoToFilterFc:
+          case q2.modLfoToFilterFc:
             return { source: null.modLfo, destination: null.filterCutoff, amount: t3, isBipolar: true };
-          case N2.modLfoToVolume:
+          case q2.modLfoToVolume:
             return { source: null.modLfo, destination: null.gain, amount: t3, isBipolar: true };
-          case N2.modLfoToPitch:
+          case q2.modLfoToPitch:
             return { source: null.modLfo, destination: null.pitch, amount: t3, isBipolar: true };
-          case N2.vibLfoToPitch:
+          case q2.vibLfoToPitch:
             return { source: null.vibratoLfo, destination: null.pitch, amount: t3, isBipolar: true };
-          case N2.keyNumToVolEnvHold:
+          case q2.keyNumToVolEnvHold:
             return { source: null.keyNum, destination: null.volEnvHold, amount: t3, isBipolar: true };
-          case N2.keyNumToVolEnvDecay:
+          case q2.keyNumToVolEnvDecay:
             return { source: null.keyNum, destination: null.volEnvDecay, amount: t3, isBipolar: true };
-          case N2.keyNumToModEnvHold:
+          case q2.keyNumToModEnvHold:
             return { source: null.keyNum, destination: null.modEnvHold, amount: t3, isBipolar: true };
-          case N2.keyNumToModEnvDecay:
+          case q2.keyNumToModEnvDecay:
             return { source: null.keyNum, destination: null.modEnvDecay, amount: t3, isBipolar: true };
-          case N2.scaleTuning:
+          case q2.scaleTuning:
             return { source: null.keyNum, destination: null.pitch, amount: t3 * 128, isBipolar: false };
         }
       }
@@ -3152,84 +3152,84 @@ Destination: ${this.destinationName}`;
         let t3 = this.destination, s3 = this.shortScale;
         switch (t3) {
           default:
-            T2.info(`%cFailed converting DLS articulator into SF generator: %c${this.toString()}%c
+            P2.info(`%cFailed converting DLS articulator into SF generator: %c${this.toString()}%c
 (invalid destination)`, C2.warn, C2.value, C2.unrecognized);
             return;
           case null.keyNum:
-            e4.setGenerator(N2.keyNum, s3);
+            e4.setGenerator(q2.keyNum, s3);
             break;
           case null.pan:
-            e4.setGenerator(N2.pan, s3);
+            e4.setGenerator(q2.pan, s3);
             break;
           case null.gain:
-            e4.addToGenerator(N2.initialAttenuation, -s3);
+            e4.addToGenerator(q2.initialAttenuation, -s3);
             break;
           case null.filterCutoff:
-            e4.setGenerator(N2.initialFilterFc, s3);
+            e4.setGenerator(q2.initialFilterFc, s3);
             break;
           case null.filterQ:
-            e4.setGenerator(N2.initialFilterQ, s3);
+            e4.setGenerator(q2.initialFilterQ, s3);
             break;
           case null.modLfoFreq:
-            e4.setGenerator(N2.freqModLFO, s3);
+            e4.setGenerator(q2.freqModLFO, s3);
             break;
           case null.modLfoDelay:
-            e4.setGenerator(N2.delayModLFO, s3);
+            e4.setGenerator(q2.delayModLFO, s3);
             break;
           case null.vibLfoFreq:
-            e4.setGenerator(N2.freqVibLFO, s3);
+            e4.setGenerator(q2.freqVibLFO, s3);
             break;
           case null.vibLfoDelay:
-            e4.setGenerator(N2.delayVibLFO, s3);
+            e4.setGenerator(q2.delayVibLFO, s3);
             break;
           case null.volEnvDelay:
-            e4.setGenerator(N2.delayVolEnv, s3);
+            e4.setGenerator(q2.delayVolEnv, s3);
             break;
           case null.volEnvAttack:
-            e4.setGenerator(N2.attackVolEnv, s3);
+            e4.setGenerator(q2.attackVolEnv, s3);
             break;
           case null.volEnvHold:
-            e4.setGenerator(N2.holdVolEnv, s3);
+            e4.setGenerator(q2.holdVolEnv, s3);
             break;
           case null.volEnvDecay:
-            e4.setGenerator(N2.decayVolEnv, s3);
+            e4.setGenerator(q2.decayVolEnv, s3);
             break;
           case null.volEnvRelease:
-            e4.setGenerator(N2.releaseVolEnv, s3);
+            e4.setGenerator(q2.releaseVolEnv, s3);
             break;
           case null.volEnvSustain:
-            e4.setGenerator(N2.sustainVolEnv, 1e3 - s3);
+            e4.setGenerator(q2.sustainVolEnv, 1e3 - s3);
             break;
           case null.modEnvDelay:
-            e4.setGenerator(N2.delayModEnv, s3);
+            e4.setGenerator(q2.delayModEnv, s3);
             break;
           case null.modEnvAttack:
-            e4.setGenerator(N2.attackModEnv, s3);
+            e4.setGenerator(q2.attackModEnv, s3);
             break;
           case null.modEnvHold:
-            e4.setGenerator(N2.holdModEnv, s3);
+            e4.setGenerator(q2.holdModEnv, s3);
             break;
           case null.modEnvDecay:
-            e4.setGenerator(N2.decayModEnv, s3);
+            e4.setGenerator(q2.decayModEnv, s3);
             break;
           case null.modEnvRelease:
-            e4.setGenerator(N2.releaseModEnv, s3);
+            e4.setGenerator(q2.releaseModEnv, s3);
             break;
           case null.modEnvSustain:
-            e4.setGenerator(N2.sustainModEnv, 1e3 - s3);
+            e4.setGenerator(q2.sustainModEnv, 1e3 - s3);
             break;
           case null.reverbSend:
-            e4.setGenerator(N2.reverbEffectsSend, s3);
+            e4.setGenerator(q2.reverbEffectsSend, s3);
             break;
           case null.chorusSend:
-            e4.setGenerator(N2.chorusEffectsSend, s3);
+            e4.setGenerator(q2.chorusEffectsSend, s3);
             break;
           case null.pitch:
             e4.fineTuning += s3;
         }
       }
       toSFModulator(e4) {
-        let t3 = this.shortScale, s3, n3, i3 = new ct2(), r3 = this.toCombinedSFDestination();
+        let t3 = this.shortScale, s3, n3, i3 = new ot2(), r3 = this.toCombinedSFDestination();
         if (r3) {
           s3 = r3;
           let e5 = this.control.toSFSource();
@@ -3258,26 +3258,26 @@ Destination: ${this.destinationName}`;
           }
           i3 = a4;
         }
-        if (this.transform !== G2.linear && n3.curveType === G2.linear) n3.curveType = this.transform;
-        if (s3 === N2.initialAttenuation) {
+        if (this.transform !== K2.linear && n3.curveType === K2.linear) n3.curveType = this.transform;
+        if (s3 === q2.initialAttenuation) {
           if (this.source.source === null.velocity || this.source.source === null.volume || this.source.source === null.expression) n3.isNegative = true;
           t3 = Math.min(960, Math.max(-960, t3));
         }
-        let a3 = new z2(n3, i3, s3, t3, 0);
-        if (r3) Pt2(a3);
+        let a3 = new J2(n3, i3, s3, t3, 0);
+        if (r3) Tt2(a3);
         e4.addModulators(a3);
       }
       toCombinedSFDestination() {
         let e4 = this.source.source, t3 = this.destination;
-        if (e4 === null.vibratoLfo && t3 === null.pitch) return N2.vibLfoToPitch;
-        if (e4 === null.modLfo && t3 === null.pitch) return N2.modLfoToPitch;
-        if (e4 === null.modLfo && t3 === null.filterCutoff) return N2.modLfoToFilterFc;
-        if (e4 === null.modLfo && t3 === null.gain) return N2.modLfoToVolume;
-        if (e4 === null.modEnv && t3 === null.filterCutoff) return N2.modEnvToFilterFc;
-        if (e4 === null.modEnv && t3 === null.pitch) return N2.modEnvToPitch;
+        if (e4 === null.vibratoLfo && t3 === null.pitch) return q2.vibLfoToPitch;
+        if (e4 === null.modLfo && t3 === null.pitch) return q2.modLfoToPitch;
+        if (e4 === null.modLfo && t3 === null.filterCutoff) return q2.modLfoToFilterFc;
+        if (e4 === null.modLfo && t3 === null.gain) return q2.modLfoToVolume;
+        if (e4 === null.modEnv && t3 === null.filterCutoff) return q2.modEnvToFilterFc;
+        if (e4 === null.modEnv && t3 === null.pitch) return q2.modEnvToPitch;
       }
       failedConversion(e4) {
-        T2.info(`%cFailed converting DLS articulator into SF2:
+        P2.info(`%cFailed converting DLS articulator into SF2:
  %c${this.toString()}%c
 (${e4})`, C2.warn, C2.value, C2.unrecognized);
       }
@@ -3288,56 +3288,56 @@ Destination: ${this.destinationName}`;
           case null.none:
             return;
           case null.pan:
-            return N2.pan;
+            return q2.pan;
           case null.gain:
-            return { gen: N2.initialAttenuation, newAmount: -e4 };
+            return { gen: q2.initialAttenuation, newAmount: -e4 };
           case null.pitch:
-            return N2.fineTune;
+            return q2.fineTune;
           case null.keyNum:
-            return N2.keyNum;
+            return q2.keyNum;
           case null.volEnvDelay:
-            return N2.delayVolEnv;
+            return q2.delayVolEnv;
           case null.volEnvAttack:
-            return N2.attackVolEnv;
+            return q2.attackVolEnv;
           case null.volEnvHold:
-            return N2.holdVolEnv;
+            return q2.holdVolEnv;
           case null.volEnvDecay:
-            return N2.decayVolEnv;
+            return q2.decayVolEnv;
           case null.volEnvSustain:
-            return { gen: N2.sustainVolEnv, newAmount: -e4 };
+            return { gen: q2.sustainVolEnv, newAmount: -e4 };
           case null.volEnvRelease:
-            return N2.releaseVolEnv;
+            return q2.releaseVolEnv;
           case null.modEnvDelay:
-            return N2.delayModEnv;
+            return q2.delayModEnv;
           case null.modEnvAttack:
-            return N2.attackModEnv;
+            return q2.attackModEnv;
           case null.modEnvHold:
-            return N2.holdModEnv;
+            return q2.holdModEnv;
           case null.modEnvDecay:
-            return N2.decayModEnv;
+            return q2.decayModEnv;
           case null.modEnvSustain:
-            return { gen: N2.sustainModEnv, newAmount: -e4 };
+            return { gen: q2.sustainModEnv, newAmount: -e4 };
           case null.modEnvRelease:
-            return N2.releaseModEnv;
+            return q2.releaseModEnv;
           case null.filterCutoff:
-            return N2.initialFilterFc;
+            return q2.initialFilterFc;
           case null.filterQ:
-            return N2.initialFilterQ;
+            return q2.initialFilterQ;
           case null.chorusSend:
-            return N2.chorusEffectsSend;
+            return q2.chorusEffectsSend;
           case null.reverbSend:
-            return N2.reverbEffectsSend;
+            return q2.reverbEffectsSend;
           case null.modLfoFreq:
-            return N2.freqModLFO;
+            return q2.freqModLFO;
           case null.modLfoDelay:
-            return N2.delayModLFO;
+            return q2.delayModLFO;
           case null.vibLfoFreq:
-            return N2.freqVibLFO;
+            return q2.freqVibLFO;
           case null.vibLfoDelay:
-            return N2.delayVibLFO;
+            return q2.delayVibLFO;
         }
       }
-    }, ks2 = class extends class {
+    }, Is2 = class extends class {
     } {
       connectionBlocks = Array();
       mode = "dls2";
@@ -3346,66 +3346,66 @@ Destination: ${this.destinationName}`;
       }
       copyFrom(e3) {
         this.mode = e3.mode;
-        for (let t3 of e3.connectionBlocks) this.connectionBlocks.push(Cs2.copyFrom(t3));
+        for (let t3 of e3.connectionBlocks) this.connectionBlocks.push(vs2.copyFrom(t3));
       }
       fromSFZone(e3) {
         this.mode = "dls2";
-        let t3 = new rs2();
+        let t3 = new ns2();
         t3.copyFrom(e3);
         for (let e4 of t3.generators) {
           let s3;
           switch (e4.type) {
             default:
               continue;
-            case N2.keyNumToVolEnvDecay:
-              s3 = N2.decayVolEnv;
+            case q2.keyNumToVolEnvDecay:
+              s3 = q2.decayVolEnv;
               break;
-            case N2.keyNumToVolEnvHold:
-              s3 = N2.holdVolEnv;
+            case q2.keyNumToVolEnvHold:
+              s3 = q2.holdVolEnv;
               break;
-            case N2.keyNumToModEnvDecay:
-              s3 = N2.decayModEnv;
+            case q2.keyNumToModEnvDecay:
+              s3 = q2.decayModEnv;
               break;
-            case N2.keyNumToModEnvHold:
-              s3 = N2.holdModEnv;
+            case q2.keyNumToModEnvHold:
+              s3 = q2.holdModEnv;
           }
           let n3 = t3.getGenerator(s3, void 0), i3 = e4.value * -128;
           if (n3 === void 0) continue;
           let r3 = n3 - 60 / 128 * i3;
           t3.setGenerator(e4.type, i3, false), t3.setGenerator(s3, r3, false);
         }
-        for (let e4 of t3.generators) Cs2.fromSFGenerator(e4, this);
-        for (let e4 of t3.modulators) Cs2.fromSFModulator(e4, this);
+        for (let e4 of t3.generators) vs2.fromSFGenerator(e4, this);
+        for (let e4 of t3.modulators) vs2.fromSFModulator(e4, this);
       }
       read(e3) {
-        let t3 = _2.findListType(e3, "lart"), s3 = _2.findListType(e3, "lar2");
+        let t3 = Q2.findListType(e3, "lart"), s3 = Q2.findListType(e3, "lar2");
         if (t3) {
           this.mode = "dls1";
           while (t3.data.currentIndex < t3.data.length) {
-            let e4 = _2.read(t3.data);
+            let e4 = Q2.read(t3.data);
             if (e4.header !== "art1" && e4.header !== "art2") continue;
             let s4 = e4.data, n3 = l2(s4, 4);
-            if (n3 !== 8) T2.warn(`CbSize in articulation mismatch. Expected 8, got ${n3}`);
+            if (n3 !== 8) P2.warn(`CbSize in articulation mismatch. Expected 8, got ${n3}`);
             let i3 = l2(s4, 4);
-            for (let e5 = 0; e5 < i3; e5++) this.connectionBlocks.push(Cs2.read(s4));
+            for (let e5 = 0; e5 < i3; e5++) this.connectionBlocks.push(vs2.read(s4));
           }
         } else if (s3) {
           this.mode = "dls2";
           while (s3.data.currentIndex < s3.data.length) {
-            let e4 = _2.read(s3.data);
+            let e4 = Q2.read(s3.data);
             if (e4.header !== "art1" && e4.header !== "art2") continue;
             let t4 = e4.data, n3 = l2(t4, 4);
-            if (n3 !== 8) T2.warn(`CbSize in articulation mismatch. Expected 8, got ${n3}`);
+            if (n3 !== 8) P2.warn(`CbSize in articulation mismatch. Expected 8, got ${n3}`);
             let i3 = l2(t4, 4);
-            for (let e5 = 0; e5 < i3; e5++) this.connectionBlocks.push(Cs2.read(t4));
+            for (let e5 = 0; e5 < i3; e5++) this.connectionBlocks.push(vs2.read(t4));
           }
         }
       }
       write() {
         let e3 = new A2(8);
         d2(e3, 8), d2(e3, this.connectionBlocks.length);
-        let t3 = this.connectionBlocks.map((e4) => e4.write()), s3 = _2.getParts(this.mode === "dls2" ? "art2" : "art1", [e3, ...t3]);
-        return _2.getParts(this.mode === "dls2" ? "lar2" : "lart", s3, false, true);
+        let t3 = this.connectionBlocks.map((e4) => e4.write()), s3 = Q2.getParts(this.mode === "dls2" ? "art2" : "art1", [e3, ...t3]);
+        return Q2.getParts(this.mode === "dls2" ? "lar2" : "lart", s3, false, true);
       }
       toSFZone(e3) {
         let t3 = (t4, s3, n3, i3) => {
@@ -3424,7 +3424,7 @@ Destination: ${this.destinationName}`;
           }
           if (i3 === null.none) if (n3 === null.keyNum) {
             if (r3 === null.pitch) {
-              e3.setGenerator(N2.scaleTuning, s3 / 128);
+              e3.setGenerator(q2.scaleTuning, s3 / 128);
               continue;
             }
             if (r3 === null.modEnvHold || r3 === null.modEnvDecay || r3 === null.volEnvHold || r3 === null.volEnvDecay) continue;
@@ -3444,24 +3444,24 @@ Destination: ${this.destinationName}`;
             default:
               break;
             case null.volEnvHold:
-              t3(s3, N2.keyNumToVolEnvHold, N2.holdVolEnv, null.volEnvHold);
+              t3(s3, q2.keyNumToVolEnvHold, q2.holdVolEnv, null.volEnvHold);
               break;
             case null.volEnvDecay:
-              t3(s3, N2.keyNumToVolEnvDecay, N2.decayVolEnv, null.volEnvDecay);
+              t3(s3, q2.keyNumToVolEnvDecay, q2.decayVolEnv, null.volEnvDecay);
               break;
             case null.modEnvHold:
-              t3(s3, N2.keyNumToModEnvHold, N2.holdModEnv, null.modEnvHold);
+              t3(s3, q2.keyNumToModEnvHold, q2.holdModEnv, null.modEnvHold);
               break;
             case null.modEnvDecay:
-              t3(s3, N2.keyNumToModEnvDecay, N2.decayModEnv, null.modEnvDecay);
+              t3(s3, q2.keyNumToModEnvDecay, q2.decayModEnv, null.modEnvDecay);
           }
         }
         if (this.mode === "dls1") {
-          e3.setGenerator(N2.delayVibLFO, e3.getGenerator(N2.delayModLFO, null)), e3.setGenerator(N2.freqVibLFO, e3.getGenerator(N2.freqModLFO, null)), e3.setGenerator(N2.vibLfoToPitch, e3.getGenerator(N2.modLfoToPitch, null)), e3.setGenerator(N2.modLfoToPitch, null);
-          for (let t4 of e3.modulators) if (t4.destination === N2.modLfoToPitch) t4.destination = N2.vibLfoToPitch;
+          e3.setGenerator(q2.delayVibLFO, e3.getGenerator(q2.delayModLFO, null)), e3.setGenerator(q2.freqVibLFO, e3.getGenerator(q2.freqModLFO, null)), e3.setGenerator(q2.vibLfoToPitch, e3.getGenerator(q2.modLfoToPitch, null)), e3.setGenerator(q2.modLfoToPitch, null);
+          for (let t4 of e3.modulators) if (t4.destination === q2.modLfoToPitch) t4.destination = q2.vibLfoToPitch;
         }
       }
-    }, ws2 = class e3 {
+    }, Cs2 = class e3 {
       channel = 1;
       tableIndex;
       fusOptions = 0;
@@ -3483,22 +3483,22 @@ Destination: ${this.destinationName}`;
         let i3 = new e3(n3);
         switch (s3.sample.sampleType) {
           default:
-          case F2.leftSample:
-          case F2.monoSample:
+          case G2.leftSample:
+          case G2.monoSample:
             i3.channel = 1;
             break;
-          case F2.rightSample:
+          case G2.rightSample:
             i3.channel = 2;
         }
         return i3;
       }
       write() {
         let e4 = new A2(12);
-        return p2(e4, this.fusOptions), p2(e4, this.phaseGroup), d2(e4, this.channel), d2(e4, this.tableIndex), _2.write("wlnk", e4);
+        return p2(e4, this.fusOptions), p2(e4, this.phaseGroup), d2(e4, this.channel), d2(e4, this.tableIndex), Q2.write("wlnk", e4);
       }
-    }, Es2 = class e3 extends class {
+    }, ks2 = class e3 extends class {
     } {
-      articulation = new ks2();
+      articulation = new Is2();
       keyRange = { min: 0, max: 127 };
       velRange = { min: 0, max: 127 };
       keyGroup = 0;
@@ -3510,18 +3510,18 @@ Destination: ${this.destinationName}`;
         super(), this.waveSample = t3, this.waveLink = e4;
       }
       static copyFrom(t3) {
-        let s3 = new e3(ws2.copyFrom(t3.waveLink), As2.copyFrom(t3.waveSample));
+        let s3 = new e3(Cs2.copyFrom(t3.waveLink), hs2.copyFrom(t3.waveSample));
         return s3.keyGroup = t3.keyGroup, s3.keyRange = { ...t3.keyRange }, s3.velRange = { ...t3.velRange }, s3.usLayer = t3.usLayer, s3.fusOptions = t3.fusOptions, s3.articulation.copyFrom(t3.articulation), s3;
       }
       static read(t3, s3) {
-        let n3 = this.verifyAndReadList(s3, "rgn ", "rgn2"), i3 = n3.find((e4) => e4.header === "wsmp"), r3 = i3 ? As2.read(i3) : void 0, a3 = n3.find((e4) => e4.header === "wlnk");
+        let n3 = this.verifyAndReadList(s3, "rgn ", "rgn2"), i3 = n3.find((e4) => e4.header === "wsmp"), r3 = i3 ? hs2.read(i3) : void 0, a3 = n3.find((e4) => e4.header === "wlnk");
         if (!a3) {
-          T2.warn("Invalid DLS region: missing 'wlnk' chunk! Discarding...");
+          P2.warn("Invalid DLS region: missing 'wlnk' chunk! Discarding...");
           return;
         }
-        let o3 = ws2.read(a3), c3 = n3.find((e4) => e4.header === "rgnh");
+        let o3 = Cs2.read(a3), c3 = n3.find((e4) => e4.header === "rgnh");
         if (!c3) {
-          T2.warn("Invalid DLS region: missing 'rgnh' chunk! Discarding...");
+          P2.warn("Invalid DLS region: missing 'rgnh' chunk! Discarding...");
           return;
         }
         let u3 = t3[o3.tableIndex];
@@ -3534,12 +3534,12 @@ Destination: ${this.destinationName}`;
         return p3.articulation.read(n3), p3;
       }
       static fromSFZone(t3, s3) {
-        let n3 = As2.fromSFZone(t3), i3 = ws2.fromSFZone(s3, t3), r3 = new e3(i3, n3);
-        return r3.keyRange.min = Math.max(t3.keyRange.min, 0), r3.keyRange.max = t3.keyRange.max, r3.velRange.min = Math.max(t3.velRange.min, 0), r3.velRange.max = t3.velRange.max, r3.keyGroup = t3.getGenerator(N2.exclusiveClass, 0), r3.articulation.fromSFZone(t3), r3;
+        let n3 = hs2.fromSFZone(t3), i3 = Cs2.fromSFZone(s3, t3), r3 = new e3(i3, n3);
+        return r3.keyRange.min = Math.max(t3.keyRange.min, 0), r3.keyRange.max = t3.keyRange.max, r3.velRange.min = Math.max(t3.velRange.min, 0), r3.velRange.max = t3.velRange.max, r3.keyGroup = t3.getGenerator(q2.exclusiveClass, 0), r3.articulation.fromSFZone(t3), r3;
       }
       write() {
         let e4 = [this.writeHeader(), this.waveSample.write(), this.waveLink.write(), ...this.articulation.write()];
-        return _2.getParts("rgn2", e4, false, true);
+        return Q2.getParts("rgn2", e4, false, true);
       }
       toSFZone(t3, s3, n3) {
         let i3 = s3[this.waveLink.tableIndex];
@@ -3548,16 +3548,16 @@ Destination: ${this.destinationName}`;
         r3.keyRange = { ...this.keyRange }, r3.velRange = { ...this.velRange };
         if (this.keyRange.max === 127 && this.keyRange.min === 0) r3.keyRange.min = -1;
         if (this.velRange.max === 127 && this.velRange.min === 0) r3.velRange.min = -1;
-        if (this.keyGroup !== 0) r3.setGenerator(N2.exclusiveClass, this.keyGroup);
-        return this.waveSample.toSFZone(r3, i3), (this.articulation.length > 0 || !n3 ? this.articulation : n3).toSFZone(r3), r3.generators = r3.generators.filter((e4) => e4.value !== Le2[e4.type].def), r3;
+        if (this.keyGroup !== 0) r3.setGenerator(q2.exclusiveClass, this.keyGroup);
+        return this.waveSample.toSFZone(r3, i3), (this.articulation.length > 0 || !n3 ? this.articulation : n3).toSFZone(r3), r3.generators = r3.generators.filter((e4) => e4.value !== De2[e4.type].def), r3;
       }
       writeHeader() {
         let e4 = new A2(14);
-        return p2(e4, Math.max(this.keyRange.min, 0)), p2(e4, this.keyRange.max), p2(e4, Math.max(this.velRange.min, 0)), p2(e4, this.velRange.max), p2(e4, this.fusOptions), p2(e4, this.keyGroup), p2(e4, this.usLayer), _2.write("rgnh", e4);
+        return p2(e4, Math.max(this.keyRange.min, 0)), p2(e4, this.keyRange.max), p2(e4, Math.max(this.velRange.min, 0)), p2(e4, this.velRange.max), p2(e4, this.fusOptions), p2(e4, this.keyGroup), p2(e4, this.usLayer), Q2.write("rgnh", e4);
       }
-    }, Bs2 = class e3 extends class {
+    }, ws2 = class e3 extends class {
     } {
-      articulation = new ks2();
+      articulation = new Is2();
       regions = Array();
       name = "Unnamed";
       bankLSB = 0;
@@ -3567,15 +3567,15 @@ Destination: ${this.destinationName}`;
       static copyFrom(t3) {
         let s3 = new e3();
         s3.name = t3.name, s3.isGMGSDrum = t3.isGMGSDrum, s3.bankMSB = t3.bankMSB, s3.bankLSB = t3.bankLSB, s3.program = t3.program, s3.articulation.copyFrom(t3.articulation);
-        for (let e4 of t3.regions) s3.regions.push(Es2.copyFrom(e4));
+        for (let e4 of t3.regions) s3.regions.push(ks2.copyFrom(e4));
         return s3;
       }
       static read(t3, s3) {
         let n3 = this.verifyAndReadList(s3, "ins "), i3 = n3.find((e4) => e4.header === "insh");
         if (!i3) throw Error("No instrument header!");
-        let r3 = ``, a3 = _2.findListType(n3, "INFO");
+        let r3 = ``, a3 = Q2.findListType(n3, "INFO");
         if (a3) while (a3.data.currentIndex < a3.data.length) {
-          let e4 = _2.read(a3.data);
+          let e4 = Q2.read(a3.data);
           if (e4.header === "INAM") {
             r3 = ie2(e4.data).trim();
             break;
@@ -3585,85 +3585,85 @@ Destination: ${this.destinationName}`;
         let o3 = new e3();
         o3.name = r3;
         let c3 = l2(i3.data, 4), u3 = l2(i3.data, 4);
-        o3.program = l2(i3.data, 4) & 127, o3.bankMSB = u3 >>> 8 & 127, o3.bankLSB = u3 & 127, o3.isGMGSDrum = u3 >>> 31 > 0, T2.groupCollapsed(`%cParsing %c"${r3}"%c...`, C2.info, C2.recognized, C2.info);
+        o3.program = l2(i3.data, 4) & 127, o3.bankMSB = u3 >>> 8 & 127, o3.bankLSB = u3 & 127, o3.isGMGSDrum = u3 >>> 31 > 0, P2.groupCollapsed(`%cParsing %c"${r3}"%c...`, C2.info, C2.recognized, C2.info);
         try {
-          let e4 = _2.findListType(n3, "lrgn");
+          let e4 = Q2.findListType(n3, "lrgn");
           if (!e4) throw Error("No region list!");
           o3.articulation.read(n3);
           for (let s4 = 0; s4 < c3; s4++) {
-            let s5 = _2.read(e4.data);
+            let s5 = Q2.read(e4.data);
             this.verifyHeader(s5, "LIST");
             let n4 = f2(s5.data, 4);
             if (n4 !== "rgn " && n4 !== "rgn2") this.parsingError(`Invalid DLS region! Expected "rgn " or "rgn2" got "${n4}"`);
-            let i4 = Es2.read(t3, s5);
+            let i4 = ks2.read(t3, s5);
             if (i4) o3.regions.push(i4);
           }
         } finally {
-          T2.groupEnd();
+          P2.groupEnd();
         }
         return o3;
       }
       static fromSFPreset(t3, s3) {
         let n3 = new e3();
-        n3.name = t3.name, n3.bankLSB = t3.bankLSB, n3.bankMSB = t3.bankMSB, n3.program = t3.program, n3.isGMGSDrum = t3.isGMGSDrum, T2.group(`%cConverting %c${t3.toString()}%c to DLS...`, C2.info, C2.value, C2.info);
+        n3.name = t3.name, n3.bankLSB = t3.bankLSB, n3.bankMSB = t3.bankMSB, n3.program = t3.program, n3.isGMGSDrum = t3.isGMGSDrum, P2.group(`%cConverting %c${t3.toString()}%c to DLS...`, C2.info, C2.value, C2.info);
         try {
           let e4 = t3.toFlattenedInstrument();
-          for (let t4 of e4.zones) n3.regions.push(Es2.fromSFZone(t4, s3));
+          for (let t4 of e4.zones) n3.regions.push(ks2.fromSFZone(t4, s3));
         } finally {
-          T2.groupEnd();
+          P2.groupEnd();
         }
         return n3;
       }
       write() {
-        T2.groupCollapsed(`%cWriting %c${this.name}%c...`, C2.info, C2.recognized, C2.info);
+        P2.groupCollapsed(`%cWriting %c${this.name}%c...`, C2.info, C2.recognized, C2.info);
         try {
           let e4 = [this.writeHeader()], t3 = this.regions.flatMap((e5) => e5.write());
-          for (let s4 of _2.getParts("lrgn", t3, false, true)) e4.push(s4);
+          for (let s4 of Q2.getParts("lrgn", t3, false, true)) e4.push(s4);
           if (this.articulation.length > 0) for (let t4 of this.articulation.write()) e4.push(t4);
-          let s3 = _2.writeParts("INAM", [re2(this.name), new Uint8Array(1)]);
-          return e4.push(_2.write("INFO", s3, false, true)), _2.writeParts("ins ", e4, false, true);
+          let s3 = Q2.writeParts("INAM", [_2(this.name), new Uint8Array(1)]);
+          return e4.push(Q2.write("INFO", s3, false, true)), Q2.writeParts("ins ", e4, false, true);
         } finally {
-          T2.groupEnd();
+          P2.groupEnd();
         }
       }
       toSFPreset(e4) {
-        let t3 = new us2(e4);
+        let t3 = new ls2(e4);
         t3.name = this.name, t3.bankMSB = this.bankMSB, t3.bankLSB = this.bankLSB, t3.isGMGSDrum = this.isGMGSDrum, t3.program = this.program;
-        let s3 = new ds2();
+        let s3 = new us2();
         s3.name = this.name, t3.createZone(s3);
         for (let t4 of this.regions) t4.toSFZone(s3, e4.samples, this.articulation);
         s3.globalize();
-        if (!s3.globalZone.modulators.some((e5) => e5.destination === N2.reverbEffectsSend)) s3.globalZone.addModulators(z2.copyFrom(bs2));
-        if (!s3.globalZone.modulators.some((e5) => e5.destination === N2.chorusEffectsSend)) s3.globalZone.addModulators(z2.copyFrom(vs2));
-        s3.globalZone.generators = s3.globalZone.generators.filter((e5) => e5.value !== Le2[e5.type].def), e4.addPresets(t3), e4.addInstruments(s3);
+        if (!s3.globalZone.modulators.some((e5) => e5.destination === q2.reverbEffectsSend)) s3.globalZone.addModulators(J2.copyFrom(fs2));
+        if (!s3.globalZone.modulators.some((e5) => e5.destination === q2.chorusEffectsSend)) s3.globalZone.addModulators(J2.copyFrom(ys2));
+        s3.globalZone.generators = s3.globalZone.generators.filter((e5) => e5.value !== De2[e5.type].def), e4.addPresets(t3), e4.addInstruments(s3);
       }
       writeHeader() {
         let e4 = new A2(12);
         d2(e4, this.regions.length);
         let t3 = (this.bankMSB & 127) << 8 | this.bankLSB & 127;
         if (this.isGMGSDrum) t3 |= 1 << 31;
-        return d2(e4, t3), d2(e4, this.program & 127), _2.write("insh", e4);
+        return d2(e4, t3), d2(e4, this.program & 127), Q2.write("insh", e4);
       }
-    }, Ss2 = class e3 extends class {
+    }, Es2 = class e3 extends class {
     } {
       samples = Array();
       instruments = Array();
       soundBankInfo = { name: "Unnamed DLS sound bank", software: "SpessaSynth", soundEngine: "DLS Level 2.2", product: "SpessaSynth DLS", version: { major: 2, minor: 4 } };
       static read(t3, s3 = true) {
         if (!t3) throw Error("No data provided!");
-        let n3 = new A2(t3), i3 = _2.read(n3, false, false);
+        let n3 = new A2(t3), i3 = Q2.read(n3, false, false);
         this.verifyHeader(i3, "RIFF"), this.verifyText(f2(n3, 4), "DLS ");
         let r3 = [];
-        while (n3.currentIndex < n3.length) r3.push(_2.read(n3));
-        let a3 = new e3(), o3 = _2.findListType(r3, "INFO");
+        while (n3.currentIndex < n3.length) r3.push(Q2.read(n3));
+        let a3 = new e3(), o3 = Q2.findListType(r3, "INFO");
         if (o3) while (o3.data.currentIndex < o3.data.length) {
-          let e4 = _2.read(o3.data), t4 = e4.header, s4 = ie2(e4.data);
+          let e4 = Q2.read(o3.data), t4 = e4.header, s4 = ie2(e4.data);
           switch (t4) {
             case "INAM":
               a3.soundBankInfo.name = s4;
               break;
             case "ICRD":
-              a3.soundBankInfo.creationDate = Ee2(s4);
+              a3.soundBankInfo.creationDate = ke2(s4);
               break;
             case "ICMT":
               a3.soundBankInfo.comment = s4;
@@ -3688,28 +3688,28 @@ Destination: ${this.destinationName}`;
         let c3 = r3.find((e4) => e4.header === "colh");
         if (!c3) this.parsingError("No colh chunk!");
         let u3 = l2(c3.data, 4);
-        T2.info(`%cInstruments amount: %c${u3}`, C2.info, C2.recognized);
-        let p3 = _2.findListType(r3, "wvpl");
+        P2.info(`%cInstruments amount: %c${u3}`, C2.info, C2.recognized);
+        let p3 = Q2.findListType(r3, "wvpl");
         if (!p3) this.parsingError("No wvpl chunk!");
         let d3 = this.verifyAndReadList(p3, "wvpl");
-        for (let e4 of d3) a3.samples.push(fs2.read(e4, s3));
-        let h3 = _2.findListType(r3, "lins");
+        for (let e4 of d3) a3.samples.push(As2.read(e4, s3));
+        let h3 = Q2.findListType(r3, "lins");
         if (!h3) this.parsingError("No lins chunk!");
         let g3 = this.verifyAndReadList(h3, "lins");
-        T2.groupCollapsed("%cLoading instruments...", C2.info);
-        if (g3.length !== u3) T2.warn(`Colh reported invalid amount of instruments. Detected ${g3.length}, expected ${u3}`);
+        P2.groupCollapsed("%cLoading instruments...", C2.info);
+        if (g3.length !== u3) P2.warn(`Colh reported invalid amount of instruments. Detected ${g3.length}, expected ${u3}`);
         try {
-          for (let e4 of g3) a3.instruments.push(Bs2.read(a3.samples, e4));
+          for (let e4 of g3) a3.instruments.push(ws2.read(a3.samples, e4));
         } finally {
-          T2.groupEnd();
+          P2.groupEnd();
         }
         let m3 = r3.find((e4) => e4.header === "pgal");
         if (m3) {
-          T2.info("%cFound the instrument aliasing chunk!", C2.recognized);
+          P2.info("%cFound the instrument aliasing chunk!", C2.recognized);
           let e4 = m3.data;
           if (e4[0] !== 0 || e4[1] !== 1 || e4[2] !== 2 || e4[3] !== 3) e4.currentIndex += 4;
-          let t4 = a3.instruments.find((e5) => _e2.isXGDrum(e5.bankMSB) || e5.isGMGSDrum);
-          if (!t4) return T2.warn("MobileBAE aliasing chunk without a drum preset. Aborting!"), a3;
+          let t4 = a3.instruments.find((e5) => Be2.isXGDrum(e5.bankMSB) || e5.isGMGSDrum);
+          if (!t4) return P2.warn("MobileBAE aliasing chunk without a drum preset. Aborting!"), a3;
           let s4 = e4.slice(e4.currentIndex, e4.currentIndex + 128);
           e4.currentIndex += 128;
           for (let e5 = 0; e5 < 128; e5++) {
@@ -3717,84 +3717,84 @@ Destination: ${this.destinationName}`;
             if (n4 === e5) continue;
             let i4 = t4.regions.find((e6) => e6.keyRange.max === n4 && e6.keyRange.min === n4);
             if (!i4) {
-              T2.warn(`Invalid drum alias ${e5} to ${n4}: region does not exist.`);
+              P2.warn(`Invalid drum alias ${e5} to ${n4}: region does not exist.`);
               continue;
             }
-            let r4 = Es2.copyFrom(i4);
+            let r4 = ks2.copyFrom(i4);
             r4.keyRange.max = e5, r4.keyRange.min = e5;
-            let a4 = new Cs2(new ys2(null.none, 0, false, false), new ys2(null.none, 0, false, false), null.keyNum, 0, n4 << 16);
+            let a4 = new vs2(new ms2(null.none, 0, false, false), new ms2(null.none, 0, false, false), null.keyNum, 0, n4 << 16);
             r4.articulation.connectionBlocks.push(a4), t4.regions.push(r4);
           }
           e4.currentIndex += 4;
           while (e4.currentIndex < e4.length) {
             let t5 = l2(e4, 2), s5 = t5 & 127, n4 = t5 >> 7 & 127, i4 = e4[e4.currentIndex++], r4 = e4[e4.currentIndex++];
-            if (r4 !== 0) T2.warn(`Invalid alias byte. Expected 0, got ${r4}`);
+            if (r4 !== 0) P2.warn(`Invalid alias byte. Expected 0, got ${r4}`);
             let o4 = l2(e4, 2), c4 = o4 & 127, u4 = o4 >> 7 & 127, p4 = e4[e4.currentIndex++];
-            if ((r4 = e4[e4.currentIndex++]) !== 0) T2.warn(`Invalid alias header. Expected 0, got ${r4}`);
+            if ((r4 = e4[e4.currentIndex++]) !== 0) P2.warn(`Invalid alias header. Expected 0, got ${r4}`);
             let d4 = a3.instruments.find((e5) => e5.bankLSB === c4 && e5.bankMSB === u4 && e5.program === p4 && !e5.isGMGSDrum);
             if (!d4) {
-              T2.warn(`Invalid alias. Missing instrument: ${c4}:${u4}:${p4}`);
+              P2.warn(`Invalid alias. Missing instrument: ${c4}:${u4}:${p4}`);
               continue;
             }
-            let h4 = Bs2.copyFrom(d4);
+            let h4 = ws2.copyFrom(d4);
             h4.bankMSB = n4, h4.bankLSB = s5, h4.program = i4, a3.instruments.push(h4);
           }
         }
-        return T2.info(`%cParsing finished! %c"${a3.soundBankInfo.name || "UNNAMED"}"%c has %c${a3.instruments.length}%c instruments and %c${a3.samples.length}%c samples.`, C2.info, C2.recognized, C2.info, C2.recognized, C2.info, C2.recognized, C2.info), a3;
+        return P2.info(`%cParsing finished! %c"${a3.soundBankInfo.name || "UNNAMED"}"%c has %c${a3.instruments.length}%c instruments and %c${a3.samples.length}%c samples.`, C2.info, C2.recognized, C2.info, C2.recognized, C2.info, C2.recognized, C2.info), a3;
       }
       static fromSF(t3, s3) {
-        T2.info("%cConverting to DLS level 2...", C2.info);
+        P2.info("%cConverting to DLS level 2...", C2.info);
         let n3 = new e3();
         n3.soundBankInfo = { ...t3.soundBankInfo };
         for (let e4 = 0; e4 < t3.samples.length; e4++) {
           let i3 = t3.samples[e4];
-          n3.samples.push(fs2.fromSFSample(i3)), s3?.((e4 + 1) / t3.samples.length);
+          n3.samples.push(As2.fromSFSample(i3)), s3?.((e4 + 1) / t3.samples.length);
         }
         for (let e4 of t3.presets) {
-          let s4 = Bs2.fromSFPreset(e4, t3.samples);
+          let s4 = ws2.fromSFPreset(e4, t3.samples);
           for (let { waveLink: e5, waveSample: t4 } of s4.regions) if (!n3.samples[e5.tableIndex].canLoop) t4.loops.length = 0;
           n3.instruments.push(s4);
         }
-        return T2.info("%cConversion complete!", C2.recognized), n3;
+        return P2.info("%cConversion complete!", C2.recognized), n3;
       }
       static printInfo(e4) {
-        for (let [t3, s3] of Object.entries(e4.soundBankInfo)) if (s3 !== void 0) "object" == typeof s3 && "major" in s3 ? T2.info(`%c${t3}: %c"${s3.major}.${s3.minor}"`, C2.info, C2.recognized) : T2.info(`%c${t3}: %c${s3.toLocaleString()}`, C2.info, C2.recognized);
+        for (let [t3, s3] of Object.entries(e4.soundBankInfo)) if (s3 !== void 0) "object" == typeof s3 && "major" in s3 ? P2.info(`%c${t3}: %c"${s3.major}.${s3.minor}"`, C2.info, C2.recognized) : P2.info(`%c${t3}: %c${s3.toLocaleString()}`, C2.info, C2.recognized);
       }
       write(e4 = null) {
-        let t3 = oe2(e4, null), s3 = new A2(4);
+        let t3 = ae2(e4, null), s3 = new A2(4);
         d2(s3, this.instruments.length);
-        let n3 = _2.write("colh", s3);
-        T2.info("%cWriting instruments...", C2.info);
-        let i3 = _2.getParts("lins", this.instruments.map((e5) => e5.write()), false, true);
-        T2.info("%cSuccess!", C2.recognized), T2.info("%cWriting WAVE samples...", C2.info);
+        let n3 = Q2.write("colh", s3);
+        P2.info("%cWriting instruments...", C2.info);
+        let i3 = Q2.getParts("lins", this.instruments.map((e5) => e5.write()), false, true);
+        P2.info("%cSuccess!", C2.recognized), P2.info("%cWriting WAVE samples...", C2.info);
         let r3 = 0, a3 = [], o3 = [], l3 = 0;
         for (let e5 of this.samples) {
           let s4 = e5.write();
-          l3++, t3.progressFunction?.(l3 / this.samples.length), T2.info(`%cWrote sample %c${l3}. ${e5.name}%c of %c${this.samples.length}.`, C2.info, C2.recognized, C2.info, C2.recognized), a3.push(r3), r3 += s4.reduce((e6, t4) => e6 + t4.length, 0), o3.push(...s4);
+          l3++, t3.progressFunction?.(l3 / this.samples.length), P2.info(`%cWrote sample %c${l3}. ${e5.name}%c of %c${this.samples.length}.`, C2.info, C2.recognized, C2.info, C2.recognized), a3.push(r3), r3 += s4.reduce((e6, t4) => e6 + t4.length, 0), o3.push(...s4);
         }
-        let c3 = _2.getParts("wvpl", o3, false, true);
-        T2.info("%cSucceeded!", C2.recognized);
+        let c3 = Q2.getParts("wvpl", o3, false, true);
+        P2.info("%cSucceeded!", C2.recognized);
         let u3 = new A2(8 + 4 * a3.length);
         d2(u3, 8), d2(u3, a3.length);
         for (let e5 of a3) d2(u3, e5);
-        let p3 = _2.write("ptbl", u3), h3 = [], g3 = this.soundBankInfo, m3 = (e5, t4) => {
-          t4 && h3.push(..._2.getParts(e5, [re2(t4), new Uint8Array(1)]));
+        let p3 = Q2.write("ptbl", u3), h3 = [], g3 = this.soundBankInfo, m3 = (e5, t4) => {
+          t4 && h3.push(...Q2.getParts(e5, [_2(t4), new Uint8Array(1)]));
         };
-        m3("INAM", g3.name), m3("ICMT", g3.comment), m3("ICOP", g3.copyright), m3("ICRD", Be2(g3.creationDate)), m3("IENG", g3.engineer), m3("IPRD", g3.product), m3("ISFT", t3.software), m3("ISBJ", g3.subject), T2.info("%cCombining everything...", C2.info);
-        let f3 = [y2("DLS "), n3, ...i3, p3, ...c3, ..._2.getParts("INFO", h3, false, true)];
+        m3("INAM", g3.name), m3("ICMT", g3.comment), m3("ICOP", g3.copyright), m3("ICRD", we2(g3.creationDate)), m3("IENG", g3.engineer), m3("IPRD", g3.product), m3("ISFT", t3.software), m3("ISBJ", g3.subject), P2.info("%cCombining everything...", C2.info);
+        let f3 = [y2("DLS "), n3, ...i3, p3, ...c3, ...Q2.getParts("INFO", h3, false, true)];
         if (f3.reduce((e5, t4) => e5 + t4.length, 0) > 4294967295) throw Error("The file is over 4 GB, which DLS can't store.");
-        let b3 = _2.writeParts("RIFF", f3);
-        return T2.info("%cSaved successfully!", C2.recognized), b3.buffer;
+        let b3 = Q2.writeParts("RIFF", f3);
+        return P2.info("%cSaved successfully!", C2.recognized), b3.buffer;
       }
       toSF() {
-        T2.info("%cConverting DLS to SF2...", C2.info);
-        let e4 = new Qs2("dls");
+        P2.info("%cConverting DLS to SF2...", C2.info);
+        let e4 = new Ss2("dls");
         e4.soundBankInfo = { ...this.soundBankInfo, version: { major: 2, minor: 4 } };
         for (let t3 of this.samples) t3.toSFSample(e4);
         for (let t3 of this.instruments) t3.toSFPreset(e4);
-        return e4.flush(), T2.info("%cConversion complete!", C2.recognized), e4;
+        return e4.flush(), P2.info("%cConversion complete!", C2.recognized), e4;
       }
-    }, _s2 = class {
+    }, Bs2 = class {
       created = { customCurves: Array(), samples: Array(), instruments: Array(), presets: Array() };
       bank;
       options;
@@ -3803,19 +3803,19 @@ Destination: ${this.destinationName}`;
       instrumentClones = /* @__PURE__ */ new Map();
       takenNames = /* @__PURE__ */ new Map();
       constructor(e3, t3 = null) {
-        this.bank = e3, this.options = oe2(t3, null);
+        this.bank = e3, this.options = ae2(t3, null);
       }
       get ownReuse() {
         return this.options.reuseByName ? "name" : "none";
       }
       getClone(e3) {
-        return e3 instanceof es2 ? this.sampleClones.get(e3) : e3 instanceof lt2 ? this.curveClones.get(e3) : this.instrumentClones.get(e3);
+        return e3 instanceof Zt2 ? this.sampleClones.get(e3) : e3 instanceof at2 ? this.curveClones.get(e3) : this.instrumentClones.get(e3);
       }
       cloneCustomCurve(e3) {
         return this.copyCurve(e3, this.ownReuse);
       }
       cloneCurvesOf(e3) {
-        for (let t3 of e3) for (let e4 of [t3.primarySource, t3.secondarySource]) if (e4.curve instanceof lt2) e4.curve = this.copyCurve(e4.curve, this.options.reuseChildren);
+        for (let t3 of e3) for (let e4 of [t3.primarySource, t3.secondarySource]) if (e4.curve instanceof at2) e4.curve = this.copyCurve(e4.curve, this.options.reuseChildren);
       }
       cloneSample(e3) {
         return this.copySample(e3, this.ownReuse);
@@ -3826,7 +3826,7 @@ Destination: ${this.destinationName}`;
       clonePreset(e3) {
         let t3 = [this.bank.presets, this.created.presets], s3 = this.findReused(e3, t3, this.ownReuse);
         if (s3) return s3;
-        let n3 = new us2(this.bank);
+        let n3 = new ls2(this.bank);
         n3.name = this.getFreeName(e3.name, "presets", t3), n3.bankMSB = e3.bankMSB, n3.bankLSB = e3.bankLSB, n3.isGMGSDrum = e3.isGMGSDrum, n3.program = e3.program, n3.library = e3.library, n3.genre = e3.genre, n3.morphology = e3.morphology, n3.globalZone.copyFrom(e3.globalZone), this.cloneCurvesOf(n3.globalZone.modulators);
         for (let t4 of e3.zones) {
           let e4 = n3.createZone(this.copyInstrument(t4.instrument, this.options.reuseChildren));
@@ -3841,7 +3841,7 @@ Destination: ${this.destinationName}`;
         if (s3) return s3;
         let n3 = [this.bank.instruments, this.created.instruments], i3 = this.findReused(e3, n3, t3);
         if (i3) return i3;
-        let r3 = new ds2();
+        let r3 = new us2();
         r3.name = this.getFreeName(e3.name, "instruments", n3), r3.globalZone.copyFrom(e3.globalZone), this.cloneCurvesOf(r3.globalZone.modulators);
         for (let t4 of e3.zones) {
           let e4 = r3.createZone(this.copySample(t4.sample, this.options.reuseChildren));
@@ -3856,7 +3856,7 @@ Destination: ${this.destinationName}`;
         if (s3) return s3;
         let n3 = [this.bank.samples, this.created.samples], i3 = this.findReused(e3, n3, t3);
         if (i3) return i3;
-        let r3 = new es2(this.getFreeName(e3.name, "samples", n3), e3.sampleRate, e3.originalKey, e3.pitchCorrection, e3.sampleType, e3.loopStart, e3.loopEnd), a3 = e3.getRawData();
+        let r3 = new Zt2(this.getFreeName(e3.name, "samples", n3), e3.sampleRate, e3.originalKey, e3.pitchCorrection, e3.sampleType, e3.loopStart, e3.loopEnd), a3 = e3.getRawData();
         if (e3.hasData && !a3) r3.setAudioData(e3.getAudioData(), e3.sampleRate);
         else if (a3 instanceof Int16Array) r3.setRawData(a3);
         else r3.setRawData(a3 ?? new Uint8Array(0), e3.sampleLength), a3 || r3.releaseData();
@@ -3878,7 +3878,7 @@ Destination: ${this.destinationName}`;
         }
         else i3 = this.findReused(e3, n3, t3);
         if (i3) return i3;
-        let r3 = lt2.copyFrom(e3);
+        let r3 = at2.copyFrom(e3);
         this.curveClones.set(e3, r3), this.created.customCurves.push(r3);
         if (this.options.addToBank) this.bank.customCurves.push(r3);
         return r3;
@@ -3911,7 +3911,7 @@ Destination: ${this.destinationName}`;
         }
         return n3.add(i3), i3;
       }
-    }, Qs2 = class e3 {
+    }, Ss2 = class e3 {
       static ready = null;
       customCurves = [];
       soundBankInfo = { name: "Unnamed", creationDate: /* @__PURE__ */ new Date(), software: "SpessaSynth", soundEngine: "E-mu 10K2", version: { major: 2, minor: 4 } };
@@ -3924,7 +3924,7 @@ Destination: ${this.destinationName}`;
       constructor(e4 = "sfe", t3 = true) {
         this.bankType = e4;
         if (t3) {
-          let e5 = Et2();
+          let e5 = kt2();
           this.customCurves.push(...e5.curves), this.defaultModulators = e5.modulators;
         }
       }
@@ -3935,14 +3935,14 @@ Destination: ${this.destinationName}`;
         return this.storedDefaultModulators;
       }
       set defaultModulators(e4) {
-        z2.checkAddable(e4, this.storedDefaultModulators);
+        J2.checkAddable(e4, this.storedDefaultModulators);
         for (let e5 of this.storedDefaultModulators) e5.unlinkCurves();
         this.storedDefaultModulators = [...e4];
         for (let e5 of this.storedDefaultModulators) e5.linkCurves(this);
         this.latestDefaultModulators = void 0;
       }
       get effectiveDefaultModulators() {
-        return this.latestDefaultModulators ??= z2.getLatestOnly(this.storedDefaultModulators), this.latestDefaultModulators;
+        return this.latestDefaultModulators ??= J2.getLatestOnly(this.storedDefaultModulators), this.latestDefaultModulators;
       }
       _isXGBank = false;
       get isXGBank() {
@@ -3955,25 +3955,25 @@ Destination: ${this.destinationName}`;
         for (let e4 of t3.slice(1)) for (let t4 of e4.presets) if (!n3.some((e5) => t4.matches(e5))) n3.push(t4);
         let i3 = new e3(s3.type, false);
         i3.addCustomCurveList(s3.customCurves.filter((e4) => e4.useCount === 0 || e4.linkedTo.some((e5) => e5 !== s3))), i3.addCompletePresets(n3), i3.soundBankInfo = { ...s3.soundBankInfo };
-        let r3 = wt(s3.defaultModulators);
+        let r3 = Ct(s3.defaultModulators);
         return i3.addCustomCurveList(r3.curves), i3.defaultModulators = r3.modulators, i3.flush(), i3;
       }
       static copyFrom(t3) {
-        let s3 = new e3(t3.type, false), n3 = new _s2(s3, { reuseByName: false, reuseChildren: "none" });
+        let s3 = new e3(t3.type, false), n3 = new Bs2(s3, { reuseByName: false, reuseChildren: "none" });
         for (let e4 of t3.customCurves) n3.cloneCustomCurve(e4);
         for (let e4 of t3.presets) n3.clonePreset(e4);
         s3.soundBankInfo = { ...t3.soundBankInfo };
-        let i3 = t3.defaultModulators.map((e4) => z2.copyFrom(e4));
+        let i3 = t3.defaultModulators.map((e4) => J2.copyFrom(e4));
         return n3.cloneCurvesOf(i3), s3.defaultModulators = i3, s3.flush(), s3;
       }
       static getSampleSoundBankFile() {
         let t3 = new e3(), s3 = new Float32Array(128);
         for (let e4 = 0; e4 < 128; e4++) s3[e4] = e4 / 128 * 2 - 1;
-        let n3 = new ts2();
+        let n3 = new Xt2();
         n3.name = "Saw", n3.originalKey = 65, n3.pitchCorrection = 20, n3.loopEnd = 128, n3.setAudioData(s3, 44100), t3.addSamples(n3);
-        let i3 = new ds2();
-        i3.name = "Saw Wave", i3.globalZone.addGenerators(new Bt2(N2.initialAttenuation, 150), new Bt2(N2.releaseVolEnv, -1e3), new Bt2(N2.sampleModes, 1)), i3.createZone(n3), i3.createZone(n3).setGenerator(N2.fineTune, -9), t3.addInstruments(i3);
-        let r3 = new us2(t3);
+        let i3 = new us2();
+        i3.name = "Saw Wave", i3.globalZone.addGenerators(new wt2(q2.initialAttenuation, 150), new wt2(q2.releaseVolEnv, -1e3), new wt2(q2.sampleModes, 1)), i3.createZone(n3), i3.createZone(n3).setGenerator(q2.fineTune, -9), t3.addInstruments(i3);
+        let r3 = new ls2(t3);
         return r3.name = "Saw Wave", r3.createZone(i3), t3.addPresets(r3), t3.soundBankInfo.name = "SpessaSynth Sample Sound Bank", t3.flush(), t3.writeSF2();
       }
       clearDefaultModulatorCache() {
@@ -3981,8 +3981,8 @@ Destination: ${this.destinationName}`;
       }
       resetDefaultModulators() {
         let e4 = /* @__PURE__ */ new Set();
-        xs2(this.defaultModulators, e4), this.defaultModulators = [], this.customCurves = this.customCurves.filter((t4) => !e4.has(t4) || t4.useCount > 0);
-        let t3 = Et2();
+        _s2(this.defaultModulators, e4), this.defaultModulators = [], this.customCurves = this.customCurves.filter((t4) => !e4.has(t4) || t4.useCount > 0);
+        let t3 = kt2();
         this.addCustomCurveList(t3.curves), this.defaultModulators = t3.modulators;
       }
       addCompletePresets(e4) {
@@ -3995,8 +3995,8 @@ Destination: ${this.destinationName}`;
         this.addElements(this.samples, s3);
         let n3 = /* @__PURE__ */ new Set();
         for (let s4 of [...e4, ...t3]) {
-          xs2(s4.globalZone.modulators, n3);
-          for (let e5 of s4.zones) xs2(e5.modulators, n3);
+          _s2(s4.globalZone.modulators, n3);
+          for (let e5 of s4.zones) _s2(e5.modulators, n3);
         }
         this.addCustomCurveList([...n3]);
       }
@@ -4019,11 +4019,11 @@ Destination: ${this.destinationName}`;
       }
       writeDLS(e4 = null) {
         let t3 = e4.progressFunction;
-        T2.groupCollapsed("%cSaving DLS...", C2.info);
+        P2.groupCollapsed("%cSaving DLS...", C2.info);
         try {
-          return Ss2.fromSF(this, t3 ? (e5) => t3(e5 / 2) : void 0).write({ ...e4, progressFunction: t3 ? (e5) => t3(0.5 + e5 / 2) : void 0 });
+          return Es2.fromSF(this, t3 ? (e5) => t3(e5 / 2) : void 0).write({ ...e4, progressFunction: t3 ? (e5) => t3(0.5 + e5 / 2) : void 0 });
         } finally {
-          T2.groupEnd();
+          P2.groupEnd();
         }
       }
       writeSF2(e4 = null) {
@@ -4034,37 +4034,37 @@ Destination: ${this.destinationName}`;
       }
       getSF2Losses() {
         return function(e4) {
-          let t3 = new Set(e4.samples.filter((e5) => !Ft2(e5) || !e5.hasData || !Ke2(e5, "s16le") && ze2(e5) === void 0)), s3 = { generators: 0, alternatingLoops: 0, modulators: 0, defaultModulators: 0, customCurves: 0, addedModulators: 0, sendAmounts: 0, bankNumbers: 0, sampleFormats: e4.samples.filter((e5) => {
-            let s4 = e5.getRawData(), n4 = s4 && L2(s4);
+          let t3 = new Set(e4.samples.filter((e5) => !Ot2(e5) || !e5.hasData || !Ge2(e5, "s16le") && Ue2(e5) === void 0)), s3 = { generators: 0, alternatingLoops: 0, modulators: 0, defaultModulators: 0, customCurves: 0, addedModulators: 0, sendAmounts: 0, bankNumbers: 0, sampleFormats: e4.samples.filter((e5) => {
+            let s4 = e5.getRawData(), n4 = s4 && R2(s4);
             return n4 !== void 0 && n4 !== "vorbis" && n4 !== "other" && k2[n4] > 2 && !t3.has(e5);
-          }).length, silentSamples: t3.size }, n3 = Array(), i3 = Ht2(e4);
+          }).length, silentSamples: t3.size }, n3 = Array(), i3 = Kt2(e4);
           if (i3) {
-            let t4 = e4.defaultModulators, i4 = Yt2(t4, jt2(t4.filter((e5) => qt2(e5))).modulators);
+            let t4 = e4.defaultModulators, i4 = Vt2(t4, Jt2(t4.filter((e5) => Nt2(e5))).modulators);
             s3.defaultModulators = i4.lost.length, s3.addedModulators += i4.added, s3.sendAmounts += i4.changedSends, n3.push(...i4.lost);
           }
           let r3 = e4.presets.length;
           for (let [t4, a4] of [...e4.presets, ...e4.instruments].entries()) for (let e5 of [a4.globalZone, ...a4.zones]) {
-            for (let t5 of e5.generators) if (t5.type === N2.sampleModes) {
+            for (let t5 of e5.generators) if (t5.type === q2.sampleModes) {
               if (t5.value === 4) s3.alternatingLoops++;
               else if (t5.value < 0 || t5.value > 3) s3.generators++;
-            } else if (!Nt2(t5.type)) s3.generators++;
-            let a5 = !i3 && t4 >= r3 && xt2(e5.modulators.filter((e6) => qt2(e6))) ? [Qt2()] : [], o4 = Yt2(e5.modulators, a5, t4 < r3);
+            } else if (!Pt2(t5.type)) s3.generators++;
+            let a5 = !i3 && t4 >= r3 && _t2(e5.modulators.filter((e6) => Nt2(e6))) ? [St2()] : [], o4 = Vt2(e5.modulators, a5, t4 < r3);
             s3.modulators += o4.lost.length, s3.addedModulators += o4.added, s3.sendAmounts += o4.changedSends, n3.push(...o4.lost);
           }
           let a3 = new Set(n3), o3 = /* @__PURE__ */ new Set();
           for (let t4 of e4.defaultModulators) if (!a3.has(t4)) {
-            for (let e5 of [t4.primarySource.curve, t4.secondarySource.curve]) if (e5 instanceof lt2) o3.add(e5);
+            for (let e5 of [t4.primarySource.curve, t4.secondarySource.curve]) if (e5 instanceof at2) o3.add(e5);
           }
-          return s3.customCurves = e4.customCurves.filter((e5) => !o3.has(e5)).length, s3.bankNumbers = e4.presets.filter((e5) => (e5.isGMGSDrum ? 0 : Jt2(e5)) !== e5.bankMSB || e5.bankLSB !== 0).length, s3;
+          return s3.customCurves = e4.customCurves.filter((e5) => !o3.has(e5)).length, s3.bankNumbers = e4.presets.filter((e5) => (e5.isGMGSDrum ? 0 : zt2(e5)) !== e5.bankMSB || e5.bankLSB !== 0).length, s3;
         }(this);
       }
       writeSFe(e4 = null) {
-        let t3 = oe2(e4, null);
-        return gs2(this, "sfe", t3.software, true, true, t3.rf64, t3.progressFunction);
+        let t3 = ae2(e4, null);
+        return ds2(this, "sfe", t3.software, true, true, t3.rf64, t3.progressFunction);
       }
       writeSoundFont(e4, t3) {
-        let s3 = oe2(t3, null);
-        return gs2(this, e4, s3.software, s3.writeDefaultModulators, s3.writeExtendedLimits, false, s3.progressFunction);
+        let s3 = ae2(t3, null);
+        return ds2(this, e4, s3.software, s3.writeDefaultModulators, s3.writeExtendedLimits, false, s3.progressFunction);
       }
       addPresets(...e4) {
         this.addPresetList(e4);
@@ -4085,17 +4085,17 @@ Destination: ${this.destinationName}`;
         this.addElements(this.samples, e4);
       }
       cloneSample(e4, t3) {
-        return new _s2(this, t3).cloneSample(e4);
+        return new Bs2(this, t3).cloneSample(e4);
       }
       cloneInstrument(e4, t3) {
-        return new _s2(this, t3).cloneInstrument(e4);
+        return new Bs2(this, t3).cloneInstrument(e4);
       }
       clonePreset(e4, t3) {
-        return new _s2(this, t3).clonePreset(e4);
+        return new Bs2(this, t3).clonePreset(e4);
       }
       flush(e4 = true) {
         this.latestDefaultModulators = void 0;
-        if (e4) this.presets.sort(Fe2.compare.bind(Fe2));
+        if (e4) this.presets.sort(Oe2.compare.bind(Oe2));
         this.parseInternal();
       }
       trim(e4) {
@@ -4108,26 +4108,26 @@ Destination: ${this.destinationName}`;
               break;
             }
             if (!o3) {
-              T2.info(`%c${i3.sample.name}%c removed from %c${e5.name}%c.`, C2.recognized, C2.info, C2.recognized, C2.info);
-              if (e5.deleteZone(n3)) s3++, n3--, T2.info(`%c${i3.sample.name}%c deleted`, C2.recognized, C2.info);
+              P2.info(`%c${i3.sample.name}%c removed from %c${e5.name}%c.`, C2.recognized, C2.info, C2.recognized, C2.info);
+              if (e5.deleteZone(n3)) s3++, n3--, P2.info(`%c${i3.sample.name}%c deleted`, C2.recognized, C2.info);
               if (i3.sample.useCount < 1) this.deleteSample(i3.sample);
             }
           }
           return s3;
         };
-        T2.groupCollapsed("%cTrimming sound bank...", C2.info), T2.info("Combinations to trim for:", e4);
+        P2.groupCollapsed("%cTrimming sound bank...", C2.info), P2.info("Combinations to trim for:", e4);
         for (let s3 = 0; s3 < this.presets.length; s3++) {
           let n3 = this.presets[s3], i3 = e4.get(n3);
-          if (i3 === void 0) T2.info(`%cDeleting preset %c${n3.name}%c and its zones`, C2.info, C2.recognized, C2.info), this.deletePreset(n3), s3--;
+          if (i3 === void 0) P2.info(`%cDeleting preset %c${n3.name}%c and its zones`, C2.info, C2.recognized, C2.info), this.deletePreset(n3), s3--;
           else {
-            T2.groupCollapsed(`%cTrimming %c${n3.name}`, C2.info, C2.recognized), T2.info(`Keys for ${n3.name}:`, i3);
+            P2.groupCollapsed(`%cTrimming %c${n3.name}`, C2.info, C2.recognized), P2.info(`Keys for ${n3.name}:`, i3);
             let e5 = 0;
             for (let s4 = 0; s4 < n3.zones.length; s4++) {
               let r3 = n3.zones[s4], a3 = r3.keyRange, o3 = r3.velRange, l3 = false;
               for (let [e6, s5] of i3) if (e6 >= a3.min && e6 <= a3.max && [...s5].some((e7) => e7 >= o3.min && e7 <= o3.max)) {
                 l3 = true;
                 let e7 = t3(r3.instrument, i3);
-                T2.info(`%cTrimmed off %c${e7}%c instrument zones from %c${r3.instrument.name}`, C2.info, C2.recognized, C2.info, C2.recognized);
+                P2.info(`%cTrimmed off %c${e7}%c instrument zones from %c${r3.instrument.name}`, C2.info, C2.recognized, C2.info, C2.recognized);
                 break;
               }
               if (!l3) {
@@ -4136,10 +4136,10 @@ Destination: ${this.destinationName}`;
                 s4--;
               }
             }
-            T2.info(`%cTrimmed off %c${e5}%c preset zones from %c${n3.name}`, C2.info, C2.recognized, C2.info, C2.recognized), T2.groupEnd();
+            P2.info(`%cTrimmed off %c${e5}%c preset zones from %c${n3.name}`, C2.info, C2.recognized, C2.info, C2.recognized), P2.groupEnd();
           }
         }
-        this.removeUnusedElements(), T2.info("%cSound bank modified!", C2.recognized), T2.groupEnd();
+        this.removeUnusedElements(), P2.info("%cSound bank modified!", C2.recognized), P2.groupEnd();
       }
       removeUnusedElements() {
         this.instruments = this.instruments.filter((e5) => {
@@ -4153,8 +4153,8 @@ Destination: ${this.destinationName}`;
           return !t3;
         });
         let e4 = /* @__PURE__ */ new Set();
-        xs2(this.defaultModulators, e4);
-        for (let t3 of [...this.presets, ...this.instruments]) for (let s3 of [t3.globalZone, ...t3.zones]) xs2(s3.modulators, e4);
+        _s2(this.defaultModulators, e4);
+        for (let t3 of [...this.presets, ...this.instruments]) for (let s3 of [t3.globalZone, ...t3.zones]) _s2(s3.modulators, e4);
         this.customCurves = this.customCurves.filter((t3) => e4.has(t3));
       }
       deleteInstrument(e4) {
@@ -4173,7 +4173,7 @@ Destination: ${this.destinationName}`;
         e4.unlinkSample(), this.samples.splice(t3, 1);
       }
       getPreset(e4, t3) {
-        return Fe2.selectPatch(this.presets, e4, t3);
+        return Oe2.selectPatch(this.presets, e4, t3);
       }
       destroySoundBank() {
         this.presets.length = 0, this.instruments.length = 0, this.samples.length = 0, this.defaultModulators = [], this.customCurves.length = 0;
@@ -4187,23 +4187,23 @@ Destination: ${this.destinationName}`;
       parseInternal() {
         this._isXGBank = false;
         let e4 = /* @__PURE__ */ new Set([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 16, 17, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 40, 41, 48, 56, 57, 58, 64, 65, 66, 126, 127]);
-        for (let t3 of this.presets) if (_e2.isXGDrum(t3.bankMSB)) {
+        for (let t3 of this.presets) if (Be2.isXGDrum(t3.bankMSB)) {
           this._isXGBank = true;
           if (!e4.has(t3.program)) {
-            this._isXGBank = false, T2.info(`%cThis bank is not valid XG. Preset %c${t3.toString()}%c is not a valid XG drum. XG mode will use presets on bank 128.`, C2.info, C2.value, C2.info);
+            this._isXGBank = false, P2.info(`%cThis bank is not valid XG. Preset %c${t3.toString()}%c is not a valid XG drum. XG mode will use presets on bank 128.`, C2.info, C2.value, C2.info);
             break;
           }
         }
       }
       printInfo() {
-        for (let [e4, t3] of Object.entries(this.soundBankInfo)) if (t3 !== void 0) "object" == typeof t3 && "major" in t3 ? T2.info(`%c${e4}: %c"${t3.major}.${t3.minor}"`, C2.info, C2.recognized) : T2.info(`%c${e4}: %c${t3.toLocaleString()}`, C2.info, C2.recognized);
+        for (let [e4, t3] of Object.entries(this.soundBankInfo)) if (t3 !== void 0) "object" == typeof t3 && "major" in t3 ? P2.info(`%c${e4}: %c"${t3.major}.${t3.minor}"`, C2.info, C2.recognized) : P2.info(`%c${e4}: %c${t3.toLocaleString()}`, C2.info, C2.recognized);
       }
     };
-    function xs2(e3, t3) {
-      for (let s3 of e3) for (let e4 of [s3.primarySource.curve, s3.secondarySource.curve]) if (e4 instanceof lt2) t3.add(e4);
+    function _s2(e3, t3) {
+      for (let s3 of e3) for (let e4 of [s3.primarySource.curve, s3.secondarySource.curve]) if (e4 instanceof at2) t3.add(e4);
     }
-    let H2 = { none: 0, forward: 1, pingPong: 2 };
-    var Ds2 = class {
+    let Qs2 = { none: 0, forward: 1, pingPong: 2 };
+    var xs2 = class {
       rows;
       channels;
       data;
@@ -4233,10 +4233,10 @@ Destination: ${this.destinationName}`;
         return this.data[e3 + 4];
       }
     };
-    function Ms2() {
+    function Ds2() {
       return { enabled: false, points: [], sustainPoint: -1, sustainStart: -1, loopStart: -1, loopEnd: -1 };
     }
-    function Ls2(e3, t3) {
+    function V2(e3, t3) {
       let s3 = e3.points;
       for (let e4 = 0; e4 < s3.length - 1; e4++) {
         let n3 = s3[e4], i3 = s3[e4 + 1];
@@ -4244,13 +4244,13 @@ Destination: ${this.destinationName}`;
       }
       return s3[s3.length - 1]?.value ?? 64;
     }
-    function Ts2(e3, t3) {
-      return { name: e3, sampleMap: new Int16Array(120).fill(t3), volumeEnvelope: Ms2(), panningEnvelope: Ms2(), fadeout: 0 };
+    function Ms2(e3, t3) {
+      return { name: e3, sampleMap: new Int16Array(120).fill(t3), volumeEnvelope: Ds2(), panningEnvelope: Ds2(), fadeout: 0 };
     }
-    function Rs2(e3) {
+    function Ls2(e3) {
       return e3 > 7 ? e3 - 16 : e3;
     }
-    function Ps2(e3) {
+    function Ts2(e3) {
       return /^\d+$/.test(e3) ? Number.parseInt(e3) : 0;
     }
     (class e3 extends class {
@@ -4260,7 +4260,7 @@ Destination: ${this.destinationName}`;
       static getChannelCount(e4) {
         if (e4.length < 1084) return 0;
         let t3 = m2(e4, 4, 1080), s3 = null[t3];
-        return s3 ? s3 : t3.endsWith("CHN") ? Ps2(t3.slice(0, 1)) : t3.endsWith("CH") || t3.endsWith("CN") ? Ps2(t3.slice(0, 2)) : t3.startsWith("TDZ") ? Ps2(t3.slice(3)) : 0;
+        return s3 ? s3 : t3.endsWith("CHN") ? Ts2(t3.slice(0, 1)) : t3.endsWith("CH") || t3.endsWith("CN") ? Ts2(t3.slice(0, 2)) : t3.startsWith("TDZ") ? Ts2(t3.slice(3)) : 0;
       }
       parse(t3) {
         this.channelCount = e3.getChannelCount(t3);
@@ -4272,8 +4272,8 @@ Destination: ${this.destinationName}`;
         for (let e4 = 0; e4 < 31; e4++) {
           let s4 = 20 + e4 * 30, n4 = m2(t3, 22, s4);
           r3.push(n4);
-          let a4 = Rs2(t3[s4 + 24] & 15);
-          i3.push({ length: o2(t3, 2, s4 + 22) * 2, loopStart: o2(t3, 2, s4 + 26) * 2, loopLength: o2(t3, 2, s4 + 28) * 2 }), this.samples.push({ name: n4, data: new Float32Array(0), loopType: H2.none, loopStart: 0, loopEnd: 0, volume: Math.min(64, t3[s4 + 25]), panning: -1, finetune: a4, relativeNote: 0, middleCRate: 14187580 / 1712 * Math.pow(2, a4 / 96), vibratoType: 0, vibratoSweep: 0, vibratoDepth: 0, vibratoRate: 0 }), this.instruments.push(Ts2(n4, e4));
+          let a4 = Ls2(t3[s4 + 24] & 15);
+          i3.push({ length: o2(t3, 2, s4 + 22) * 2, loopStart: o2(t3, 2, s4 + 26) * 2, loopLength: o2(t3, 2, s4 + 28) * 2 }), this.samples.push({ name: n4, data: new Float32Array(0), loopType: Qs2.none, loopStart: 0, loopEnd: 0, volume: Math.min(64, t3[s4 + 25]), panning: -1, finetune: a4, relativeNote: 0, middleCRate: 14187580 / 1712 * Math.pow(2, a4 / 96), vibratoType: 0, vibratoSweep: 0, vibratoDepth: 0, vibratoRate: 0 }), this.instruments.push(Ms2(n4, e4));
         }
         this.comment = r3.join("\n").trim();
         let a3 = Math.min(128, t3[950]);
@@ -4287,7 +4287,7 @@ Destination: ${this.destinationName}`;
         if (s3) l3++;
         let c3 = 1084;
         for (let e4 = 0; e4 < l3; e4++) {
-          if (!s3 || e4 % 2 == 0) this.patterns.push(new Ds2(64, this.channelCount));
+          if (!s3 || e4 % 2 == 0) this.patterns.push(new xs2(64, this.channelCount));
           let i4 = this.patterns[this.patterns.length - 1], r4 = s3 ? e4 % 2 * 4 : 0;
           for (let e5 = 0; e5 < 64; e5++) for (let s4 = 0; s4 < n3; s4++) {
             let n4 = t3[c3++] ?? 0, a4 = t3[c3++] ?? 0, o3 = t3[c3++] ?? 0, l4 = t3[c3++] ?? 0, u3 = (n4 & 15) << 8 | a4, p3 = u3 > 0 ? 49 + Math.round(12 * Math.log2(428 / u3)) : 0;
@@ -4305,7 +4305,7 @@ Destination: ${this.destinationName}`;
           c3 += s4.length;
           let r4 = this.samples[e4];
           r4.data = i4;
-          if (s4.loopLength > 2 && s4.loopStart < n4) r4.loopType = H2.forward, r4.loopStart = s4.loopStart, r4.loopEnd = Math.min(n4, s4.loopStart + s4.loopLength);
+          if (s4.loopLength > 2 && s4.loopStart < n4) r4.loopType = Qs2.forward, r4.loopStart = s4.loopStart, r4.loopEnd = Math.min(n4, s4.loopStart + s4.loopLength);
         }
       }
       noteToPeriod(e4, t3) {
@@ -4325,7 +4325,7 @@ Destination: ${this.destinationName}`;
             e4.volume = s4.volume, e4.finetune = s4.finetune;
           }
         }
-        if (t3 === null.extended && s3 >> 4 === null.finetune) e4.finetune = Rs2(s3 & 15);
+        if (t3 === null.extended && s3 >> 4 === null.finetune) e4.finetune = Ls2(s3 & 15);
         if (e4.rowNote !== 0 && !this.isNoteDelayed(e4)) this.playRowNote(e4);
         this.processRowEffect(e4, t3, s3);
       }
@@ -4469,9 +4469,9 @@ Destination: ${this.destinationName}`;
         t3 >> 4 ? e4.slideVolume(t3 >> 4) : e4.slideVolume(-(t3 & 15));
       }
     });
-    let Os2 = 16, Ns2 = new Int8Array(256);
-    for (let e3 = 0; e3 < 256; e3++) Ns2[e3] = Math.round(64 * Math.sin(e3 * Math.PI / 128));
-    function Fs2(e3, t3, s3) {
+    let Rs2 = 16, Ps2 = new Int8Array(256);
+    for (let e3 = 0; e3 < 256; e3++) Ps2[e3] = Math.round(64 * Math.sin(e3 * Math.PI / 128));
+    function Os2(e3, t3, s3) {
       let n3 = e3.points;
       t3++;
       if (e3.loopEnd >= 0 && t3 === n3[e3.loopEnd].tick && !(!s3 && e3.sustainPoint >= 0 && e3.sustainPoint === e3.loopEnd)) t3 = n3[e3.loopStart].tick;
@@ -4480,20 +4480,20 @@ Destination: ${this.destinationName}`;
       } else if (t3 > n3[n3.length - 1].tick) t3 = n3[n3.length - 1].tick;
       return t3;
     }
-    function qs2(e3, t3, s3, n3) {
+    function Ns2(e3, t3, s3, n3) {
       let i3 = new Float32Array(s3), r3 = 0;
       for (let a3 = 0; a3 < s3; a3++) n3 ? (r3 = r3 + (e3[t3 + a3 * 2] | e3[t3 + a3 * 2 + 1] << 8) & 65535, i3[a3] = (r3 << 16 >> 16) / 32768) : (r3 = r3 + e3[t3 + a3] & 255, i3[a3] = (r3 << 24 >> 24) / 128);
       return i3;
     }
-    function Gs2(e3, t3, s3) {
+    function Fs2(e3, t3, s3) {
       let n3 = new Float32Array(s3), i3 = 0;
       for (let r3 = 0; r3 < s3; r3++) {
-        let s4 = e3[t3 + Os2 + (r3 >> 1)], a3 = r3 & 1 ? s4 >> 4 : s4 & 15;
+        let s4 = e3[t3 + Rs2 + (r3 >> 1)], a3 = r3 & 1 ? s4 >> 4 : s4 & 15;
         i3 = i3 + e3[t3 + a3] & 255, n3[r3] = (i3 << 24 >> 24) / 128;
       }
       return n3;
     }
-    function Us2(e3, t3, s3) {
+    function qs2(e3, t3, s3) {
       let n3 = t3 + (s3 ? 177 : 129), i3 = Math.min(12, e3[t3 + (s3 ? 226 : 225)]), r3 = t3 + (s3 ? 230 : 227), a3 = e3[r3], o3 = e3[r3 + 1], l3 = e3[r3 + 2], u3 = e3[t3 + (s3 ? 234 : 233)], p3 = Array();
       for (let t4 = 0; t4 < i3; t4++) p3.push({ tick: c2(e3, 2, n3 + t4 * 4), value: c2(e3, 2, n3 + t4 * 4 + 2) });
       let d3 = !!(u3 & 4) && l3 < i3 && o3 <= l3, h3 = u3 & 2 && a3 < i3 ? a3 : -1;
@@ -4520,7 +4520,7 @@ Destination: ${this.destinationName}`;
         for (let t4 = 0; t4 < i3; t4++) {
           let t5 = c2(e3, 4, a3), s4 = c2(e3, 2, a3 + 5) || 64, n4 = c2(e3, 2, a3 + 7);
           a3 += t5;
-          let i4 = new Ds2(s4, this.channelCount), r4 = a3 + n4;
+          let i4 = new xs2(s4, this.channelCount), r4 = a3 + n4;
           for (let t6 = 0; t6 < s4 && a3 < r4; t6++) for (let s5 = 0; s5 < this.channelCount && a3 < r4; s5++) {
             let n5 = 0, r5 = 0, o4 = 0, l3 = 0, c3 = 0, u3 = e3[a3++];
             if (u3 & 128) {
@@ -4540,7 +4540,7 @@ Destination: ${this.destinationName}`;
         for (let t4 = 0; t4 < r3; t4++) {
           let t5 = a3, s4 = c2(e3, 4, a3), n4 = m2(e3, 22, a3 + 4);
           o3.push(n4);
-          let i4 = c2(e3, 2, a3 + 27), r4 = { name: n4, sampleMap: new Int16Array(120).fill(-1), volumeEnvelope: Ms2(), panningEnvelope: Ms2(), fadeout: 0 };
+          let i4 = c2(e3, 2, a3 + 27), r4 = { name: n4, sampleMap: new Int16Array(120).fill(-1), volumeEnvelope: Ds2(), panningEnvelope: Ds2(), fadeout: 0 };
           this.instruments.push(r4);
           if (i4 === 0) {
             a3 += s4;
@@ -4551,29 +4551,29 @@ Destination: ${this.destinationName}`;
             let s5 = e3[a3 + 33 + t6];
             if (s5 < i4) r4.sampleMap[t6] = u3 + s5;
           }
-          r4.volumeEnvelope = Us2(e3, a3, false), r4.panningEnvelope = Us2(e3, a3, true);
+          r4.volumeEnvelope = qs2(e3, a3, false), r4.panningEnvelope = qs2(e3, a3, true);
           let p3 = e3[a3 + 235], d3 = e3[a3 + 236], h3 = e3[a3 + 237], g3 = e3[a3 + 238];
           r4.fadeout = c2(e3, 2, a3 + 239) * 2, a3 = t5 + s4;
           let A3 = Array(), f3 = n4.trim();
           for (let t6 = 0; t6 < i4; t6++) {
             let s5 = e3[a3 + 14], n5 = !!(s5 & 16), r5 = !!(s5 & 32), o4 = e3[a3 + 17] === 173 && !n5 && !r5, u4 = (n5 ? 2 : 1) * (r5 ? 2 : 1), y3 = c2(e3, 4, a3), b3 = e3[a3 + 13] << 24 >> 24, v3 = e3[a3 + 16] << 24 >> 24;
-            A3.push({ frames: Math.floor(y3 / u4), storedSize: o4 ? Os2 + Math.ceil(y3 / 2) : y3, loopStart: Math.floor(c2(e3, 4, a3 + 4) / u4), loopLength: Math.floor(c2(e3, 4, a3 + 8) / u4), is16Bit: n5, isStereo: r5, isADPCM: o4, loopType: Math.min(2, s5 & 3) }), this.samples.push({ name: m2(e3, 22, a3 + 18).trim() || (i4 > 1 && f3 ? `${f3} ${t6 + 1}` : f3), data: new Float32Array(0), loopType: H2.none, loopStart: 0, loopEnd: 0, volume: Math.min(64, e3[a3 + 12]), panning: e3[a3 + 15], finetune: b3, relativeNote: v3, middleCRate: 8363 * Math.pow(2, (v3 + b3 / 128) / 12), vibratoType: p3, vibratoSweep: d3, vibratoDepth: h3, vibratoRate: g3 }), a3 += l3;
+            A3.push({ frames: Math.floor(y3 / u4), storedSize: o4 ? Rs2 + Math.ceil(y3 / 2) : y3, loopStart: Math.floor(c2(e3, 4, a3 + 4) / u4), loopLength: Math.floor(c2(e3, 4, a3 + 8) / u4), is16Bit: n5, isStereo: r5, isADPCM: o4, loopType: Math.min(2, s5 & 3) }), this.samples.push({ name: m2(e3, 22, a3 + 18).trim() || (i4 > 1 && f3 ? `${f3} ${t6 + 1}` : f3), data: new Float32Array(0), loopType: Qs2.none, loopStart: 0, loopEnd: 0, volume: Math.min(64, e3[a3 + 12]), panning: e3[a3 + 15], finetune: b3, relativeNote: v3, middleCRate: 8363 * Math.pow(2, (v3 + b3 / 128) / 12), vibratoType: p3, vibratoSweep: d3, vibratoDepth: h3, vibratoRate: g3 }), a3 += l3;
           }
           for (let [t6, s5] of A3.entries()) {
             let n5 = this.samples[u3 + t6], i5 = Math.max(0, Math.min(s5.storedSize, e3.length - a3)), r5;
-            if (s5.isADPCM) r5 = Gs2(e3, a3, Math.max(0, Math.min(s5.frames, (i5 - Os2) * 2)));
+            if (s5.isADPCM) r5 = Fs2(e3, a3, Math.max(0, Math.min(s5.frames, (i5 - Rs2) * 2)));
             else {
               let t7 = s5.is16Bit ? 2 : 1, n6 = Math.min(s5.frames, Math.floor(i5 / t7 / (s5.isStereo ? 2 : 1)));
-              r5 = qs2(e3, a3, n6, s5.is16Bit);
+              r5 = Ns2(e3, a3, n6, s5.is16Bit);
               if (s5.isStereo) {
-                let i6 = qs2(e3, a3 + s5.frames * t7, n6, s5.is16Bit);
+                let i6 = Ns2(e3, a3 + s5.frames * t7, n6, s5.is16Bit);
                 for (let e4 = 0; e4 < n6; e4++) r5[e4] = (r5[e4] + i6[e4]) / 2;
               }
             }
             let o4 = r5.length;
             a3 += s5.storedSize, n5.data = r5;
             let l4 = Math.min(o4, s5.loopStart + s5.loopLength);
-            if (s5.loopType !== H2.none && s5.loopLength > 0 && s5.loopStart < l4) n5.loopType = s5.loopType, n5.loopStart = s5.loopStart, n5.loopEnd = l4;
+            if (s5.loopType !== Qs2.none && s5.loopLength > 0 && s5.loopStart < l4) n5.loopType = s5.loopType, n5.loopStart = s5.loopStart, n5.loopEnd = l4;
           }
         }
         this.comment = [this.readOpenMPTExtensions(e3, a3, r3), o3.join("\n").trim()].filter(Boolean).join("\n\n");
@@ -4705,17 +4705,17 @@ Destination: ${this.destinationName}`;
         let t3 = e3.instrument, s3 = e3.sample;
         if (!t3 || !s3) return;
         let n3 = t3.volumeEnvelope;
-        if (n3.enabled) e3.envelopeVolume = Ls2(n3, e3.volumeEnvelopeTick) / 64, e3.volumeEnvelopeTick = Fs2(n3, e3.volumeEnvelopeTick, e3.keyOn), e3.keyOn || (e3.fadeoutVolume = Math.max(0, e3.fadeoutVolume - t3.fadeout / 65536));
+        if (n3.enabled) e3.envelopeVolume = V2(n3, e3.volumeEnvelopeTick) / 64, e3.volumeEnvelopeTick = Os2(n3, e3.volumeEnvelopeTick, e3.keyOn), e3.keyOn || (e3.fadeoutVolume = Math.max(0, e3.fadeoutVolume - t3.fadeout / 65536));
         else e3.envelopeVolume = 1;
         let i3 = t3.panningEnvelope;
-        i3.enabled ? (e3.envelopePanning = Ls2(i3, e3.panningEnvelopeTick), e3.panningEnvelopeTick = Fs2(i3, e3.panningEnvelopeTick, e3.keyOn)) : e3.envelopePanning = 32;
+        i3.enabled ? (e3.envelopePanning = V2(i3, e3.panningEnvelopeTick), e3.panningEnvelopeTick = Os2(i3, e3.panningEnvelopeTick, e3.keyOn)) : e3.envelopePanning = 32;
         if (s3.vibratoDepth > 0 && s3.vibratoRate > 0) {
           let t4 = s3.vibratoDepth;
           if (s3.vibratoSweep > 0 && e3.keyOn) t4 *= Math.min(1, ++e3.autoVibratoTicks / s3.vibratoSweep);
           let n4 = e3.autoVibratoPosition = e3.autoVibratoPosition + s3.vibratoRate & 255, i4;
           switch (s3.vibratoType) {
             default:
-              i4 = -Ns2[n4];
+              i4 = -Ps2[n4];
               break;
             case 1:
               i4 = n4 & 128 ? 64 : -64;
@@ -4804,8 +4804,8 @@ Destination: ${this.destinationName}`;
         }
       }
     });
-    let Ks2 = /* @__PURE__ */ new Set([4, 5, 6, 9, 10, 11, 12, 17, 18, 19]);
-    function J2(e3, t3, s3, n3, i3) {
+    let Gs2 = /* @__PURE__ */ new Set([4, 5, 6, 9, 10, 11, 12, 17, 18, 19]);
+    function Us2(e3, t3, s3, n3, i3) {
       if (n3) {
         let n4 = c2(e3, 2, t3 + s3 * 2);
         return i3 ? (n4 << 16 >> 16) / 32768 : (n4 - 32768) / 32768;
@@ -4847,28 +4847,28 @@ Destination: ${this.destinationName}`;
           let s4 = c2(e3, 2, l3 + t4 * 2) * 16, n4 = m2(e3, 28, s4 + 48);
           h3.push(n4);
           let i4 = c2(e3, 4, s4 + 32) || 8363;
-          this.samples.push({ name: n4, data: new Float32Array(0), loopType: H2.none, loopStart: 0, loopEnd: 0, volume: Math.min(64, e3[s4 + 28]), panning: -1, finetune: i4, relativeNote: 0, middleCRate: i4, vibratoType: 0, vibratoSweep: 0, vibratoDepth: 0, vibratoRate: 0 }), this.instruments.push(Ts2(n4, t4));
+          this.samples.push({ name: n4, data: new Float32Array(0), loopType: Qs2.none, loopStart: 0, loopEnd: 0, volume: Math.min(64, e3[s4 + 28]), panning: -1, finetune: i4, relativeNote: 0, middleCRate: i4, vibratoType: 0, vibratoSweep: 0, vibratoDepth: 0, vibratoRate: 0 }), this.instruments.push(Ms2(n4, t4));
           if (e3[s4] !== 1) {
-            if (e3[s4] > 1) T2.warn(`AdLib instrument "${n4}" is not supported.`);
+            if (e3[s4] > 1) P2.warn(`AdLib instrument "${n4}" is not supported.`);
             continue;
           }
           if (e3[s4 + 30] !== 0) {
-            T2.warn(`Packed sample "${n4}" is not supported.`);
+            P2.warn(`Packed sample "${n4}" is not supported.`);
             continue;
           }
           let r4 = (e3[s4 + 13] << 16 | c2(e3, 2, s4 + 14)) * 16, o4 = e3[s4 + 31], u4 = !!(o4 & 4), p4 = !!(o4 & 2), d4 = u4 ? 2 : 1, g3 = Math.max(0, Math.min(c2(e3, 4, s4 + 16), Math.floor((e3.length - r4) / d4 / (p4 ? 2 : 1)))), A3 = new Float32Array(g3);
           for (let t5 = 0; t5 < g3; t5++) {
-            let s5 = J2(e3, r4, t5, u4, a3);
-            A3[t5] = p4 ? (s5 + J2(e3, r4, t5 + g3, u4, a3)) / 2 : s5;
+            let s5 = Us2(e3, r4, t5, u4, a3);
+            A3[t5] = p4 ? (s5 + Us2(e3, r4, t5 + g3, u4, a3)) / 2 : s5;
           }
           let f3 = this.samples[t4];
           f3.data = A3;
           let y3 = c2(e3, 4, s4 + 20), b3 = Math.min(g3, c2(e3, 4, s4 + 24));
-          if (o4 & 1 && y3 < b3) f3.loopType = H2.forward, f3.loopStart = y3, f3.loopEnd = b3;
+          if (o4 & 1 && y3 < b3) f3.loopType = Qs2.forward, f3.loopStart = y3, f3.loopEnd = b3;
         }
         this.comment = h3.join("\n").trim();
         for (let t4 = 0; t4 < n3; t4++) {
-          let n4 = new Ds2(64, this.channelCount);
+          let n4 = new xs2(64, this.channelCount);
           this.patterns.push(n4);
           let i4 = c2(e3, 2, l3 + s3 * 2 + t4 * 2) * 16;
           if (i4 === 0) continue;
@@ -4902,7 +4902,7 @@ Destination: ${this.destinationName}`;
       processRow(e3) {
         let t3 = e3.rowEffect;
         e3.tremorMuted = false;
-        if (Ks2.has(t3)) e3.rowParam ? this.sharedMemory[e3.index] = e3.rowParam : e3.rowParam = this.sharedMemory[e3.index];
+        if (Gs2.has(t3)) e3.rowParam ? this.sharedMemory[e3.index] = e3.rowParam : e3.rowParam = this.sharedMemory[e3.index];
         let s3 = e3.rowParam;
         if (!(t3 === 19 && s3 >> 4 === null.noteDelay && (s3 & 15) > 0)) this.playRowNote(e3);
         switch (t3) {
@@ -5063,7 +5063,7 @@ Destination: ${this.destinationName}`;
         } else if (!s3 || this.fastVolumeSlides) e3.slideVolume(i3 ? -i3 : n3);
       }
     });
-    var zs2 = class extends class {
+    var Ks2 = class extends class {
     } {
       channelVolume;
       instrumentVolume = 64;
@@ -5149,9 +5149,9 @@ Destination: ${this.destinationName}`;
         return e3.volumeEnvelopeState = { ...this.volumeEnvelopeState }, e3.panningEnvelopeState = { ...this.panningEnvelopeState }, e3.pitchEnvelopeState = { ...this.pitchEnvelopeState }, e3;
       }
     };
-    let Hs2 = 32768, Js2 = 16384, Vs2 = 255;
-    function V2(e3, t3, s3, n3, i3) {
-      let r3 = new Float32Array(s3), a3 = n3 ? 16 : 8, o3 = a3 + 1, l3 = n3 ? Js2 : Hs2, u3 = 32 - a3, p3 = 1 / (1 << a3 - 1), d3 = t3, h3 = 0;
+    let zs2 = 32768, Hs2 = 16384, Js2 = 255;
+    function Vs2(e3, t3, s3, n3, i3) {
+      let r3 = new Float32Array(s3), a3 = n3 ? 16 : 8, o3 = a3 + 1, l3 = n3 ? Hs2 : zs2, u3 = 32 - a3, p3 = 1 / (1 << a3 - 1), d3 = t3, h3 = 0;
       while (h3 < s3 && d3 + 2 <= e3.length) {
         let t4 = Math.min(e3.length, d3 + 2 + c2(e3, 2, d3)), g3 = (d3 + 2) * 8, A3 = t4 * 8, m3 = Math.min(l3, s3 - h3), f3 = o3, y3 = 0, b3 = 0, v3 = 0;
         while (v3 < m3 && !(g3 + f3 > A3)) {
@@ -5200,14 +5200,14 @@ Destination: ${this.destinationName}`;
       }
       return c3;
     }
-    function Ys2(e3, t3, s3, n3, i3) {
-      let r3 = c2(e3, 4, t3), a3 = Math.min(i3, c2(e3, 4, t3 + 4)), o3 = !s3 || r3 >= a3 ? H2.none : n3 ? H2.pingPong : H2.forward;
-      return o3 === H2.none ? { type: o3, start: 0, end: 0 } : { type: o3, start: r3, end: a3 };
+    function Ys(e3, t3, s3, n3, i3) {
+      let r3 = c2(e3, 4, t3), a3 = Math.min(i3, c2(e3, 4, t3 + 4)), o3 = !s3 || r3 >= a3 ? Qs2.none : n3 ? Qs2.pingPong : Qs2.forward;
+      return o3 === Qs2.none ? { type: o3, start: 0, end: 0 } : { type: o3, start: r3, end: a3 };
     }
-    function Ws2(e3, t3, s3, n3) {
+    function Ws(e3, t3, s3, n3) {
       let i3 = m2(e3, 26, t3 + 20), r3 = c2(e3, 4, t3 + 60) || 8363;
       r3 = Math.max(256, r3);
-      let a3 = e3[t3 + 47], o3 = { name: i3, data: new Float32Array(0), loopType: H2.none, loopStart: 0, loopEnd: 0, volume: Math.min(64, e3[t3 + 19]), globalVolume: Math.min(64, e3[t3 + 17]), panning: a3 & 128 ? Math.min(256, (a3 & 127) * 4) : -1, finetune: r3, relativeNote: 0, middleCRate: r3, vibratoType: e3[t3 + 79] & 7, vibratoSweep: e3[t3 + 78], vibratoDepth: e3[t3 + 77] & 127, vibratoRate: e3[t3 + 76] }, l3 = e3[t3 + 18], u3 = t3 + 80;
+      let a3 = e3[t3 + 47], o3 = { name: i3, data: new Float32Array(0), loopType: Qs2.none, loopStart: 0, loopEnd: 0, volume: Math.min(64, e3[t3 + 19]), globalVolume: Math.min(64, e3[t3 + 17]), panning: a3 & 128 ? Math.min(256, (a3 & 127) * 4) : -1, finetune: r3, relativeNote: 0, middleCRate: r3, vibratoType: e3[t3 + 79] & 7, vibratoSweep: e3[t3 + 78], vibratoDepth: e3[t3 + 77] & 127, vibratoRate: e3[t3 + 76] }, l3 = e3[t3 + 18], u3 = t3 + 80;
       if (u3 > e3.length || n3 && !(l3 & 1)) return { sample: o3, end: u3 };
       let p3 = e3[t3 + 46], d3 = !!(l3 & 2), h3 = !!(l3 & 4) && s3 >= 532, g3 = !!(l3 & 8), A3 = c2(e3, 4, t3 + 48), f3 = c2(e3, 4, t3 + 72);
       if (A3 === 0 || f3 >= e3.length) return { sample: o3, end: u3 };
@@ -5215,11 +5215,11 @@ Destination: ${this.destinationName}`;
       if (g3) {
         let t4 = !!(p3 & 4), s4 = f3;
         for (let n4 = 0; n4 < (h3 ? 2 : 1); n4++) {
-          let n5 = V2(e3, s4, Math.min(A3, (e3.length - s4) * 8), d3, t4);
+          let n5 = Vs2(e3, s4, Math.min(A3, (e3.length - s4) * 8), d3, t4);
           y3.push(n5.data), s4 = n5.end;
         }
         b3 = s4;
-      } else if (!d3 && p3 === Vs2) y3.push(Gs2(e3, f3, Math.max(0, Math.min(A3, (e3.length - f3 - 16) * 2)))), b3 = f3 + 16 + Math.ceil(A3 / 2);
+      } else if (!d3 && p3 === Js2) y3.push(Fs2(e3, f3, Math.max(0, Math.min(A3, (e3.length - f3 - 16) * 2)))), b3 = f3 + 16 + Math.ceil(A3 / 2);
       else {
         let t4 = (d3 ? 2 : 1) * A3, s4 = Math.min(A3, Math.floor((e3.length - f3) / (d3 ? 2 : 1)));
         for (let n4 = 0; n4 < (h3 ? 2 : 1); n4++) y3.push(js2(e3, f3 + n4 * t4, s4, d3, !!(p3 & 1), !!(p3 & 2), !!(p3 & 4)));
@@ -5227,26 +5227,26 @@ Destination: ${this.destinationName}`;
       }
       o3.data = y3[0];
       if (y3.length > 1) o3.rightData = y3[1];
-      let v3 = o3.data.length, I3 = Ys2(e3, t3 + 52, !!(l3 & 16), !!(l3 & 64), v3);
+      let v3 = o3.data.length, I3 = Ys(e3, t3 + 52, !!(l3 & 16), !!(l3 & 64), v3);
       o3.loopType = I3.type, o3.loopStart = I3.start, o3.loopEnd = I3.end;
-      let C3 = Ys2(e3, t3 + 64, !!(l3 & 32), !!(l3 & 128), v3);
-      if (C3.type !== H2.none) o3.sustainLoopType = C3.type, o3.sustainLoopStart = C3.start, o3.sustainLoopEnd = C3.end;
+      let C3 = Ys(e3, t3 + 64, !!(l3 & 32), !!(l3 & 128), v3);
+      if (C3.type !== Qs2.none) o3.sustainLoopType = C3.type, o3.sustainLoopStart = C3.start, o3.sustainLoopEnd = C3.end;
       return { sample: o3, end: Math.max(u3, b3) };
     }
-    let j2 = null, $s2 = 25, Zs2 = new Int8Array(256);
-    for (let e3 = 0; e3 < 256; e3++) Zs2[e3] = Math.round(64 * Math.sin(e3 * Math.PI / 128));
-    let Xs2 = { name: "", data: new Float32Array(0), loopType: H2.none, loopStart: 0, loopEnd: 0, volume: 0, globalVolume: 0, panning: -1, finetune: 8363, relativeNote: 0, middleCRate: 8363, vibratoType: 0, vibratoSweep: 0, vibratoDepth: 0, vibratoRate: 0 }, en2 = 44100, tn2 = (e3) => e3 > 0 && e3 <= 120;
-    function sn2(e3) {
+    let j = null, $s = 25, Zs = new Int8Array(256);
+    for (let e3 = 0; e3 < 256; e3++) Zs[e3] = Math.round(64 * Math.sin(e3 * Math.PI / 128));
+    let Xs = { name: "", data: new Float32Array(0), loopType: Qs2.none, loopStart: 0, loopEnd: 0, volume: 0, globalVolume: 0, panning: -1, finetune: 8363, relativeNote: 0, middleCRate: 8363, vibratoType: 0, vibratoSweep: 0, vibratoDepth: 0, vibratoRate: 0 }, en = 44100, tn = (e3) => e3 > 0 && e3 <= 120;
+    function sn(e3) {
       let t3 = e3 - 1;
-      return t3 < 0 ? [j2.none, 0] : t3 <= 64 ? [j2.volume, t3] : t3 <= 74 ? [j2.fineVolumeUp, t3 - 65] : t3 <= 84 ? [j2.fineVolumeDown, t3 - 75] : t3 <= 94 ? [j2.volumeSlideUp, t3 - 85] : t3 <= 104 ? [j2.volumeSlideDown, t3 - 95] : t3 <= 114 ? [j2.portamentoDown, t3 - 105] : t3 <= 124 ? [j2.portamentoUp, t3 - 115] : t3 >= 128 && t3 <= 192 ? [j2.panning, t3 - 128] : t3 >= 193 && t3 <= 202 ? [j2.tonePortamento, t3 - 193] : t3 >= 203 && t3 <= 212 ? [j2.vibratoDepth, t3 - 203] : [j2.none, 0];
+      return t3 < 0 ? [j.none, 0] : t3 <= 64 ? [j.volume, t3] : t3 <= 74 ? [j.fineVolumeUp, t3 - 65] : t3 <= 84 ? [j.fineVolumeDown, t3 - 75] : t3 <= 94 ? [j.volumeSlideUp, t3 - 85] : t3 <= 104 ? [j.volumeSlideDown, t3 - 95] : t3 <= 114 ? [j.portamentoDown, t3 - 105] : t3 <= 124 ? [j.portamentoUp, t3 - 115] : t3 >= 128 && t3 <= 192 ? [j.panning, t3 - 128] : t3 >= 193 && t3 <= 202 ? [j.tonePortamento, t3 - 193] : t3 >= 203 && t3 <= 212 ? [j.vibratoDepth, t3 - 203] : [j.none, 0];
     }
-    function nn2(e3, t3, s3, n3, i3, r3) {
+    function nn(e3, t3, s3, n3, i3, r3) {
       let a3 = e3.length - 1, o3 = !!(t3 & 2) && a3 >= 0, l3 = !!(t3 & 4) && a3 >= 0;
       s3 = Math.min(s3, a3), i3 = Math.min(i3, a3);
       return { enabled: !!(t3 & 1) && a3 >= 0, points: e3, sustainPoint: l3 ? Math.min(a3, Math.max(r3, i3)) : -1, sustainStart: l3 ? i3 : -1, loopStart: o3 ? s3 : -1, loopEnd: o3 ? Math.min(a3, Math.max(n3, s3)) : -1, carry: !!(t3 & 8) };
     }
-    function rn2(e3, t3, s3) {
-      let n3 = e3[t3], i3 = Math.min($s2, e3[t3 + 1]), r3 = Array();
+    function rn(e3, t3, s3) {
+      let n3 = e3[t3], i3 = Math.min($s, e3[t3 + 1]), r3 = Array();
       for (let n4 = 0; n4 < i3; n4++) {
         let i4 = e3[t3 + 6 + n4 * 3], a3 = c2(e3, 2, t3 + 7 + n4 * 3), o3 = r3[n4 - 1];
         if (o3 && a3 < o3.tick && !(a3 & 65280)) {
@@ -5255,7 +5255,7 @@ Destination: ${this.destinationName}`;
         }
         r3.push({ value: Math.min(64, Math.max(0, s3 ? (i4 << 24 >> 24) + 32 : i4)), tick: a3 });
       }
-      return nn2(r3, n3, e3[t3 + 2], e3[t3 + 3], e3[t3 + 4], e3[t3 + 5]);
+      return nn(r3, n3, e3[t3 + 2], e3[t3 + 3], e3[t3 + 4], e3[t3 + 5]);
     }
     (class extends class {
     } {
@@ -5301,9 +5301,9 @@ Destination: ${this.destinationName}`;
         this.readMacros(e3, A3 + i3 * 4, o3, l3);
         let f3 = Array(), y3 = 0;
         for (let t4 = 0; t4 < n3; t4++) {
-          let s4 = c2(e3, 4, g3 + t4 * 4), n4 = { ...Xs2, data: new Float32Array(0) };
+          let s4 = c2(e3, 4, g3 + t4 * 4), n4 = { ...Xs, data: new Float32Array(0) };
           if (s4 > 0 && s4 < e3.length) {
-            let t5 = Ws2(e3, s4, r3, d3);
+            let t5 = Ws(e3, s4, r3, d3);
             n4 = t5.sample, y3 = Math.max(y3, t5.end);
           }
           this.itSamples.push(n4), this.samples.push(n4), f3.push(n4.name);
@@ -5317,10 +5317,10 @@ Destination: ${this.destinationName}`;
         for (let t4 = 0; t4 < i3; t4++) {
           let s4 = c2(e3, 4, A3 + t4 * 4), n4 = s4 > 0 && s4 + 8 <= e3.length ? c2(e3, 2, s4 + 2) : 0;
           if (n4 < 1 || n4 > 1024) {
-            v3.push(new Ds2(64, 64));
+            v3.push(new xs2(64, 64));
             continue;
           }
-          let i4 = new Ds2(n4, 64);
+          let i4 = new xs2(n4, 64);
           v3.push(i4), y3 = Math.max(y3, s4 + 8 + c2(e3, 2, s4)), this.readPattern(e3, s4, i4, I3, r3);
         }
         let C3 = Array(), k3 = Array();
@@ -5333,7 +5333,7 @@ Destination: ${this.destinationName}`;
         }
         this.channelCount = C3.length;
         for (let e4 of v3) {
-          let t4 = new Ds2(e4.rows, this.channelCount);
+          let t4 = new xs2(e4.rows, this.channelCount);
           for (let s4 = 0; s4 < e4.rows; s4++) for (let [n4, i4] of C3.entries()) {
             let r4 = e4.getCellOffset(s4, i4), a4 = k3[n4];
             t4.setCell(s4, n4, a4 ? 0 : e4.getNote(r4), a4 ? 0 : e4.getInstrument(r4), a4 ? 0 : e4.getVolume(r4), e4.getEffect(r4), e4.getParam(r4));
@@ -5371,7 +5371,7 @@ Destination: ${this.destinationName}`;
         this.comment = [ne3, ie3].filter(Boolean).join("\n\n");
       }
       createChannel(e3, t3) {
-        let s3 = new zs2(e3, t3, this.channelVolumes[e3] ?? 64);
+        let s3 = new Ks2(e3, t3, this.channelVolumes[e3] ?? 64);
         return s3.surround = this.channelSurround[e3] ?? false, s3;
       }
       noteToPeriod(e3, t3) {
@@ -5412,14 +5412,14 @@ Destination: ${this.destinationName}`;
           if (s3) {
             this.incrementEnvelope(e3, e3.volumeEnvelopeState, s3.volumeEnvelope, true), this.incrementEnvelope(e3, e3.panningEnvelopeState, s3.panningEnvelope, false), this.incrementEnvelope(e3, e3.pitchEnvelopeState, s3.pitchEnvelope, false);
             let t4 = e3.volumeEnvelopeState;
-            if ((t4.enabled || s3.volumeEnvelope.enabled) && t4.position > 0) o3 = Ls2(s3.volumeEnvelope, t4.position - 1) / 64;
+            if ((t4.enabled || s3.volumeEnvelope.enabled) && t4.position > 0) o3 = V2(s3.volumeEnvelope, t4.position - 1) / 64;
             if (e3.noteFade) {
               if (s3.fadeout) e3.fadeout = Math.max(0, e3.fadeout - s3.fadeout * 2), l3 = e3.fadeout / 65536;
               else if (!e3.fadeout) l3 = 0;
             }
             let n5 = e3.panningEnvelopeState;
             if ((n5.enabled || s3.panningEnvelope.enabled) && n5.position > 0) {
-              let e4 = Ls2(s3.panningEnvelope, n5.position - 1) - 32;
+              let e4 = V2(s3.panningEnvelope, n5.position - 1) - 32;
               a3 += e4 * (a3 >= 128 ? 256 - a3 : a3) / 32, a3 = Math.min(256, Math.max(0, a3));
             }
           } else if (e3.noteFade) e3.fadeout = 0, i3 = 0;
@@ -5457,12 +5457,12 @@ Destination: ${this.destinationName}`;
           if ((t4.enabled || s3.pitchEnvelope.enabled) && s3.pitchEnvelope.points.length > 0) if (t4.position === 0) {
             if (s3.filterEnvelope) this.setupFilter(e3, 0);
           } else {
-            let n4 = (Ls2(s3.pitchEnvelope, t4.position - 1) - 32) * 8;
+            let n4 = (V2(s3.pitchEnvelope, t4.position - 1) - 32) * 8;
             s3.filterEnvelope ? this.setupFilter(e3, n4) : c3 *= Math.pow(2, Math.min(255, Math.max(-255, n4)) / 192);
           }
         }
-        let [u3, p3] = sn2(e3.rowVolume);
-        if (u3 === j2.vibratoDepth && (e3.rowEffect === null.vibrato || e3.rowEffect === null.vibratoVolumeSlide || e3.rowEffect === null.fineVibrato)) this.setVibrato(e3, p3, 4), c3 = this.applyVibrato(e3, c3, t3);
+        let [u3, p3] = sn(e3.rowVolume);
+        if (u3 === j.vibratoDepth && (e3.rowEffect === null.vibrato || e3.rowEffect === null.vibratoVolumeSlide || e3.rowEffect === null.fineVibrato)) this.setVibrato(e3, p3, 4), c3 = this.applyVibrato(e3, c3, t3);
         c3 = this.applyVibrato(e3, c3, t3);
         let d3 = e3.sample;
         if (n3 && d3?.vibratoDepth && d3.vibratoRate) {
@@ -5473,7 +5473,7 @@ Destination: ${this.destinationName}`;
           let n4;
           switch (d3.vibratoType) {
             default:
-              n4 = Zs2[t4];
+              n4 = Zs[t4];
               break;
             case 1:
               n4 = 64 - Math.trunc((t4 + 1) / 2);
@@ -5498,7 +5498,7 @@ Destination: ${this.destinationName}`;
         e3.outputFrequency = n3 ? c3 : 0, e3.volumeDelta = i3 / 4 - e3.volume, e3.envelopeVolume = o3, e3.fadeoutVolume = l3, e3.volumeScale = e3.channelVolume / 64 * (r3 / 64), e3.outputPanning = a3;
         if (e3.filterEnabled) {
           let t4 = function(e4, t5, s4) {
-            let n4 = en2, i4 = Math.min(n4 / 2, Math.max(120, Math.min(2e4, 110 * Math.pow(2, 0.25 + e4 / (s4 ? 20 : 24))))), r4 = Math.pow(10, -t5 * 0.1875 / 20), a4, o4;
+            let n4 = en, i4 = Math.min(n4 / 2, Math.max(120, Math.min(2e4, 110 * Math.pow(2, 0.25 + e4 / (s4 ? 20 : 24))))), r4 = Math.pow(10, -t5 * 0.1875 / 20), a4, o4;
             if (s4) {
               let e5 = 2 * Math.PI * i4 / n4;
               a4 = Math.min(2, (1 - 2 * r4) * e5), a4 = (2 * r4 - a4) / e5, o4 = 1 / (e5 * e5);
@@ -5712,7 +5712,7 @@ Destination: ${this.destinationName}`;
         }
       }
       readInstrument(e3, t3, s3) {
-        let n3 = { name: m2(e3, 26, t3 + 32), sampleMap: new Int16Array(120).fill(-1), noteMap: new Uint8Array(120), volumeEnvelope: Ms2(), panningEnvelope: Ms2(), pitchEnvelope: Ms2(), filterEnvelope: false, fadeout: 0, newNoteAction: null.cut, duplicateCheckType: 0, duplicateCheckAction: null.cut, globalVolume: 64, panning: -1, volumeSwing: 0, panningSwing: 0, cutoffSwing: 0, resonanceSwing: 0, pitchPanSeparation: 0, pitchPanCenter: 60, cutoff: -1, resonance: -1 };
+        let n3 = { name: m2(e3, 26, t3 + 32), sampleMap: new Int16Array(120).fill(-1), noteMap: new Uint8Array(120), volumeEnvelope: Ds2(), panningEnvelope: Ds2(), pitchEnvelope: Ds2(), filterEnvelope: false, fadeout: 0, newNoteAction: null.cut, duplicateCheckType: 0, duplicateCheckAction: null.cut, globalVolume: 64, panning: -1, volumeSwing: 0, panningSwing: 0, cutoffSwing: 0, resonanceSwing: 0, pitchPanSeparation: 0, pitchPanCenter: 60, cutoff: -1, resonance: -1 };
         for (let s4 = 0; s4 < 120; s4++) {
           let i4 = e3[t3 + 64 + s4 * 2], r4 = e3[t3 + 65 + s4 * 2];
           n3.noteMap[s4] = i4 < 120 ? i4 : s4, n3.sampleMap[s4] = r4 > 0 ? r4 - 1 : -1;
@@ -5729,7 +5729,7 @@ Destination: ${this.destinationName}`;
           let i4 = e3[t3 + 58], r4 = e3[t3 + 59];
           if (i4 & 128) n3.cutoff = i4 & 127;
           if (r4 & 128) n3.resonance = r4 & 127;
-          return n3.volumeEnvelope = rn2(e3, t3 + 304, false), n3.panningEnvelope = rn2(e3, t3 + 386, true), n3.pitchEnvelope = rn2(e3, t3 + 468, true), n3.filterEnvelope = !!(e3[t3 + 468] & 128), n3;
+          return n3.volumeEnvelope = rn(e3, t3 + 304, false), n3.panningEnvelope = rn(e3, t3 + 386, true), n3.pitchEnvelope = rn(e3, t3 + 468, true), n3.filterEnvelope = !!(e3[t3 + 468] & 128), n3;
         }
         n3.fadeout = c2(e3, 2, t3 + 24) << 6, n3.newNoteAction = e3[t3 + 26] & 3, n3.duplicateCheckType = e3[t3 + 27] ? 1 : 0;
         let i3 = Array();
@@ -5739,7 +5739,7 @@ Destination: ${this.destinationName}`;
           i3.push({ tick: n4, value: Math.min(64, e3[t3 + 505 + s4 * 2]) });
         }
         let r3 = e3[t3 + 17], a3 = [e3[t3 + 18], e3[t3 + 19]], o3 = [e3[t3 + 20], e3[t3 + 21]];
-        return n3.volumeEnvelope = nn2(i3, r3 & 1 | (Math.max(a3[0], a3[1]) < i3.length ? r3 & 2 : 0) | (Math.max(o3[0], o3[1]) < i3.length ? r3 & 4 : 0), a3[0], a3[1], o3[0], o3[1]), n3;
+        return n3.volumeEnvelope = nn(i3, r3 & 1 | (Math.max(a3[0], a3[1]) < i3.length ? r3 & 2 : 0) | (Math.max(o3[0], o3[1]) < i3.length ? r3 & 4 : 0), a3[0], a3[1], o3[0], o3[1]), n3;
       }
       random7() {
         return this.randomByte() & 127;
@@ -5755,7 +5755,7 @@ Destination: ${this.destinationName}`;
         t3 &= 255;
         switch (e3 & 3) {
           default:
-            return Zs2[t3];
+            return Zs[t3];
           case 1:
             return 64 - Math.trunc((t3 + 1) / 2);
           case 2:
@@ -5765,10 +5765,10 @@ Destination: ${this.destinationName}`;
         }
       }
       getSampleIndex(e3, t3) {
-        return !this.instrumentMode ? t3 - 1 : tn2(e3) ? this.itInstruments[t3 - 1]?.sampleMap[e3 - 1] ?? -1 : -1;
+        return !this.instrumentMode ? t3 - 1 : tn(e3) ? this.itInstruments[t3 - 1]?.sampleMap[e3 - 1] ?? -1 : -1;
       }
       getSample(e3) {
-        return this.itSamples[e3] ?? Xs2;
+        return this.itSamples[e3] ?? Xs;
       }
       getExtendedParameter(e3, t3, s3) {
         let n3 = this.currentPattern, i3 = t3, r3 = 0;
@@ -5782,11 +5782,11 @@ Destination: ${this.destinationName}`;
       processEffects(e3) {
         let t3 = this.rowTick, s3 = this.tick === 0, n3 = this.speed + this.frameDelay, i3 = t3 % n3;
         if (t3 === 0) e3.vibratoActive = false, e3.tremoloActive = false, e3.command = 0;
-        let r3 = e3.rowInstrument, a3 = e3.rowNote, [o3, l3] = sn2(e3.rowVolume), c3 = l3, u3 = e3.rowEffect, p3 = e3.rowParam, d3 = u3 === null.tonePortamento || u3 === null.tonePortamentoVolumeSlide || o3 === j2.tonePortamento, h3 = 0;
+        let r3 = e3.rowInstrument, a3 = e3.rowNote, [o3, l3] = sn(e3.rowVolume), c3 = l3, u3 = e3.rowEffect, p3 = e3.rowParam, d3 = u3 === null.tonePortamento || u3 === null.tonePortamentoVolumeSlide || o3 === j.tonePortamento, h3 = 0;
         e3.isFirstTick = s3;
         if (this.instrumentMode && r3 > 0) {
           let t4 = this.itInstruments[r3 - 1], s4 = a3 === 0 ? e3.newNote : a3;
-          if (t4 && tn2(s4) && t4.sampleMap[s4 - 1] < 0) {
+          if (t4 && tn(s4) && t4.sampleMap[s4 - 1] < 0) {
             e3.newNote = s4, e3.lastNote = s4, e3.newInstrument = r3, e3.rowNote = 0, e3.rowInstrument = 0, e3.rowVolume = 0, e3.rowEffect = 0, e3.rowParam = 0;
             return;
           }
@@ -5806,12 +5806,12 @@ Destination: ${this.destinationName}`;
         e3.isFirstTick = i3 === h3, e3.triggered = false;
         if (g3) {
           if (r3) e3.newInstrument = r3;
-          if (this.instrumentMode && (a3 === 0 || tn2(a3))) {
+          if (this.instrumentMode && (a3 === 0 || tn(a3))) {
             let t5 = r3 || e3.oldInstrument;
             if (t5 && !this.itInstruments[t5 - 1]) a3 = 0, r3 = 0;
           }
           let t4 = a3 === 0 && r3 !== 0;
-          if (this.instrumentMode && r3 && !tn2(a3) && (d3 && this.compatibleGxx || !d3 && this.oldEffects)) e3.resetEnvelopes(), e3.fadeout = 65536;
+          if (this.instrumentMode && r3 && !tn(a3) && (d3 && this.compatibleGxx || !d3 && this.oldEffects)) e3.resetEnvelopes(), e3.fadeout = 65536;
           if (t4) {
             let t5 = !e3.active;
             if (this.instrumentMode) {
@@ -5826,7 +5826,7 @@ Destination: ${this.destinationName}`;
             if (!this.oldEffects) r3 = 0;
           }
           let s4 = e3.newNote;
-          if (tn2(a3)) {
+          if (tn(a3)) {
             e3.newNote = a3, e3.lastNote = a3;
             if (!d3) this.checkNNA(e3, r3, a3, false);
             this.restorePanningAndFilter(e3);
@@ -5834,51 +5834,51 @@ Destination: ${this.destinationName}`;
           if (r3) {
             let t5 = e3.sample;
             this.instrumentChange(e3, r3, d3, true, true);
-            if (tn2(a3)) e3.newInstrument = 0, t5 !== e3.sample && d3 && e3.playing && this.retrigger(e3, 0);
+            if (tn(a3)) e3.newInstrument = 0, t5 !== e3.sample && d3 && e3.playing && this.retrigger(e3, 0);
           }
           if (a3 !== 0) {
-            if (!r3 && e3.newInstrument && tn2(a3)) {
-              if (tn2(s4)) e3.newNote = s4;
+            if (!r3 && e3.newInstrument && tn(a3)) {
+              if (tn(s4)) e3.newNote = s4;
               this.instrumentChange(e3, e3.newInstrument, d3, !e3.sample && !e3.instrument, true), e3.newNote = a3, e3.newInstrument = 0;
             }
             this.noteChange(e3, a3, d3, true);
           }
-          if (o3 === j2.volume) e3.volume = Math.min(64, c3);
-          else if (o3 === j2.panning) this.setPanning(e3, Math.min(64, c3) * 4);
+          if (o3 === j.volume) e3.volume = Math.min(64, c3);
+          else if (o3 === j.panning) this.setPanning(e3, Math.min(64, c3) * 4);
         }
         if (e3.isFirstTick) {
           let t4 = u3 === null.tonePortamento || u3 === null.tonePortamentoVolumeSlide;
           if (t4) this.initTonePortamento(e3, u3 === null.tonePortamentoVolumeSlide ? 0 : p3);
-          if (o3 === j2.tonePortamento) this.initTonePortamento(e3, null[c3 & 15]);
-          if (c3 && (o3 === j2.portamentoUp || o3 === j2.portamentoDown)) e3.oldPortamento = c3 << 2, t4 || this.compatibleGxx || (e3.portamentoSlide = c3 << 2);
+          if (o3 === j.tonePortamento) this.initTonePortamento(e3, null[c3 & 15]);
+          if (c3 && (o3 === j.portamentoUp || o3 === j.portamentoDown)) e3.oldPortamento = c3 << 2, t4 || this.compatibleGxx || (e3.portamentoSlide = c3 << 2);
           if (p3 && (u3 === null.portamentoUp || u3 === null.portamentoDown)) e3.oldPortamento = p3, this.compatibleGxx || (e3.portamentoSlide = p3);
         }
-        if (o3 > j2.panning && t3 >= h3) switch (o3) {
+        if (o3 > j.panning && t3 >= h3) switch (o3) {
           default:
             break;
-          case j2.tonePortamento:
+          case j.tonePortamento:
             this.tonePortamento(e3, null[c3 & 15]);
             break;
-          case j2.volumeSlideUp:
-          case j2.volumeSlideDown:
+          case j.volumeSlideUp:
+          case j.volumeSlideDown:
             if (c3 === 0) {
               if ((c3 = e3.oldVolumeColumn) === 0) break;
             } else e3.oldVolumeColumn = c3;
-            this.volumeSlide(e3, o3 === j2.volumeSlideUp ? c3 << 4 : c3, true);
+            this.volumeSlide(e3, o3 === j.volumeSlideUp ? c3 << 4 : c3, true);
             break;
-          case j2.fineVolumeUp:
+          case j.fineVolumeUp:
             if (t3 === h3) this.fineVolume(e3, c3, 1, true);
             break;
-          case j2.fineVolumeDown:
+          case j.fineVolumeDown:
             if (t3 === h3) this.fineVolume(e3, c3, -1, true);
             break;
-          case j2.vibratoDepth:
+          case j.vibratoDepth:
             this.setVibrato(e3, c3, 4);
             break;
-          case j2.portamentoUp:
+          case j.portamentoUp:
             this.portamento(e3, c3 << 2, 1, true);
             break;
-          case j2.portamentoDown:
+          case j.portamentoDown:
             this.portamento(e3, c3 << 2, -1, true);
         }
         switch (u3) {
@@ -6077,8 +6077,8 @@ Destination: ${this.destinationName}`;
         if (s3.count) n3 = s3.value;
         else (n3 = t3 << 8) ? e3.oldOffset = n3 : n3 = e3.oldOffset, n3 += e3.oldHighOffset * 65536;
         let i3 = e3.rowInstrument ? e3.newNote : e3.rowNote;
-        if (!tn2(i3) || !e3.sample || e3.instrument && e3.instrument.sampleMap[i3 - 1] < 0) return;
-        let r3 = e3.sample, a3 = e3.sustainLoop ? r3.sustainLoopEnd ?? 0 : r3.loopEnd, o3 = (e3.sustainLoop ? r3.sustainLoopType : r3.loopType) !== H2.none;
+        if (!tn(i3) || !e3.sample || e3.instrument && e3.instrument.sampleMap[i3 - 1] < 0) return;
+        let r3 = e3.sample, a3 = e3.sustainLoop ? r3.sustainLoopEnd ?? 0 : r3.loopEnd, o3 = (e3.sustainLoop ? r3.sustainLoopType : r3.loopType) !== Qs2.none;
         if (n3 >= r3.data.length || o3 && n3 >= a3) n3 = this.oldEffects ? r3.data.length : 0;
         this.setSamplePosition(e3, n3);
       }
@@ -6095,10 +6095,10 @@ Destination: ${this.destinationName}`;
       getVariant(e3) {
         if (e3.reverse) return null.reverse;
         let t3 = e3.sample;
-        return t3?.sustainLoopType !== void 0 && t3.sustainLoopType !== H2.none && !e3.sustainLoop ? null.release : null.normal;
+        return t3?.sustainLoopType !== void 0 && t3.sustainLoopType !== Qs2.none && !e3.sustainLoop ? null.release : null.normal;
       }
       updateVariant(e3) {
-        if (e3.sampleIndex < 0 || !e3.sample || e3.sample === Xs2) return;
+        if (e3.sampleIndex < 0 || !e3.sample || e3.sample === Xs) return;
         let t3 = this.sampleBank.getPreset(e3.sampleIndex, this.getVariant(e3));
         if (t3 === e3.preset) return;
         if (!e3.playing || e3.trigger) {
@@ -6115,7 +6115,7 @@ Destination: ${this.destinationName}`;
         if (!e3.playing) return;
         if (e3.sustainLoop && e3.sample && t3) {
           e3.sustainLoop = false;
-          if (e3.sample.loopType !== H2.pingPong) e3.reverse = false;
+          if (e3.sample.loopType !== Qs2.pingPong) e3.reverse = false;
           this.updateVariant(e3);
         }
         let s3 = e3.instrument;
@@ -6123,7 +6123,7 @@ Destination: ${this.destinationName}`;
       }
       noteCut(e3, t3) {
         let s3 = this.rowTick;
-        if (tn2(e3.rowNote) && this.isTonePortamento(e3)) {
+        if (tn(e3.rowNote) && this.isTonePortamento(e3)) {
           let e4 = this.speed + this.frameDelay;
           if (s3 < e4) return;
           s3 %= e4;
@@ -6131,7 +6131,7 @@ Destination: ${this.destinationName}`;
         if (s3 === t3) this.stopSample(e3), e3.active = false, e3.period = 0, e3.fadeout = 0, e3.noteFade = true;
       }
       isTonePortamento(e3) {
-        return e3.rowEffect === null.tonePortamento || e3.rowEffect === null.tonePortamentoVolumeSlide || sn2(e3.rowVolume)[0] === j2.tonePortamento;
+        return e3.rowEffect === null.tonePortamento || e3.rowEffect === null.tonePortamentoVolumeSlide || sn(e3.rowVolume)[0] === j.tonePortamento;
       }
       stopSample(e3) {
         if (e3.playing || e3.trigger) e3.stop = true;
@@ -6155,7 +6155,7 @@ Destination: ${this.destinationName}`;
       instrumentChange(e3, t3, s3, n3, i3) {
         let r3 = this.instrumentMode ? this.itInstruments[t3 - 1] : void 0, a3 = this.instrumentMode ? -1 : t3 - 1, o3 = this.instrumentMode ? void 0 : this.getSample(a3), l3 = e3.instrumentVolume, c3 = e3.newNote;
         if (c3 === 0) return;
-        if (r3 && tn2(c3)) {
+        if (r3 && tn(c3)) {
           if (r3.sampleMap[c3 - 1] < 0) {
             e3.instrument = r3, e3.instrumentIndex = t3 - 1;
             return;
@@ -6171,7 +6171,7 @@ Destination: ${this.destinationName}`;
           if (this.compatibleGxx && e3.active) o3 = e3.sample, a3 = e3.sampleIndex;
           if (!this.instrumentMode) e3.triggered = true;
         }
-        if (this.instrumentMode && !u3 && p3 && e3.sample && !tn2(e3.rowNote)) d3 = true;
+        if (this.instrumentMode && !u3 && p3 && e3.sample && !tn(e3.rowNote)) d3 = true;
         if (!e3.active) u3 = true;
         e3.instrument = r3, e3.instrumentIndex = r3 ? t3 - 1 : -1;
         if (n3) e3.volume = o3 ? o3.volume : 0;
@@ -6180,7 +6180,7 @@ Destination: ${this.destinationName}`;
         if (r3 && u3) e3.newNoteAction = r3.newNoteAction;
         e3.instrumentVolume = Math.trunc((o3 ? o3.globalVolume : 64) * (r3?.globalVolume ?? 64) / 64);
         if (i3) {
-          let n4 = t3 !== 0, i4 = !e3.playing || n4 && s3 && this.compatibleGxx || n4 && !s3 && (e3.noteFade || e3.keyOff) && this.oldEffects, a4 = !e3.fadeout || u3 || !tn2(e3.rowNote);
+          let n4 = t3 !== 0, i4 = !e3.playing || n4 && s3 && this.compatibleGxx || n4 && !s3 && (e3.noteFade || e3.keyOff) && this.oldEffects, a4 = !e3.fadeout || u3 || !tn(e3.rowNote);
           if (i4) {
             if (r3) if (a4) e3.resetEnvelopes();
             else {
@@ -6216,17 +6216,17 @@ Destination: ${this.destinationName}`;
           return;
         }
         let g3 = o3 !== e3.sample;
-        e3.sample = o3, e3.sampleIndex = o3 === Xs2 ? -1 : a3, e3.sustainLoop = o3.sustainLoopType !== void 0 && o3.sustainLoopType !== H2.none && (!s3 || r3 !== void 0 && !h3), e3.autoVibratoDepth = 0, e3.autoVibratoPos = 0, e3.finetune = o3.middleCRate, e3.portamentoTarget = 0, g3 && e3.playing && !e3.trigger ? (e3.preset = this.sampleBank.getPreset(e3.sampleIndex, this.getVariant(e3)), this.retrigger(e3, this.sampleBank.toSource(e3.preset, e3.samplePosition).position)) : this.updateVariant(e3);
+        e3.sample = o3, e3.sampleIndex = o3 === Xs ? -1 : a3, e3.sustainLoop = o3.sustainLoopType !== void 0 && o3.sustainLoopType !== Qs2.none && (!s3 || r3 !== void 0 && !h3), e3.autoVibratoDepth = 0, e3.autoVibratoPos = 0, e3.finetune = o3.middleCRate, e3.portamentoTarget = 0, g3 && e3.playing && !e3.trigger ? (e3.preset = this.sampleBank.getPreset(e3.sampleIndex, this.getVariant(e3)), this.retrigger(e3, this.sampleBank.toSource(e3.preset, e3.samplePosition).position)) : this.updateVariant(e3);
       }
       noteChange(e3, t3, s3, n3) {
         if (t3 === 0) return;
         let i3 = t3, r3 = e3.sample, a3 = e3.sampleIndex, o3 = e3.instrument;
-        if (o3 && tn2(t3)) {
+        if (o3 && tn(t3)) {
           let e4 = o3.sampleMap[t3 - 1];
           if (e4 < 0) return;
           a3 = e4, r3 = this.getSample(e4), t3 = o3.noteMap[t3 - 1] + 1;
         }
-        if (!tn2(t3)) {
+        if (!tn(t3)) {
           if (t3 === 254) {
             this.keyOff(e3);
             if (!s3 && this.oldEffects && e3.rowInstrument) e3.noteFade = false, e3.keyOff = false;
@@ -6267,7 +6267,7 @@ Destination: ${this.destinationName}`;
         if (!s3 || !e3.period) e3.period = l3;
         e3.portamentoTarget = s3 ? l3 : 0;
         if (!s3 || !e3.playing) {
-          e3.sample = r3, e3.sampleIndex = r3 === Xs2 ? -1 : a3, e3.sustainLoop = r3.sustainLoopType !== void 0 && r3.sustainLoopType !== H2.none, e3.portamentoActive = false;
+          e3.sample = r3, e3.sampleIndex = r3 === Xs ? -1 : a3, e3.sustainLoop = r3.sustainLoopType !== void 0 && r3.sustainLoopType !== Qs2.none, e3.portamentoActive = false;
           if (e3.vibratoType < 4) e3.vibratoPos = 0;
           e3.preset = e3.sampleIndex < 0 ? -1 : this.sampleBank.getPreset(e3.sampleIndex, this.getVariant(e3)), e3.trigger = true, e3.stop = false, e3.samplePosition = 0, this.setSamplePosition(e3, e3.reverse ? Math.max(0, r3.data.length - 1) : 0);
         }
@@ -6282,7 +6282,7 @@ Destination: ${this.destinationName}`;
         }
       }
       checkNNA(e3, t3, s3, n3) {
-        if (!tn2(s3)) return;
+        if (!tn(s3)) return;
         if (!this.instrumentMode || n3) {
           if (e3.playing) this.stopSample(e3);
           return;
@@ -6355,7 +6355,7 @@ Destination: ${this.destinationName}`;
         let n3 = t3 >> 4, i3 = e3.volume * 4;
         if (n3) i3 = null[n3] ? Math.trunc(i3 * null[n3] / 16) : i3 + null[n3] * 4, i3 = Math.min(256, Math.max(0, i3));
         let r3 = e3.newNote, a3 = e3.period;
-        if (tn2(r3)) this.checkNNA(e3, 0, r3, true);
+        if (tn(r3)) this.checkNNA(e3, 0, r3, true);
         this.noteChange(e3, r3, true, false), e3.volume = i3 / 4;
         if (this.instrumentMode) e3.rowNote = r3;
         else if (e3.rowNote === 0 && a3) e3.period = a3;
@@ -6372,7 +6372,7 @@ Destination: ${this.destinationName}`;
           case null.finetune:
             if (n3) {
               e3.finetune = null[s3];
-              if (e3.period && tn2(e3.note)) {
+              if (e3.period && tn(e3.note)) {
                 let t4 = e3.instrument ? e3.instrument.noteMap[e3.note - 1] + 1 : e3.note;
                 e3.period = this.noteToPeriod(t4, e3);
               }
@@ -6486,8 +6486,8 @@ Destination: ${this.destinationName}`;
             break;
           case 15: {
             if (e3.reverse || !e3.sample) break;
-            let t4 = e3.sample, s3 = (e3.sustainLoop ? t4.sustainLoopType : t4.loopType) !== H2.none, n3 = e3.trigger ? e3.sampleOffset === 0 : e3.samplePosition === 0;
-            e3.reverse = true, n3 && (tn2(e3.rowNote) || !s3) ? (e3.preset = this.sampleBank.getPreset(e3.sampleIndex, null.reverse), this.retrigger(e3, Math.max(0, t4.data.length - 1))) : this.updateVariant(e3);
+            let t4 = e3.sample, s3 = (e3.sustainLoop ? t4.sustainLoopType : t4.loopType) !== Qs2.none, n3 = e3.trigger ? e3.sampleOffset === 0 : e3.samplePosition === 0;
+            e3.reverse = true, n3 && (tn(e3.rowNote) || !s3) ? (e3.preset = this.sampleBank.getPreset(e3.sampleIndex, null.reverse), this.retrigger(e3, Math.max(0, t4.data.length - 1))) : this.updateVariant(e3);
           }
         }
       }
@@ -6526,7 +6526,7 @@ Destination: ${this.destinationName}`;
           case "z":
             return s3;
           case "n":
-            return tn2(e3.lastNote) ? e3.lastNote - 1 : 0;
+            return tn(e3.lastNote) ? e3.lastNote - 1 : 0;
           case "v": {
             let t4 = (e3.volume * 4 + e3.volumeSwing) * n3 / (1 << 20);
             return Math.min(127, Math.max(1, Math.trunc(t4 / 2)));
@@ -6587,75 +6587,75 @@ Destination: ${this.destinationName}`;
       encoder = new TextEncoder();
       constructor(e3 = null) {
         super(), this.setRMIDInfo("midiEncoding", "utf-8");
-        let t3 = oe2(e3, null);
+        let t3 = ae2(e3, null);
         if (t3.format === 2) throw Error("MIDI format 2 is not supported in the MIDI builder. Consider using format 1.");
         this.format = t3.format, this.timeDivision = t3.timeDivision, this.binaryName = this.encoder.encode(t3.name), this.addTrack(t3.name), this.setTempo(0, t3.initialTempo);
       }
       setTempo(e3, t3) {
         let s3 = new A2(3);
-        s3[0] = (t3 = 6e7 / t3) >> 16 & 255, s3[1] = t3 >> 8 & 255, s3[2] = t3 & 255, this.addEvent(e3, 0, R2.setTempo, s3);
+        s3[0] = (t3 = 6e7 / t3) >> 16 & 255, s3[1] = t3 >> 8 & 255, s3[2] = t3 & 255, this.addEvent(e3, 0, O2.setTempo, s3);
       }
       addTrack(e3, t3 = 0) {
         if (this.format === 0 && this.tracks.length > 0) throw Error("Can't add more tracks to MIDI format 0. Consider using format 1.");
-        let s3 = new K2();
-        s3.name = e3, s3.port = t3, this.tracks.push(s3), this.addEvent(0, this.tracks.length - 1, R2.trackName, this.encoder.encode(e3)), this.addEvent(0, this.tracks.length - 1, R2.midiPort, [t3]);
+        let s3 = new H2();
+        s3.name = e3, s3.port = t3, this.tracks.push(s3), this.addEvent(0, this.tracks.length - 1, O2.trackName, this.encoder.encode(e3)), this.addEvent(0, this.tracks.length - 1, O2.midiPort, [t3]);
       }
       addEvent(e3, t3, s3, n3) {
         if (!this.tracks[t3]) throw Error(`Track ${t3} does not exist. Add it via addTrack method.`);
-        if (s3 >= R2.noteOff && s3 < R2.systemExclusive && this.format === 1 && t3 === 0) throw Error("Can't add voice messages to the conductor track (0) in format 1. Consider using format 0 using a different track.");
-        this.tracks[t3].pushEvents(new Ce2(e3, s3, new A2(n3)));
+        if (s3 >= O2.noteOff && s3 < O2.systemExclusive && this.format === 1 && t3 === 0) throw Error("Can't add voice messages to the conductor track (0) in format 1. Consider using format 0 using a different track.");
+        this.tracks[t3].pushEvents(new ve2(e3, s3, new A2(n3)));
       }
       noteOn(e3, t3, s3, n3, i3) {
-        s3 %= 16, n3 %= 128, i3 %= 128, this.addEvent(e3, t3, R2.noteOn | s3, [n3, i3]);
+        s3 %= 16, n3 %= 128, i3 %= 128, this.addEvent(e3, t3, O2.noteOn | s3, [n3, i3]);
       }
       noteOff(e3, t3, s3, n3, i3 = 64) {
-        s3 %= 16, n3 %= 128, this.addEvent(e3, t3, R2.noteOff | s3, [n3, i3]);
+        s3 %= 16, n3 %= 128, this.addEvent(e3, t3, O2.noteOff | s3, [n3, i3]);
       }
       programChange(e3, t3, s3, n3) {
-        s3 %= 16, n3 %= 128, this.addEvent(e3, t3, R2.programChange | s3, [n3]);
+        s3 %= 16, n3 %= 128, this.addEvent(e3, t3, O2.programChange | s3, [n3]);
       }
       controllerChange(e3, t3, s3, n3, i3) {
-        s3 %= 16, n3 %= 128, i3 %= 128, this.addEvent(e3, t3, R2.controllerChange | s3, [n3, i3]);
+        s3 %= 16, n3 %= 128, i3 %= 128, this.addEvent(e3, t3, O2.controllerChange | s3, [n3, i3]);
       }
       pitchWheel(e3, t3, s3, n3) {
-        s3 %= 16, n3 %= 16384, this.addEvent(e3, t3, R2.pitchWheel | s3, [n3 & 127, n3 >> 7 & 127]);
+        s3 %= 16, n3 %= 16384, this.addEvent(e3, t3, O2.pitchWheel | s3, [n3 & 127, n3 >> 7 & 127]);
       }
       polyPressure(e3, t3, s3, n3, i3) {
-        s3 %= 16, this.addEvent(e3, t3, R2.polyPressure | s3, [n3 & 127, i3 & 127]);
+        s3 %= 16, this.addEvent(e3, t3, O2.polyPressure | s3, [n3 & 127, i3 & 127]);
       }
       channelPressure(e3, t3, s3, n3) {
-        s3 %= 16, this.addEvent(e3, t3, R2.channelPressure | s3, [n3 & 127]);
+        s3 %= 16, this.addEvent(e3, t3, O2.channelPressure | s3, [n3 & 127]);
       }
       systemExclusive(e3, t3, s3) {
-        this.addEvent(e3, t3, R2.systemExclusive, s3);
+        this.addEvent(e3, t3, O2.systemExclusive, s3);
       }
       registeredParameter(e3, t3, s3, n3, i3) {
-        this.controllerChange(e3, t3, s3, P2.registeredParameterMSB, n3 >> 7), this.controllerChange(e3, t3, s3, P2.registeredParameterLSB, n3 & 127), this.controllerChange(e3, t3, s3, P2.dataEntryMSB, i3 >> 7), this.controllerChange(e3, t3, s3, P2.dataEntryLSB, i3 & 127);
+        this.controllerChange(e3, t3, s3, N2.registeredParameterMSB, n3 >> 7), this.controllerChange(e3, t3, s3, N2.registeredParameterLSB, n3 & 127), this.controllerChange(e3, t3, s3, N2.dataEntryMSB, i3 >> 7), this.controllerChange(e3, t3, s3, N2.dataEntryLSB, i3 & 127);
       }
       nonRegisteredParameter(e3, t3, s3, n3, i3) {
-        this.controllerChange(e3, t3, s3, P2.nonRegisteredParameterMSB, n3 >> 7), this.controllerChange(e3, t3, s3, P2.nonRegisteredParameterLSB, n3 & 127), this.controllerChange(e3, t3, s3, P2.dataEntryMSB, i3 >> 7), this.controllerChange(e3, t3, s3, P2.dataEntryLSB, i3 & 127);
+        this.controllerChange(e3, t3, s3, N2.nonRegisteredParameterMSB, n3 >> 7), this.controllerChange(e3, t3, s3, N2.nonRegisteredParameterLSB, n3 & 127), this.controllerChange(e3, t3, s3, N2.dataEntryMSB, i3 >> 7), this.controllerChange(e3, t3, s3, N2.dataEntryLSB, i3 & 127);
       }
     });
-    P2.dataDecrement, P2.dataIncrement, P2.dataEntryMSB, P2.dataEntryLSB, P2.registeredParameterLSB, P2.registeredParameterMSB, P2.nonRegisteredParameterLSB, P2.nonRegisteredParameterMSB, P2.bankSelect, P2.bankSelectLSB, P2.resetAllControllers, P2.monoModeOn, P2.polyModeOn;
-    function an2(e3) {
+    N2.dataDecrement, N2.dataIncrement, N2.dataEntryMSB, N2.dataEntryLSB, N2.registeredParameterLSB, N2.registeredParameterMSB, N2.nonRegisteredParameterLSB, N2.nonRegisteredParameterMSB, N2.bankSelect, N2.bankSelectLSB, N2.resetAllControllers, N2.monoModeOn, N2.polyModeOn;
+    function an(e3) {
       let t3 = 1, s3 = 1;
       for (let n3 = 1; n3 < 32; n3++) s3 *= (e3 / (2 * n3)) ** 2, t3 += s3;
       return t3;
     }
-    function on2(e3, t3) {
-      return an2(t3 * Math.sqrt(1 - e3 * e3)) / an2(t3);
+    function on(e3, t3) {
+      return an(t3 * Math.sqrt(1 - e3 * e3)) / an(t3);
     }
-    let ln2 = 16, cn2 = 1024, un2 = new Float32Array(16400);
-    for (let e3 = 0; e3 <= cn2; e3++) {
-      let t3 = e3 * ln2, s3 = 0;
-      for (let n3 = 0; n3 < ln2; n3++) {
-        let i3 = n3 - 7 - e3 / cn2, r3 = (i3 === 0 ? 1 : Math.sin(Math.PI * i3) / (Math.PI * i3)) * on2(i3 / 8, 8);
-        un2[t3 + n3] = r3, s3 += r3;
+    let ln = 16, cn = 1024, un = new Float32Array(16400);
+    for (let e3 = 0; e3 <= cn; e3++) {
+      let t3 = e3 * ln, s3 = 0;
+      for (let n3 = 0; n3 < ln; n3++) {
+        let i3 = n3 - 7 - e3 / cn, r3 = (i3 === 0 ? 1 : Math.sin(Math.PI * i3) / (Math.PI * i3)) * on(i3 / 8, 8);
+        un[t3 + n3] = r3, s3 += r3;
       }
-      for (let e4 = 0; e4 < ln2; e4++) un2[t3 + e4] /= s3;
+      for (let e4 = 0; e4 < ln; e4++) un[t3 + e4] /= s3;
     }
     function pn(e3) {
-      return Math.round(e3 * cn2) * ln2;
+      return Math.round(e3 * cn) * ln;
     }
     var dn = class e3 {
       buffer;
@@ -6667,7 +6667,7 @@ Destination: ${this.destinationName}`;
       }
       static sizeFor(e4) {
         let t3 = 2;
-        while (t3 < e4 + ln2 - 7 + 2) t3 *= 2;
+        while (t3 < e4 + ln - 7 + 2) t3 *= 2;
         return t3;
       }
       get empty() {
@@ -6689,7 +6689,7 @@ Destination: ${this.destinationName}`;
       }
       readSincRow(e4, t3) {
         let s3 = this.written - e4, n3 = 0;
-        for (let e5 = 0; e5 < ln2; e5++) n3 += un2[t3 + e5] * this.buffer[s3 - e5 & this.mask];
+        for (let e5 = 0; e5 < ln; e5++) n3 += un[t3 + e5] * this.buffer[s3 - e5 & this.mask];
         return n3;
       }
       readLagrange(e4) {
@@ -7481,7 +7481,7 @@ Destination: ${this.destinationName}`;
       constructor() {
         for (let e3 = 0; e3 < 31; e3++) {
           let t3 = (e3 - 15) / 2, s3 = t3 === 0 ? 1 : Math.sin(Math.PI * t3) / (Math.PI * t3);
-          this.taps[e3] = 0.5 * s3 * on2((e3 - 15) / 15, 8);
+          this.taps[e3] = 0.5 * s3 * on((e3 - 15) / 15, 8);
         }
       }
       up(e3) {
@@ -12047,7 +12047,7 @@ Destination: ${this.destinationName}`;
     (class extends class {
     } {
       constructor(e3, t3) {
-        super(e3.parentSoundBank, e3.globalZone), this.bankMSB = _e2.addBankOffset(e3.bankMSB, t3, true), this.name = e3.name, this.bankLSB = e3.bankLSB, this.isGMGSDrum = e3.isGMGSDrum, this.program = e3.program, this.genre = e3.genre, this.morphology = e3.morphology, this.library = e3.library, this.zones = e3.zones;
+        super(e3.parentSoundBank, e3.globalZone), this.bankMSB = Be2.addBankOffset(e3.bankMSB, t3, true), this.name = e3.name, this.bankLSB = e3.bankLSB, this.isGMGSDrum = e3.isGMGSDrum, this.program = e3.program, this.genre = e3.genre, this.morphology = e3.morphology, this.library = e3.library, this.zones = e3.zones;
       }
     });
     let Rc = -15e3, Pc = new Float32Array(30001);
@@ -12076,10 +12076,10 @@ Destination: ${this.destinationName}`;
     }
     let jc = new Float32Array(961);
     for (let e3 = 0; e3 <= 960; e3++) jc[e3] = Math.pow(10, -e3 / 400);
-    N2.delayModLFO, N2.freqModLFO, N2.delayVibLFO, N2.freqVibLFO, N2.delayModEnv, N2.attackModEnv, N2.holdModEnv, N2.decayModEnv, N2.sustainModEnv, N2.releaseModEnv, N2.delayVolEnv, N2.attackVolEnv, N2.holdVolEnv, N2.decayVolEnv, N2.sustainVolEnv, N2.releaseVolEnv, N2.fineTune, N2.modLfoToPitch, N2.vibLfoToPitch, N2.modEnvToPitch, N2.modLfoToVolume, N2.initialFilterFc, N2.initialFilterQ, N2.modLfoToFilterFc, N2.modEnvToFilterFc, N2.chorusEffectsSend, N2.reverbEffectsSend, new Uint16Array([0, 44640, 19840, 12753, 9920, 7761, 6376, 5578, 4823, 4250, 3880, 3498, 3187, 2976, 2746, 2548, 2383, 2263, 2127, 2008, 1922, 1824, 1734, 1670, 1596, 1528, 1476, 1418, 1364, 1323, 1276, 1232, 1191, 1123, 1063, 1003, 955, 911, 867, 831, 793, 763, 735, 705, 681, 659, 635, 615, 595, 561, 529, 501, 477, 455, 433, 414, 396, 380, 366, 352, 340, 328, 316, 306, 296, 280, 264, 250, 238, 226, 216, 206, 198, 190, 182, 176, 170, 164, 158, 152, 148, 140, 132, 124, 118, 112, 108, 102, 98, 94, 90, 88, 84, 82, 78, 76, 74, 70, 66, 62, 58, 56, 54, 50, 48, 46, 44, 42, 40, 38, 36, 34, 32, 30, 28, 26, 24, 22, 20, 18, 16, 14, 12, 10, 8, 6, 4, 2]), new Int16Array(xe), new Float64Array(xe);
-    let Yc = { pressure: 0, pitchWheel: 8192, pitchWheelRange: 2, modulationDepth: 50, rxChannel: 0, polyMode: true, keyShift: 0, fineTune: 0, randomPan: false, assignMode: 2, efxAssign: false, eqEnabled: true, cc1: 16, cc2: 17, drumMap: 0, velocitySenseDepth: 64, velocitySenseOffset: 64, dryLevel: 127 }, Wc = { presetLock: false, isMuted: false, gain: 1, pan: 0, keyShift: 0, fineTune: 0, interpolationType: null, nrpnParamLock: null, monophonicRetrigger: null }, $c = { effectsEnabled: true, eventsEnabled: true, voiceCap: 350, autoAllocateVoices: false, reverbGain: 1, gsReverbLock: false, xgReverbLock: false, chorusGain: 1, gsChorusLock: false, xgChorusLock: false, gsDelayGain: 1, gsDelayLock: false, gsEqualizerLock: false, xgVariationGain: 1, xgVariationLock: false, gsInsertionLock: false, xgInsertionLock: false, drumLock: false, userDrumLock: false, blackMIDIMode: false, deviceID: -1, pitchBasedKeyShift: false, gain: 1, pan: 0, keyShift: 0, fineTune: 0, interpolationType: 2, nrpnParamLock: false, monophonicRetrigger: false, customVibrato: false }, Zc = new Float32Array(1e3), Xc = Ze2.fromType(G2.convex).tables[0];
+    q2.delayModLFO, q2.freqModLFO, q2.delayVibLFO, q2.freqVibLFO, q2.delayModEnv, q2.attackModEnv, q2.holdModEnv, q2.decayModEnv, q2.sustainModEnv, q2.releaseModEnv, q2.delayVolEnv, q2.attackVolEnv, q2.holdVolEnv, q2.decayVolEnv, q2.sustainVolEnv, q2.releaseVolEnv, q2.fineTune, q2.modLfoToPitch, q2.vibLfoToPitch, q2.modEnvToPitch, q2.modLfoToVolume, q2.initialFilterFc, q2.initialFilterQ, q2.modLfoToFilterFc, q2.modEnvToFilterFc, q2.chorusEffectsSend, q2.reverbEffectsSend, new Uint16Array([0, 44640, 19840, 12753, 9920, 7761, 6376, 5578, 4823, 4250, 3880, 3498, 3187, 2976, 2746, 2548, 2383, 2263, 2127, 2008, 1922, 1824, 1734, 1670, 1596, 1528, 1476, 1418, 1364, 1323, 1276, 1232, 1191, 1123, 1063, 1003, 955, 911, 867, 831, 793, 763, 735, 705, 681, 659, 635, 615, 595, 561, 529, 501, 477, 455, 433, 414, 396, 380, 366, 352, 340, 328, 316, 306, 296, 280, 264, 250, 238, 226, 216, 206, 198, 190, 182, 176, 170, 164, 158, 152, 148, 140, 132, 124, 118, 112, 108, 102, 98, 94, 90, 88, 84, 82, 78, 76, 74, 70, 66, 62, 58, 56, 54, 50, 48, 46, 44, 42, 40, 38, 36, 34, 32, 30, 28, 26, 24, 22, 20, 18, 16, 14, 12, 10, 8, 6, 4, 2]), new Int16Array(_e), new Float64Array(_e);
+    let Yc = { pressure: 0, pitchWheel: 8192, pitchWheelRange: 2, modulationDepth: 50, rxChannel: 0, polyMode: true, keyShift: 0, fineTune: 0, randomPan: false, assignMode: 2, efxAssign: false, eqEnabled: true, cc1: 16, cc2: 17, drumMap: 0, velocitySenseDepth: 64, velocitySenseOffset: 64, dryLevel: 127 }, Wc = { presetLock: false, isMuted: false, gain: 1, pan: 0, keyShift: 0, fineTune: 0, interpolationType: null, nrpnParamLock: null, monophonicRetrigger: null }, $c = { effectsEnabled: true, eventsEnabled: true, voiceCap: 350, autoAllocateVoices: false, reverbGain: 1, gsReverbLock: false, xgReverbLock: false, chorusGain: 1, gsChorusLock: false, xgChorusLock: false, gsDelayGain: 1, gsDelayLock: false, gsEqualizerLock: false, xgVariationGain: 1, xgVariationLock: false, gsInsertionLock: false, xgInsertionLock: false, drumLock: false, userDrumLock: false, blackMIDIMode: false, deviceID: -1, pitchBasedKeyShift: false, gain: 1, pan: 0, keyShift: 0, fineTune: 0, interpolationType: 2, nrpnParamLock: false, monophonicRetrigger: false, customVibrato: false }, Zc = new Float32Array(1e3), Xc = We2.fromType(K2.convex).tables[0];
     for (let e3 = 0; e3 < Zc.length; e3++) Zc[e3] = Xc[Math.trunc(e3 / 1e3 * 16384)];
-    N2.delayModEnv, N2.attackModEnv, N2.holdModEnv, N2.decayModEnv, N2.sustainModEnv, N2.releaseModEnv, N2.keyNumToModEnvHold, N2.keyNumToModEnvDecay, N2.delayModEnv2, N2.attackModEnv2, N2.holdModEnv2, N2.decayModEnv2, N2.sustainModEnv2, N2.releaseModEnv2, N2.keyNumToModEnv2Hold, N2.keyNumToModEnv2Decay, class extends class {
+    q2.delayModEnv, q2.attackModEnv, q2.holdModEnv, q2.decayModEnv, q2.sustainModEnv, q2.releaseModEnv, q2.keyNumToModEnvHold, q2.keyNumToModEnvDecay, q2.delayModEnv2, q2.attackModEnv2, q2.holdModEnv2, q2.decayModEnv2, q2.sustainModEnv2, q2.releaseModEnv2, q2.keyNumToModEnv2Hold, q2.keyNumToModEnv2Decay, class extends class {
     } {
       process(e3, t3, s3) {
         let n3 = t3 * this.playbackStep, i3 = this.sampleData, { loopEnd: r3, loopLength: a3, end: o3, turn: l3 } = this, c3 = this.cursor;
@@ -12297,7 +12297,7 @@ Destination: ${this.destinationName}`;
         return this.fromData(e4.primarySource, e4.secondarySource, e4.destination, e4.transformAmount, e4.transformType);
       }
     });
-    [...Te2, N2.overridingRootKey, N2.exclusiveClass, N2.sampleModes];
+    [...Me2, q2.overridingRootKey, q2.exclusiveClass, q2.sampleModes];
     let ru = { volume: 1, pan: 0, keyShift: 0, fineTune: 0, system: "gs" };
     Gc.pitch, Gc.cutoff, Gc.amplitude, Gc.lfo1Pitch, Gc.lfo1Filter, Gc.lfo1Amplitude;
     function au(e3, t3, s3) {
@@ -12305,7 +12305,7 @@ Destination: ${this.destinationName}`;
       return ((n3?.type === s3 ? n3.value : 0) & 65535) * 65536 + (t3.value & 65535);
     }
     function ou(e3) {
-      return e3.filter((e4) => e4.type <= Qe);
+      return e3.filter((e4) => e4.type <= Se);
     }
     var lu = class extends class {
     } {
@@ -12318,8 +12318,8 @@ Destination: ${this.destinationName}`;
       let s3 = Array();
       while (e3.data.length > e3.data.currentIndex) {
         let n3 = new lu(e3.data);
-        if (!t3 && n3.type > N2.endOper) n3.type = N2.invalid;
-        if (!t3 && n3.type === N2.initialAttenuation) n3.value = Kt2(n3.value);
+        if (!t3 && n3.type > q2.endOper) n3.type = q2.invalid;
+        if (!t3 && n3.type === q2.initialAttenuation) n3.value = Gt2(n3.value);
         s3.push(n3);
       }
       return s3.pop(), s3;
@@ -12334,14 +12334,14 @@ Destination: ${this.destinationName}`;
         this.bankMSB = s3 & 127, this.isGMGSDrum = (s3 & 128) > 0, this.bankLSB = s3 >> 8 & 127, this.zoneStartIndex = l2(e3.data, 2), this.library = l2(e3.data, 4), this.genre = l2(e3.data, 4), this.morphology = l2(e3.data, 4);
       }
       createSoundFontZone(e3, t3, s3) {
-        let n3 = t3.find((e4) => e4.type === N2.instrument);
+        let n3 = t3.find((e4) => e4.type === q2.instrument);
         if (!n3) throw Error("No instrument ID found in preset zone.");
-        let i3 = au(t3, n3, N2.instrumentMSB), r3 = s3[i3];
+        let i3 = au(t3, n3, q2.instrumentMSB), r3 = s3[i3];
         if (!r3) {
-          T2.warn(`Invalid instrument ID: ${i3}, available instruments: ${s3.length}. Ignoring the zone.`);
+          P2.warn(`Invalid instrument ID: ${i3}, available instruments: ${s3.length}. Ignoring the zone.`);
           return;
         }
-        let a3 = new os2(this, r3);
+        let a3 = new rs2(this, r3);
         return a3.addGenerators(...ou(t3.slice(0, t3.indexOf(n3) + 1))), a3.addModulators(...e3), this.zones.push(a3), a3;
       }
     };
@@ -12366,14 +12366,14 @@ Destination: ${this.destinationName}`;
         super(), this.name = f2(e3.data, 20), this.zoneStartIndex = l2(e3.data, 2);
       }
       createSoundFontZone(e3, t3, s3) {
-        let n3 = t3.find((e4) => e4.type === N2.sampleID);
+        let n3 = t3.find((e4) => e4.type === q2.sampleID);
         if (!n3) throw Error("No sample ID found in instrument zone.");
-        let i3 = au(t3, n3, N2.sampleIDMSB), r3 = s3[i3];
+        let i3 = au(t3, n3, q2.sampleIDMSB), r3 = s3[i3];
         if (!r3) {
-          T2.warn(`Invalid sample ID: ${i3}, available samples: ${s3.length}. Ignoring the zone.`);
+          P2.warn(`Invalid sample ID: ${i3}, available samples: ${s3.length}. Ignoring the zone.`);
           return;
         }
-        let a3 = new as2(this, r3);
+        let a3 = new is2(this, r3);
         return a3.addGenerators(...ou(t3.slice(0, t3.indexOf(n3) + 1))), a3.addModulators(...e3), this.zones.push(a3), a3;
       }
     };
@@ -12390,20 +12390,20 @@ Destination: ${this.destinationName}`;
       if (!t3) s3.pop();
       return s3;
     }
-    let gu = new Set(Object.values(N2));
-    gu.delete(N2.endOper);
-    let Au = (e3) => !e3.isCC && e3.index === q2.modulationDepthRange;
+    let gu = new Set(Object.values(q2));
+    gu.delete(q2.endOper);
+    let Au = (e3) => !e3.isCC && e3.index === U2.modulationDepthRange;
     function mu(e3, t3, s3 = [], n3) {
       let i3 = Array(), r3 = Array();
       while (e3.data.length > e3.data.currentIndex) {
-        let s4 = e3.data, n4 = l2(s4, 2), a4 = l2(s4, 2), o4 = g2(s4[s4.currentIndex++], s4[s4.currentIndex++]), c4 = l2(s4, 2), u4 = l2(s4, 2), p3 = t3 && !!(u4 & 32768), d3 = t3 ? u4 & -32769 : u4, h3 = new At2(n4, c4, a4, o4, d3);
-        if (!t3 && (h3.destination > N2.endOper || Au(h3.primarySource) || Au(h3.secondarySource)) || h3.destination !== N2.invalid && !gu.has(h3.destination) || d3 !== Re2.linear && d3 !== Re2.absolute) h3.destination = N2.invalid;
+        let s4 = e3.data, n4 = l2(s4, 2), a4 = l2(s4, 2), o4 = g2(s4[s4.currentIndex++], s4[s4.currentIndex++]), c4 = l2(s4, 2), u4 = l2(s4, 2), p3 = t3 && !!(u4 & 32768), d3 = t3 ? u4 & -32769 : u4, h3 = new ht2(n4, c4, a4, o4, d3);
+        if (!t3 && (h3.destination > q2.endOper || Au(h3.primarySource) || Au(h3.secondarySource)) || h3.destination !== q2.invalid && !gu.has(h3.destination) || d3 !== Le2.linear && d3 !== Le2.absolute) h3.destination = q2.invalid;
         i3.push(h3), r3.push(p3);
       }
       i3.pop(), r3.pop();
       let a3 = 0;
       for (let e4 of r3) if (e4) a3++;
-      let o3 = t3 && n3 && n3.data.length % 16 == 0 && n3.data.length / 16 - 1 === a3 ? n3.data : void 0, c3 = 0, u3 = (e4, n4) => e4.curveType === G2.custom && t3 ? s3[n4] : e4.curveType <= G2.switch ? e4.curve : void 0;
+      let o3 = t3 && n3 && n3.data.length % 16 == 0 && n3.data.length / 16 - 1 === a3 ? n3.data : void 0, c3 = 0, u3 = (e4, n4) => e4.curveType === K2.custom && t3 ? s3[n4] : e4.curveType <= K2.switch ? e4.curve : void 0;
       for (let e4 = 0; e4 < i3.length; e4++) {
         let t4 = i3[e4], s4 = 0, n4 = 0, a4 = true;
         if (r3[e4]) {
@@ -12411,7 +12411,7 @@ Destination: ${this.destinationName}`;
           if (!t4.usesCustomCurve) a4 = false;
         } else if (t4.usesCustomCurve) a4 = false;
         let p3 = u3(t4.primarySource, s4), d3 = u3(t4.secondarySource, n4);
-        a4 && p3 && d3 ? (t4.primarySource.curve = p3, t4.secondarySource.curve = d3) : t4.destination = N2.invalid;
+        a4 && p3 && d3 ? (t4.primarySource.curve = p3, t4.secondarySource.curve = d3) : t4.destination = q2.invalid;
       }
       return i3;
     }
@@ -12428,17 +12428,17 @@ Destination: ${this.destinationName}`;
         let s3 = new A2(e3), n3 = m2(s3, 4);
         this.verifyTexts(n3, ["RIFF", "RIFS"]);
         let i3 = n3 === "RIFS";
-        if (i3) T2.info("%cRIFF64 Detected!", C2.recognized);
-        _2.read(s3, i3, false);
+        if (i3) P2.info("%cRIFF64 Detected!", C2.recognized);
+        Q2.read(s3, i3, false);
         let r3 = f2(s3, 4), a3 = r3 === "SFe4";
         this.verifyTexts(r3, ["sfbk", "sfpk", "SFe4", "sfen"]), this.soundBankInfo.creationDate = void 0;
-        let o3 = _2.read(s3, i3);
+        let o3 = Q2.read(s3, i3);
         this.verifyHeader(o3, "LIST");
         let c3 = f2(o3.data, 4);
         this.verifyText(c3, "INFO");
         let u3, p3, d3, h3, g3 = Array(), y3 = false, b3 = false;
         while (o3.data.currentIndex + (i3 ? 12 : 8) <= o3.data.length) {
-          let e4 = _2.read(o3.data, i3), t4 = ie2(e4.data, !a3), s4 = e4.header;
+          let e4 = Q2.read(o3.data, i3), t4 = ie2(e4.data, !a3), s4 = e4.header;
           switch (s4) {
             case "ifil":
             case "iver": {
@@ -12463,12 +12463,12 @@ Destination: ${this.destinationName}`;
               let t5 = f2(e4.data, 4);
               if (t5 === "xdta") {
                 if (u3) g3.push("xdta");
-                T2.info("%cExtended SF2 found!", C2.recognized), u3 = e4;
+                P2.info("%cExtended SF2 found!", C2.recognized), u3 = e4;
               } else if (t5 === "ISFe") y3 = true;
               break;
             }
             case "ICRD":
-              this.soundBankInfo.creationDate = a3 ? Se2(t4) : Ee2(t4);
+              this.soundBankInfo.creationDate = a3 ? Ee2(t4) : ke2(t4);
               break;
             case "ISFT":
               this.soundBankInfo.software = t4;
@@ -12501,8 +12501,8 @@ Destination: ${this.destinationName}`;
         if (a3 && v3 !== 4) throw Error(`SFe version ${v3}.${I3} is not supported!`);
         if (r3 === "sfen" && v3 >= 4 && !y3) throw Error("This is an older revision of SFe. It is not supported!");
         if (a3 && g3.length > 0) throw Error(`Invalid SFe file: more than one ${g3[0]} chunk.`);
-        if (g3.includes("DMOD")) T2.warn("Ignoring the DMOD chunks: there is more than one."), p3 = void 0;
-        if (g3.includes("xdta")) T2.warn("Ignoring the xdta chunks: there is more than one."), u3 = void 0;
+        if (g3.includes("DMOD")) P2.warn("Ignoring the DMOD chunks: there is more than one."), p3 = void 0;
+        if (g3.includes("xdta")) P2.warn("Ignoring the xdta chunks: there is more than one."), u3 = void 0;
         this.bankType = a3 ? "sfe" : "sf2";
         let k3 = a3 && d3 ? function(e4) {
           let t4 = e4.data, s4 = Array();
@@ -12514,9 +12514,9 @@ Destination: ${this.destinationName}`;
             if (t4.currentIndex + i4 * 4 > t4.length) throw Error(`The CURV chunk is truncated at curve ${e5}.`);
             let r4 = t4.currentIndex + i4 * 4;
             try {
-              s4.push(lt2.read(t4, i4, n5));
+              s4.push(at2.read(t4, i4, n5));
             } catch (t5) {
-              T2.warn(`Custom curve ${e5} "${n5}" is invalid, ignoring: ${t5.message}`), s4.push(void 0);
+              P2.warn(`Custom curve ${e5} "${n5}" is invalid, ignoring: ${t5.message}`), s4.push(void 0);
             }
             t4.currentIndex = r4;
           }
@@ -12526,13 +12526,13 @@ Destination: ${this.destinationName}`;
         for (let e4 of k3) if (e4) this.customCurves.push(e4);
         if (p3 && p3.data.length % 10 != 0) {
           if (a3) throw Error(`Invalid DMOD chunk: its size (${p3.data.length}) is not a multiple of 10 bytes.`);
-          T2.warn(`Ignoring the DMOD chunk: its size (${p3.data.length}) is not a multiple of 10 bytes.`), p3 = void 0;
+          P2.warn(`Ignoring the DMOD chunk: its size (${p3.data.length}) is not a multiple of 10 bytes.`), p3 = void 0;
         }
         if (p3) {
           let e4 = mu(p3, a3, k3, h3);
           this.defaultModulators = a3 ? e4 : function(e5, t4) {
-            Vt2(t4);
-            let s4 = jt2(t4);
+            Ht2(t4);
+            let s4 = Jt2(t4);
             e5.addCustomCurveList(s4.curves);
             return [...t4, ...s4.modulators];
           }(this, e4);
@@ -12544,126 +12544,126 @@ Destination: ${this.destinationName}`;
           let { data: e4 } = u3;
           for (let t4 of ["phdr", "pbag", "pmod", "pgen", "inst", "ibag", "imod", "igen", "shdr"]) {
             if (e4.length - e4.currentIndex < (i3 ? 12 : 8)) break;
-            w3[t4] = _2.read(e4, i3);
+            w3[t4] = Q2.read(e4, i3);
           }
         }
-        let E3 = _2.read(s3, i3, false);
-        this.verifyHeader(E3, "LIST"), this.verifyText(f2(s3, 4), "sdta"), T2.info("%cVerifying smpl chunk...", C2.warn);
-        let B3 = _2.read(s3, i3, false);
+        let E3 = Q2.read(s3, i3, false);
+        this.verifyHeader(E3, "LIST"), this.verifyText(f2(s3, 4), "sdta"), P2.info("%cVerifying smpl chunk...", C2.warn);
+        let B3 = Q2.read(s3, i3, false);
         this.verifyHeader(B3, "smpl");
         let ee3;
         if (r3 === "sfpk") {
-          T2.info("%cSF2Pack detected, attempting to decode the smpl chunk...", C2.info);
+          P2.info("%cSF2Pack detected, attempting to decode the smpl chunk...", C2.info);
           let e4;
           try {
-            e4 = be2(new Uint8Array(s3.buffer.slice(s3.currentIndex, s3.currentIndex + E3.size - 4 - E3.headerSize)));
+            e4 = fe2(new Uint8Array(s3.buffer.slice(s3.currentIndex, s3.currentIndex + E3.size - 4 - E3.headerSize)));
           } catch (e5) {
             throw Error(`SF2Pack decoding error! The data is damaged or unsupported, or BasicSoundBank.ready wasn't awaited. Reason: ${e5.message}`, { cause: e5 });
           }
           if (e4.length !== 1) throw Error(`The encoded sample data must be mono, received ${e4.length} channels.`);
-          ee3 = e4[0], T2.info(`%cDecoded the smpl chunk! Length: %c${ee3.length}`, C2.info, C2.value);
+          ee3 = e4[0], P2.info(`%cDecoded the smpl chunk! Length: %c${ee3.length}`, C2.info, C2.value);
         } else {
           let e4 = s3.currentIndex;
           ee3 = s3.subarray(e4, e4 + B3.size);
         }
-        T2.info(`%cSkipping sample chunk, length: %c${E3.size - 4 - E3.headerSize}`, C2.info, C2.value), s3.currentIndex += E3.size - 4 - E3.headerSize, T2.info("%cLoading preset data chunk...", C2.warn);
-        let S3 = _2.read(s3, i3);
+        P2.info(`%cSkipping sample chunk, length: %c${E3.size - 4 - E3.headerSize}`, C2.info, C2.value), s3.currentIndex += E3.size - 4 - E3.headerSize, P2.info("%cLoading preset data chunk...", C2.warn);
+        let S3 = Q2.read(s3, i3);
         this.verifyHeader(S3, "LIST"), this.verifyText(f2(S3.data, 4), "pdta");
-        let te3 = _2.read(S3.data, i3);
+        let te3 = Q2.read(S3.data, i3);
         this.verifyHeader(te3, "phdr");
-        let x3 = _2.read(S3.data, i3);
+        let x3 = Q2.read(S3.data, i3);
         this.verifyHeader(x3, "pbag");
-        let se3 = _2.read(S3.data, i3);
+        let se3 = Q2.read(S3.data, i3);
         this.verifyHeader(se3, "pmod");
-        let ne3 = _2.read(S3.data, i3);
+        let ne3 = Q2.read(S3.data, i3);
         this.verifyHeader(ne3, "pgen");
-        let re3 = _2.read(S3.data, i3);
-        this.verifyHeader(re3, "inst");
-        let ae3 = _2.read(S3.data, i3);
-        this.verifyHeader(ae3, "ibag");
-        let oe3 = _2.read(S3.data, i3);
-        this.verifyHeader(oe3, "imod");
-        let le3 = _2.read(S3.data, i3);
-        this.verifyHeader(le3, "igen");
-        let ce3 = _2.read(S3.data, i3);
-        this.verifyHeader(ce3, "shdr");
-        if (u3 !== void 0 && ![[w3.phdr, te3, true], [w3.pbag, x3, true], [w3.pmod, se3, false], [w3.pgen, ne3, false], [w3.inst, re3, true], [w3.ibag, ae3, true], [w3.imod, oe3, false], [w3.igen, le3, false], [w3.shdr, ce3, true]].every(([e4, t4, s4]) => e4?.header === t4.header && (!s4 || e4.size === t4.size && e4.data.length === e4.size))) {
+        let _3 = Q2.read(S3.data, i3);
+        this.verifyHeader(_3, "inst");
+        let re3 = Q2.read(S3.data, i3);
+        this.verifyHeader(re3, "ibag");
+        let ae3 = Q2.read(S3.data, i3);
+        this.verifyHeader(ae3, "imod");
+        let oe3 = Q2.read(S3.data, i3);
+        this.verifyHeader(oe3, "igen");
+        let le3 = Q2.read(S3.data, i3);
+        this.verifyHeader(le3, "shdr");
+        if (u3 !== void 0 && ![[w3.phdr, te3, true], [w3.pbag, x3, true], [w3.pmod, se3, false], [w3.pgen, ne3, false], [w3.inst, _3, true], [w3.ibag, re3, true], [w3.imod, ae3, false], [w3.igen, oe3, false], [w3.shdr, le3, true]].every(([e4, t4, s4]) => e4?.header === t4.header && (!s4 || e4.size === t4.size && e4.data.length === e4.size))) {
           if (a3) throw Error("Invalid XDTA chunk: The xdta chunk does not match the pdta chunk.");
-          T2.warn("The xdta chunk does not match the pdta chunk, ignoring it."), u3 = void 0;
+          P2.warn("The xdta chunk does not match the pdta chunk, ignoring it."), u3 = void 0;
           for (let e4 of Object.keys(w3)) delete w3[e4];
         }
-        T2.info("%cParsing samples...", C2.info);
-        let ue3 = function(e4, t4, s4, n4, i4) {
+        P2.info("%cParsing samples...", C2.info);
+        let ce3 = function(e4, t4, s4, n4, i4) {
           let r4 = [], a4 = e4.data.length - 46;
-          while (e4.data.currentIndex < a4) r4.push(is2(e4.data, t4, s4, n4, i4?.data));
+          while (e4.data.currentIndex < a4) r4.push(ss2(e4.data, t4, s4, n4, i4?.data));
           for (let e5 of r4) e5.getLinkedSample(r4);
           return r4;
-        }(ce3, ee3, t3, a3, w3.shdr);
-        for (let e4 of ue3) e4.name = e4.name.trim();
-        this.addElements(this.samples, ue3);
-        let Q3 = cu(le3, a3), pe3 = mu(oe3, a3, k3, w3.imod), D3 = u3 !== void 0 && !!w3.inst, de3 = hu(re3, D3);
-        if (D3 && w3.inst) {
+        }(le3, ee3, t3, a3, w3.shdr);
+        for (let e4 of ce3) e4.name = e4.name.trim();
+        this.addElements(this.samples, ce3);
+        let D3 = cu(oe3, a3), M3 = mu(ae3, a3, k3, w3.imod), L3 = u3 !== void 0 && !!w3.inst, ue3 = hu(_3, L3);
+        if (L3 && w3.inst) {
           let e4 = hu(w3.inst, true);
-          if (e4.length === de3.length) {
-            for (let [t4, s4] of de3.entries()) {
+          if (e4.length === ue3.length) {
+            for (let [t4, s4] of ue3.entries()) {
               if (s4.name.length === 20) s4.name += e4[t4].name;
               s4.zoneStartIndex |= e4[t4].zoneStartIndex << 16;
             }
-            for (let e5 = 0; e5 < de3.length - 1; e5++) de3[e5].zonesCount = de3[e5 + 1].zoneStartIndex - de3[e5].zoneStartIndex;
+            for (let e5 = 0; e5 < ue3.length - 1; e5++) ue3[e5].zonesCount = ue3[e5 + 1].zoneStartIndex - ue3[e5].zoneStartIndex;
           }
-          de3.pop();
+          ue3.pop();
         }
-        for (let e4 of de3) e4.name = e4.name.trim();
-        this.addElements(this.instruments, de3);
-        let he3 = yu(ae3);
+        for (let e4 of ue3) e4.name = e4.name.trim();
+        this.addElements(this.instruments, ue3);
+        let pe3 = yu(re3);
         if (u3 && w3.ibag) {
           let e4 = yu(w3.ibag);
-          for (let t4 = 0; t4 < he3.mod.length; t4++) he3.mod[t4] |= e4.mod[t4] << 16;
-          for (let t4 = 0; t4 < he3.gen.length; t4++) he3.gen[t4] |= e4.gen[t4] << 16;
+          for (let t4 = 0; t4 < pe3.mod.length; t4++) pe3.mod[t4] |= e4.mod[t4] << 16;
+          for (let t4 = 0; t4 < pe3.gen.length; t4++) pe3.gen[t4] |= e4.gen[t4] << 16;
         }
         !function(e4, t4, s4, n4, i4) {
           let r4 = e4.gen, a4 = e4.mod, o4 = 0, l3 = 0;
           for (let e5 of i4) for (let i5 = 0; i5 < e5.zonesCount; i5++) {
             let c4 = r4[l3++], u4 = r4[l3], p4 = t4.slice(c4, u4), d4 = ou(p4), h4 = a4[o4++], g4 = a4[o4], A3 = s4.slice(h4, g4);
-            if (d4.some((e6) => e6.type === N2.sampleID)) e5.createSoundFontZone(A3, p4, n4);
+            if (d4.some((e6) => e6.type === q2.sampleID)) e5.createSoundFontZone(A3, p4, n4);
             else if (i5 === 0) e5.globalZone.addGenerators(...d4), e5.globalZone.addModulators(...A3);
           }
-        }(he3, Q3, pe3, this.samples, de3);
-        let ge3 = cu(ne3, a3), Ae3 = mu(se3, a3, k3, w3.pmod), M3 = u3 !== void 0 && !!w3.phdr, L3 = pu(te3, this, M3);
-        if (M3 && w3.phdr) {
+        }(pe3, D3, M3, this.samples, ue3);
+        let de3 = cu(ne3, a3), he3 = mu(se3, a3, k3, w3.pmod), T3 = u3 !== void 0 && !!w3.phdr, R3 = pu(te3, this, T3);
+        if (T3 && w3.phdr) {
           let e4 = pu(w3.phdr, this, true);
-          if (e4.length === L3.length) {
-            for (let [t4, s4] of L3.entries()) {
+          if (e4.length === R3.length) {
+            for (let [t4, s4] of R3.entries()) {
               if (s4.name.length === 20) s4.name += e4[t4].name;
               s4.zoneStartIndex |= e4[t4].zoneStartIndex << 16;
             }
-            for (let e5 = 0; e5 < L3.length - 1; e5++) L3[e5].zonesCount = L3[e5 + 1].zoneStartIndex - L3[e5].zoneStartIndex;
+            for (let e5 = 0; e5 < R3.length - 1; e5++) R3[e5].zonesCount = R3[e5 + 1].zoneStartIndex - R3[e5].zoneStartIndex;
           }
-          L3.pop();
+          R3.pop();
         }
-        for (let e4 of L3) e4.name = e4.name.trim();
-        this.addElements(this.presets, L3);
-        let fe3 = yu(x3);
+        for (let e4 of R3) e4.name = e4.name.trim();
+        this.addElements(this.presets, R3);
+        let Ae3 = yu(x3);
         if (u3 && w3.pbag) {
           let e4 = yu(w3.pbag);
-          for (let t4 = 0; t4 < fe3.mod.length; t4++) fe3.mod[t4] |= e4.mod[t4] << 16;
-          for (let t4 = 0; t4 < fe3.gen.length; t4++) fe3.gen[t4] |= e4.gen[t4] << 16;
+          for (let t4 = 0; t4 < Ae3.mod.length; t4++) Ae3.mod[t4] |= e4.mod[t4] << 16;
+          for (let t4 = 0; t4 < Ae3.gen.length; t4++) Ae3.gen[t4] |= e4.gen[t4] << 16;
         }
         !function(e4, t4, s4, n4, i4) {
           let r4 = e4.gen, a4 = e4.mod, o4 = 0, l3 = 0;
           for (let e5 of i4) for (let i5 = 0; i5 < e5.zonesCount; i5++) {
             let c4 = r4[l3++], u4 = r4[l3], p4 = t4.slice(c4, u4), d4 = ou(p4), h4 = a4[o4++], g4 = a4[o4], A3 = s4.slice(h4, g4);
-            if (d4.some((e6) => e6.type === N2.instrument)) e5.createSoundFontZone(A3, p4, n4);
+            if (d4.some((e6) => e6.type === q2.instrument)) e5.createSoundFontZone(A3, p4, n4);
             else if (i5 === 0) e5.globalZone.addGenerators(...d4), e5.globalZone.addModulators(...A3);
           }
-        }(fe3, ge3, Ae3, this.instruments, L3);
+        }(Ae3, de3, he3, this.instruments, R3);
         if (!a3) !function(e4, t4) {
-          for (let t5 of [...e4.presets, ...e4.instruments]) for (let e5 of [t5.globalZone, ...t5.zones]) Vt2(e5.modulators);
+          for (let t5 of [...e4.presets, ...e4.instruments]) for (let e5 of [t5.globalZone, ...t5.zones]) Ht2(e5.modulators);
           if (!t4) {
-            for (let t5 of e4.instruments) for (let e5 of [t5.globalZone, ...t5.zones]) if (xt2(e5.modulators)) e5.addModulators(Qt2());
+            for (let t5 of e4.instruments) for (let e5 of [t5.globalZone, ...t5.zones]) if (_t2(e5.modulators)) e5.addModulators(St2());
           }
         }(this, p3 !== void 0);
-        this.flush(), T2.info(`%cParsing finished! %c"${this.soundBankInfo.name}"%c has %c${this.presets.length}%c presets,
+        this.flush(), P2.info(`%cParsing finished! %c"${this.soundBankInfo.name}"%c has %c${this.presets.length}%c presets,
         %c${this.instruments.length}%c instruments and %c${this.samples.length}%c samples.`, C2.info, C2.recognized, C2.info, C2.recognized, C2.info, C2.recognized, C2.info, C2.recognized, C2.info);
       }
       verifyHeader(e3, t3) {
@@ -12678,7 +12678,7 @@ Destination: ${this.destinationName}`;
     });
     let bu = { lowFrequency: 0, lowGain: 64, highFrequency: 0, highGain: 64 };
     Object.keys(bu);
-    let Eu = ve2.ConsoleColors;
+    let Eu = ye2.ConsoleColors;
     (class extends class {
     } {
       port;
@@ -12708,7 +12708,7 @@ Destination: ${this.destinationName}`;
         e3.disconnectMIDIOutput(this.port);
       }
     });
-    let { readBinaryString: Bu } = ve2;
+    let { readBinaryString: Bu } = ye2;
     var Su = class extends class {
     } {
       events = [];
@@ -12844,11 +12844,11 @@ Destination: ${this.destinationName}`;
       }
       async deleteSoundBank(e3) {
         if (this.soundBankList.length < 2) {
-          T2.warn("1 sound bank left. Aborting!");
+          P2.warn("1 sound bank left. Aborting!");
           return;
         }
         if (this.soundBankList.every((t4) => t4.id !== e3)) {
-          T2.warn(`No sound banks with id of "${e3}" found. Aborting!`);
+          P2.warn(`No sound banks with id of "${e3}" found. Aborting!`);
           return;
         }
         let t3 = this.awaitResponse();
@@ -12880,7 +12880,7 @@ Destination: ${this.destinationName}`;
       destroyed = false;
       renderingProgressTracker = /* @__PURE__ */ new Map();
       constructor(e3, t3, s3, n3) {
-        T2.info("%cInitializing SpessaSynth synthesizer...", Eu.info), this.context = e3;
+        P2.info("%cInitializing SpessaSynth synthesizer...", Eu.info), this.context = e3;
         try {
           this.worklet = (s3?.audioNodeCreators?.worklet ?? ((e4, t4, s4) => new AudioWorkletNode(e4, t4, s4)))(e3, t3, { outputChannelCount: Array(18).fill(2), numberOfOutputs: 18, processorOptions: { convolverMode: s3.convolverMode, sampleRate: e3.sampleRate, initialTime: e3.currentTime, processorConfig: { eventsEnabled: s3.eventsEnabled, decodedSampleBudget: s3.decodedSampleBudget } } });
         } catch (e4) {
@@ -12956,40 +12956,40 @@ Destination: ${this.destinationName}`;
         this.post({ type: "midiMessage", channelNumber: -1, data: { messageData: new Uint8Array(e3), channelOffset: t3, options: Qu(s3, Tu) } });
       }
       noteOn(e3, t3, s3, n3 = Tu) {
-        this.sendChannelMessage(R2.noteOn, e3, [t3 % 128, s3 % 128], n3);
+        this.sendChannelMessage(O2.noteOn, e3, [t3 % 128, s3 % 128], n3);
       }
       noteOff(e3, t3, s3 = Tu) {
-        this.sendChannelMessage(R2.noteOff, e3, [t3 % 128], s3);
+        this.sendChannelMessage(O2.noteOff, e3, [t3 % 128], s3);
       }
       stopAll(e3 = false) {
         this.post({ channelNumber: -1, type: "stopAll", data: +!!e3 });
       }
       controllerChange(e3, t3, s3, n3 = Tu) {
         if (t3 > 127 || t3 < 0) throw Error(`Invalid controller number: ${t3}`);
-        this.sendChannelMessage(R2.controllerChange, e3, [Math.floor(t3), Math.floor(s3) % 128], n3);
+        this.sendChannelMessage(O2.controllerChange, e3, [Math.floor(t3), Math.floor(s3) % 128], n3);
       }
       reset() {
         this.post({ channelNumber: -1, type: "ccReset", data: null });
       }
       channelPressure(e3, t3, s3 = Tu) {
-        this.sendChannelMessage(R2.channelPressure, e3, [t3 % 128], s3);
+        this.sendChannelMessage(O2.channelPressure, e3, [t3 % 128], s3);
       }
       polyPressure(e3, t3, s3, n3 = Tu) {
-        this.sendChannelMessage(R2.polyPressure, e3, [t3 % 128, s3 % 128], n3);
+        this.sendChannelMessage(O2.polyPressure, e3, [t3 % 128, s3 % 128], n3);
       }
       pitchWheel(e3, t3, s3 = Tu) {
-        this.sendChannelMessage(R2.pitchWheel, e3, [t3 & 127, t3 >> 7 & 127], s3);
+        this.sendChannelMessage(O2.pitchWheel, e3, [t3 & 127, t3 >> 7 & 127], s3);
       }
       pitchWheelRange(e3, t3, s3 = Tu) {
-        this.controllerChange(e3, P2.registeredParameterMSB, 0, s3), this.controllerChange(e3, P2.registeredParameterLSB, 0, s3);
+        this.controllerChange(e3, N2.registeredParameterMSB, 0, s3), this.controllerChange(e3, N2.registeredParameterLSB, 0, s3);
         let n3 = Math.floor(t3);
-        this.controllerChange(e3, P2.dataEntryMSB, n3, s3), this.controllerChange(e3, P2.dataEntryLSB, Math.round((t3 - n3) * 128), s3), this.controllerChange(e3, P2.registeredParameterMSB, 127, s3), this.controllerChange(e3, P2.registeredParameterLSB, 127, s3), this.controllerChange(e3, P2.dataEntryMSB, 0, s3);
+        this.controllerChange(e3, N2.dataEntryMSB, n3, s3), this.controllerChange(e3, N2.dataEntryLSB, Math.round((t3 - n3) * 128), s3), this.controllerChange(e3, N2.registeredParameterMSB, 127, s3), this.controllerChange(e3, N2.registeredParameterLSB, 127, s3), this.controllerChange(e3, N2.dataEntryMSB, 0, s3);
       }
       programChange(e3, t3, s3 = Tu) {
-        this.sendChannelMessage(R2.programChange, e3, [t3 % 128], s3);
+        this.sendChannelMessage(O2.programChange, e3, [t3 % 128], s3);
       }
       systemExclusive(e3, t3 = 0, s3 = Tu) {
-        this.sendMessage([R2.systemExclusive, ...e3], t3, s3);
+        this.sendMessage([O2.systemExclusive, ...e3], t3, s3);
       }
       tuneKeys(e3, t3) {
         if (t3.length > 127) throw Error("Too many tunings. Maximum allowed is 127.");
@@ -13005,7 +13005,7 @@ Destination: ${this.destinationName}`;
         s3.push(247), this.systemExclusive(s3);
       }
       reverbateEverythingBecauseWhyNot() {
-        for (let e3 = 0; e3 < this.midiChannels.length; e3++) this.controllerChange(e3, P2.reverbDepth, 127), this.midiChannels[e3].lockController(P2.reverbDepth, true);
+        for (let e3 = 0; e3 < this.midiChannels.length; e3++) this.controllerChange(e3, N2.reverbDepth, 127), this.midiChannels[e3].lockController(N2.reverbDepth, true);
         return "That's the spirit!";
       }
       awaitCoreResponse(e3) {
@@ -13054,7 +13054,7 @@ Destination: ${this.destinationName}`;
               this.coreResponseWaiters.get(t3.data.type)?.shift()?.reject(t3.data.error);
               break;
             case "soundBankError":
-              T2.warn(t3.data), this.eventHandler.callEventInternal("soundBankError", t3.data);
+              P2.warn(t3.data), this.eventHandler.callEventInternal("soundBankError", t3.data);
               break;
             case "renderingProgress":
               this.renderingProgressTracker.get(t3.data.type)?.(t3.data.data);
@@ -13683,6 +13683,7 @@ registerProcessor("${Fu}", PlaybackProcessor);
             if (s3.type === "event") {
               if (s3.event[1] === "midi") {
                 let e5 = s3.event[2], i5 = ((e6) => ap.has(e6) ? ip : rp)(s3.handle);
+                if (i5 <= 0 && e5.length >= 3 && (e5[0] & 240) == 144 && e5[2] > 0) return;
                 if (i5 !== 1 && e5.length >= 3 && (e5[0] & 240) == 144 && e5[2] > 0) (e5 = Uint8Array.from(e5))[2] = i5 <= 0 ? 0 : Math.max(1, Math.round(e5[2] * i5));
                 t3.synth?.sendMessage(e5, 0, { time: n3 });
                 return;
@@ -13742,6 +13743,159 @@ registerProcessor("${Fu}", PlaybackProcessor);
         this.ctx?.close().catch((e3) => console.warn("Failed to close audio context:", e3)), this.audioReady.then((e3) => e3?.synth?.destroy());
       }
     }
+  }, 760(e2, t2, s2) {
+    var n2 = s2(233), i2 = s2(906);
+    let r2 = { keypad: true, smooth: false, layout: "fit", height: 100, music: 100, effect: 100, speed: 1, perf: false, turbo: [], turboRate: 1 }, a2 = [["OK", "OK"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"], ["5", "5"], ["6", "6"], ["7", "7"], ["8", "8"], ["9", "9"], ["*", "\u2731"], ["0", "0"], ["#", "#"], ["SOFT1", "L"], ["SOFT2", "R"]], o2 = [180, 120, 80], l2 = ["\uB290\uB9AC\uAC8C", "\uBCF4\uD1B5", "\uBE60\uB974\uAC8C"], c2 = { ...r2 }, u2 = [0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3, 4], p2 = { fit: "\uB9DE\uCDA4", top: "\uC704\uCABD", stretch: "\uAF49 \uCC44\uC6C0" }, d2 = "", h2 = (e3) => "mm:" + e3, g2 = (e3) => {
+      try {
+        return { ...r2, ...JSON.parse(localStorage.getItem(h2(e3)) ?? "{}") };
+      } catch {
+        return { ...r2 };
+      }
+    }, A2 = (e3) => {
+      try {
+        localStorage.setItem(h2(d2), JSON.stringify(e3));
+      } catch {
+      }
+    }, m2 = () => {
+    }, f2 = Promise.all([s2.e(515), s2.e(760)]).then(() => s2(515)).then((e3) => {
+      m2 = (t3) => {
+        try {
+          e3.set_game_speed(t3);
+        } catch {
+        }
+      };
+    }).catch(() => {
+    }), y2 = (e3) => {
+      let t3 = document.getElementById("player-view");
+      t3.classList.toggle("mm-nokeypad", !e3.keypad), t3.classList.toggle("mm-smooth", e3.smooth), t3.classList.toggle("mm-top-align", e3.layout === "top"), t3.classList.toggle("mm-stretch", e3.layout === "stretch"), t3.style.setProperty("--mm-k", String(Math.max(0.6, Math.min(1.6, e3.height / 100)))), c2 = e3, (0, i2.Kk)(e3.music / 100, e3.effect / 100), f2.then(() => m2(e3.speed));
+    }, b2 = (e3, t3 = "", s3 = "") => {
+      let n3 = document.createElement(e3);
+      if (t3) n3.className = t3;
+      if (s3) n3.textContent = s3;
+      return n3;
+    }, v2 = (e3) => {
+      let t3 = g2(d2);
+      (0, n2.QH)(true);
+      let s3 = b2("div", "mm-menu"), i3 = b2("div", "mm-sheet");
+      s3.append(i3);
+      let r3 = () => {
+        s3.remove(), (0, n2.QH)(false);
+      };
+      s3.addEventListener("click", (e4) => {
+        if (e4.target === s3) r3();
+      });
+      let o3 = b2("div", "mm-head"), c3 = b2("div");
+      c3.append(b2("h2", "", d2 || "\uAC8C\uC784"), b2("p", "", "\u25CF \uC77C\uC2DC\uC815\uC9C0\uB428 \xB7 \uB2EB\uC73C\uBA74 \uC774\uC5B4\uC11C \uC9C4\uD589\uB3FC\uC694"));
+      let h3 = b2("button", "mm-close", "\u2715");
+      h3.setAttribute("aria-label", "\uB2EB\uAE30"), h3.onclick = r3, o3.append(b2("div", "mm-badge", "WIE"), c3, h3);
+      let m3 = b2("div", "mm-grid"), f3 = (e4, s4, n3, i4, r4) => {
+        let a3 = b2("button", "mm-tile"), o4 = () => {
+          a3.replaceChildren(b2("i", "", e4), b2("b", "", s4), b2("span", "", n3())), a3.classList.toggle("on", i4());
+        };
+        a3.onclick = () => {
+          r4(), A2(t3), y2(t3), o4();
+        }, o4(), m3.append(a3);
+      };
+      f3("\u2328", "\uD0A4\uD328\uB4DC", () => t3.keypad ? "\uBCF4\uC784" : "\uC228\uAE40", () => t3.keypad, () => {
+        t3.keypad = !t3.keypad;
+      }), f3("\u25D0", "\uD654\uC9C8", () => t3.smooth ? "\uBD80\uB4DC\uB7FD\uAC8C" : "\uC120\uBA85\uD558\uAC8C", () => t3.smooth, () => {
+        t3.smooth = !t3.smooth;
+      }), f3("\u2922", "\uBC30\uC728\xB7\uC704\uCE58", () => p2[t3.layout], () => t3.layout !== "fit", () => {
+        t3.layout = t3.layout === "fit" ? "top" : t3.layout === "top" ? "stretch" : "fit";
+      }), f3("\u2699", "\uC131\uB2A5 \uBAA8\uB4DC", () => t3.perf ? "\uCF1C\uC9D0 (\uAC00\uBCCD\uAC8C)" : "\uAEBC\uC9D0", () => t3.perf, () => {
+        t3.perf = !t3.perf;
+      });
+      let v3 = b2("button", "mm-tile");
+      v3.append(b2("i", "", "\u26A1"), b2("b", "", "\uCE58\uD2B8"), b2("span", "", "\uBA54\uBAA8\uB9AC \uAC80\uC0C9 \u203A")), v3.onclick = () => {
+        r3(), (0, n2.SH)();
+      };
+      let I3 = b2("button", "mm-tile");
+      I3.append(b2("i", "", "\u{1F4BE}"), b2("b", "", "\uC138\uC774\uBE0C"), b2("span", "", "\uBC31\uC5C5\xB7\uBCF5\uC6D0 \u203A")), I3.onclick = () => {
+        r3(), (0, n2.Y2)();
+      }, m3.append(v3, I3);
+      let C3 = b2("div", "mm-card"), k3 = b2("h3", "", "\uD0A4\uD328\uB4DC \uB192\uC774");
+      k3.append(b2("small", "", "\uC774 \uAC8C\uC784\uC5D0\uB9CC"));
+      let w2 = b2("div", "mm-row"), E2 = document.createElement("input");
+      E2.type = "range", E2.min = "60", E2.max = "160", E2.step = "5", E2.value = String(t3.height);
+      let B2 = b2("output", "", t3.height + "%");
+      E2.oninput = () => {
+        t3.height = E2.valueAsNumber, B2.textContent = t3.height + "%", y2(t3);
+      }, E2.onchange = () => A2(t3), w2.append(b2("label", "", "\uB192\uC774"), E2, B2), C3.append(k3, w2);
+      let ee2 = b2("div", "mm-card"), S2 = b2("h3", "", "\uD130\uBCF4 \uD0A4 (\uAFB9 \uB204\uB974\uBA74 \uC5F0\uD0C0)");
+      S2.append(b2("small", "", "\uC774 \uAC8C\uC784\uC5D0\uB9CC"));
+      let te2 = b2("div", "mm-chips");
+      for (let [e4, s4] of a2) {
+        let n3 = b2("button", t3.turbo.includes(e4) ? "on" : "", s4);
+        n3.onclick = () => {
+          t3.turbo = t3.turbo.includes(e4) ? t3.turbo.filter((t4) => t4 !== e4) : [...t3.turbo, e4], n3.classList.toggle("on", t3.turbo.includes(e4)), A2(t3), y2(t3);
+        }, te2.append(n3);
+      }
+      let x2 = b2("div", "mm-seg");
+      l2.forEach((e4, s4) => {
+        let n3 = b2("button", t3.turboRate === s4 ? "on" : "", e4);
+        n3.onclick = () => {
+          t3.turboRate = s4;
+          for (let e5 of Array.from(x2.children)) e5.classList.toggle("on", e5 === n3);
+          A2(t3), y2(t3);
+        }, x2.append(n3);
+      }), ee2.append(S2, te2, x2, b2("p", "mm-note", "\uACE0\uB978 \uD0A4\uB97C \uAFB9 \uB204\uB974\uACE0 \uC788\uC73C\uBA74 \uC790\uB3D9\uC73C\uB85C \uB20C\uB800\uB2E4 \uB5D0\uB2E4\uB97C \uBC18\uBCF5\uD574\uC694. \uC774\uB3D9\uCC98\uB7FC \uACC4\uC18D \uB20C\uB7EC\uC57C \uD558\uB294 \uD0A4\uB294 \uACE0\uB974\uC9C0 \uB9C8\uC138\uC694."));
+      let se2 = b2("div", "mm-card"), ne2 = b2("h3", "", "\uBC30\uACBD\uC74C \xB7 \uD6A8\uACFC\uC74C");
+      ne2.append(b2("small", "", "\uC774 \uAC8C\uC784\uC5D0\uB9CC")), se2.append(ne2);
+      let ie2 = (e4, s4, n3) => {
+        let i4 = b2("div", "mm-row"), r4 = document.createElement("input");
+        r4.type = "range", r4.min = "0", r4.max = "100", r4.step = "5", r4.value = String(s4());
+        let a3 = b2("output", "", s4() + "%");
+        r4.oninput = () => {
+          n3(r4.valueAsNumber), a3.textContent = r4.value + "%", y2(t3);
+        }, r4.onchange = () => A2(t3), i4.append(b2("label", "", e4), r4, a3), se2.append(i4);
+      };
+      ie2("\uBC30\uACBD\uC74C", () => t3.music, (e4) => {
+        t3.music = e4;
+      }), ie2("\uD6A8\uACFC\uC74C", () => t3.effect, (e4) => {
+        t3.effect = e4;
+      });
+      let _2 = b2("div", "mm-seg"), re2 = (e4, t4) => {
+        let s4 = b2("button", (0, n2.yj)() === t4 ? "on" : "", e4);
+        return s4.onclick = () => {
+          (0, n2.MB)(t4);
+          for (let e5 of Array.from(_2.children)) e5.classList.toggle("on", e5 === s4);
+        }, s4;
+      };
+      _2.append(re2("\uC6D0\uB798 \uBC30\uACBD\uC74C", false), re2("MP3 \uBC30\uACBD\uC74C", true)), se2.append(_2, b2("p", "mm-note", (0, n2.yv)() ? "MP3 \uBC30\uACBD\uC74C: \uAC8C\uC784 zip\uC758 mp3bgm \uD3F4\uB354 \uACE1\uC73C\uB85C \uBC14\uAFD4 \uD2C0\uC5B4\uC694." : "\uC774 \uAC8C\uC784 zip\uC5D0\uB294 mp3bgm \uD3F4\uB354\uAC00 \uC5C6\uC5B4\uC11C \uC6D0\uB798 \uBC30\uACBD\uC74C\uB9CC \uB098\uC640\uC694."));
+      let ae2 = b2("div", "mm-card"), Q2 = b2("div", "mm-speed"), oe2 = b2("div");
+      oe2.append(b2("b", "", "\uAC8C\uC784 \uC18D\uB3C4"), b2("p", "mm-note", "\uC774 \uAC8C\uC784\uC5D0\uB9CC \xB7 \uC18C\uB9AC\uB294 \uC6D0\uB798 \uC18D\uB3C4"));
+      let le2 = b2("button", "", "\u2212"), ce2 = b2("button", "", "+"), D2 = b2("strong", "", t3.speed + "x"), M2 = (e4) => {
+        let s4 = Math.max(0, Math.min(u2.length - 1, u2.indexOf(t3.speed) + e4));
+        t3.speed = u2[s4] ?? 1, D2.textContent = t3.speed + "x", A2(t3), y2(t3);
+      };
+      le2.onclick = () => M2(-1), ce2.onclick = () => M2(1), Q2.append(oe2, le2, D2, ce2), ae2.append(Q2);
+      let L2 = b2("div", "mm-actions"), ue2 = b2("button", "mm-quit", "\uAC8C\uC784 \uB05D\uB0B4\uAE30");
+      ue2.onclick = () => {
+        r3(), e3();
+      };
+      let pe2 = b2("button", "mm-resume", "\uAC8C\uC784\uC73C\uB85C \uB3CC\uC544\uAC00\uAE30");
+      pe2.onclick = r3, L2.append(ue2, pe2), i3.append(o3, m3, C3, ee2, se2, ae2, L2), document.body.append(s3);
+    }, I2 = () => {
+    };
+    (0, n2.T1)(() => [{ label: "\uAC8C\uC784 \uBA54\uB274 (\uD1B1\uB2C8)", action: () => v2(I2) }, { label: "\uC138\uC774\uBE0C \uBC31\uC5C5 / \uBCF5\uC6D0", action: n2.Y2 }]);
+    let C2 = (e3) => e3 instanceof Element && !!e3.closest("#player-view"), k2 = 0;
+    document.addEventListener("touchend", (e3) => {
+      let t3 = Date.now();
+      if (t3 - k2 < 350 && C2(e3.target) && !(e3.target instanceof Element && e3.target.closest(".mm-menu, .cdlg, dialog"))) e3.preventDefault();
+      k2 = t3;
+    }, { passive: false }), document.addEventListener("dblclick", (e3) => {
+      if (C2(e3.target)) e3.preventDefault();
+    }, { passive: false });
+    for (let e3 of ["gesturestart", "gesturechange"]) document.addEventListener(e3, (e4) => {
+      if (C2(e4.target)) e4.preventDefault();
+    }, { passive: false });
+    s2.d(t2, ["AI", 0, () => o2[c2.turboRate] ?? 120, "Fd", 0, (e3) => c2.turbo.includes(e3), "_K", 0, v2, "c9", 0, (e3) => {
+      I2 = e3;
+    }, "dM", 0, () => c2.perf, "gq", 0, () => {
+      f2.then(() => m2(1)), (0, i2.Kk)(1, 1);
+    }, "pk", 0, (e3) => {
+      d2 = e3, y2(g2(e3));
+    }]);
   }, 755(e2, t2, s2) {
     s2.d(t2, { Gf: () => n2, Wf: () => i2, Z7: () => r2 });
     let n2;
@@ -13754,7 +13908,7 @@ registerProcessor("${Fu}", PlaybackProcessor);
   }, 269(e2, t2, s2) {
     s2.d(t2, ["AKX", 0, "user_agent.original", "D5", 0, "sentry.origin", "D5E", 0, "culture.timezone", "HMV", 0, "http.request.header", "SXT", 0, "sentry.segment.name.source", "Wg5", 0, "culture.calendar", "aVR", 0, "url.full", "cbr", 0, "sentry.profile_id", "kHP", 0, "sentry.op", "lab", 0, "sentry.is_localhost", "ltx", 0, "sentry.exclusive_time", "sJ1", 0, "culture.locale", "wKV", 0, "gen_ai.conversation.id"]);
   }, 181(e2, t2, s2) {
-    s2.d(t2, { $i: () => pe2, $t: () => is2, A: () => j2, At: () => H2, B: () => Fs2, Bi: () => fe2, Bn: () => wt, Bt: () => ms2, Ca: () => d2, Ct: () => _s2, Da: () => r2, Dt: () => xs2, Ea: () => a2, Ei: () => Be2, Et: () => Bs2, Fi: () => M2, Ft: () => vs2, Gi: () => le2, Hr: () => ht2, I: () => J2, Ji: () => oe2, Kr: () => dt2, L: () => Ks2, Lr: () => z2, Lt: () => bs2, Mi: () => P2, Mt: () => Ss2, Ni: () => R2, Nt: () => Cs2, O: () => rn2, Oa: () => i2, Oi: () => ke2, Ot: () => Es2, Pt: () => Is2, Qi: () => ue2, R: () => Us2, Ri: () => be2, Rn: () => _t2, Rr: () => ut2, Rt: () => ys2, Sa: () => f2, Si: () => N2, St: () => ws2, Tn: () => Tt2, Tt: () => Ds2, Vi: () => L2, Vn: () => St2, Vr: () => pt2, Wi: () => _2, Wt: () => gs2, Yi: () => de2, Yt: () => cs2, Zi: () => D2, _i: () => Te2, _t: () => Ts2, ai: () => ze2, an: () => Xt2, ba: () => u2, bt: () => Ls2, cn: () => es2, di: () => Re2, ea: () => Q2, f: () => ln2, fa: () => x2, fi: () => G2, g: () => nn2, ga: () => w2, gt: () => Rs2, ha: () => E2, j: () => Ws2, k: () => $s2, ki: () => _e2, kt: () => Ms2, l: () => en2, la: () => S2, li: () => Ke2, ln: () => Wt2, ma: () => v2, mi: () => q2, na: () => Ae2, ni: () => He2, nn: () => ts2, pi: () => Oe2, qi: () => re2, ra: () => ce2, rn: () => ns2, si: () => U2, sn: () => ss2, u: () => Xs2, ua: () => te2, un: () => jt2, v: () => sn2, va: () => I2, wa: () => c2, wt: () => ks2, x: () => tn2, xa: () => h2, xi: () => Me2, yi: () => xe, z: () => Gs2, zi: () => me2, zt: () => fs2 });
+    s2.d(t2, { $i: () => M2, $t: () => ss2, A: () => j, At: () => Qs2, B: () => Os2, Bi: () => Ae2, Bn: () => Ct, Bt: () => gs2, Ca: () => d2, Ct: () => Bs2, Da: () => r2, Dt: () => _s2, Ea: () => a2, Ei: () => we2, Et: () => ws2, Fi: () => T2, Ft: () => ys2, Gi: () => oe2, Hr: () => pt2, I: () => Us2, Ji: () => ae2, Kr: () => ut2, L: () => Gs2, Lr: () => J2, Lt: () => fs2, Mi: () => N2, Mt: () => Es2, Ni: () => O2, Nt: () => vs2, O: () => rn, Oa: () => i2, Oi: () => Ie2, Ot: () => ks2, Pt: () => bs2, Qi: () => ce2, R: () => qs2, Ri: () => fe2, Rn: () => Bt2, Rr: () => lt2, Rt: () => ms2, Sa: () => f2, Si: () => q2, St: () => Cs2, Tn: () => Mt2, Tt: () => xs2, Vi: () => R2, Vn: () => Et2, Vr: () => ct2, Wi: () => Q2, Wt: () => ds2, Yi: () => ue2, Yt: () => os2, Zi: () => L2, _i: () => Me2, _t: () => Ms2, ai: () => Ue2, an: () => $t2, ba: () => u2, bt: () => V2, cn: () => Zt2, di: () => Le2, ea: () => D2, f: () => ln, fa: () => x2, fi: () => K2, g: () => nn, ga: () => w2, gt: () => Ls2, ha: () => E2, j: () => Ws, k: () => $s, ki: () => Be2, kt: () => Ds2, l: () => en, la: () => S2, li: () => Ge2, ln: () => jt2, ma: () => v2, mi: () => U2, na: () => he2, ni: () => Ke2, nn: () => Xt2, pi: () => Re2, qi: () => _2, ra: () => le2, rn: () => ts2, si: () => z2, sn: () => es2, u: () => Xs, ua: () => te2, un: () => Jt2, v: () => sn, va: () => I2, wa: () => c2, wt: () => Is2, x: () => tn, xa: () => h2, xi: () => xe2, yi: () => _e, z: () => Fs2, zi: () => ge2, zt: () => As2 });
     var n2 = s2(269);
     let i2 = typeof __SENTRY_DEBUG__ > "u" || __SENTRY_DEBUG__, r2 = globalThis, a2 = "11.28.0";
     function o2() {
@@ -13894,7 +14048,7 @@ Error:`, t4);
       }
     }
     let ie2 = Object.prototype.toString;
-    function re2(e3) {
+    function _2(e3) {
       switch (ie2.call(e3)) {
         case "[object Error]":
         case "[object Exception]":
@@ -13902,130 +14056,130 @@ Error:`, t4);
         case "[object WebAssembly.Exception]":
           return true;
         default:
-          return ge2(e3, Error);
+          return de2(e3, Error);
       }
     }
-    function ae2(e3, t3) {
+    function re2(e3, t3) {
       return ie2.call(e3) === `[object ${t3}]`;
     }
-    function oe2(e3) {
-      return ae2(e3, "ErrorEvent");
-    }
-    function _2(e3) {
-      return ae2(e3, "DOMError");
-    }
-    function le2(e3) {
-      return ae2(e3, "DOMException");
-    }
-    function ce2(e3) {
-      return ae2(e3, "String");
-    }
-    function ue2(e3) {
-      return "object" == typeof e3 && !!e3 && "__sentry_template_string__" in e3 && "__sentry_template_values__" in e3;
+    function ae2(e3) {
+      return re2(e3, "ErrorEvent");
     }
     function Q2(e3) {
-      return e3 === null || ue2(e3) || "object" != typeof e3 && "function" != typeof e3;
+      return re2(e3, "DOMError");
     }
-    function pe2(e3) {
-      return ae2(e3, "Object");
+    function oe2(e3) {
+      return re2(e3, "DOMException");
+    }
+    function le2(e3) {
+      return re2(e3, "String");
+    }
+    function ce2(e3) {
+      return "object" == typeof e3 && !!e3 && "__sentry_template_string__" in e3 && "__sentry_template_values__" in e3;
     }
     function D2(e3) {
+      return e3 === null || ce2(e3) || "object" != typeof e3 && "function" != typeof e3;
+    }
+    function M2(e3) {
+      return re2(e3, "Object");
+    }
+    function L2(e3) {
       return "object" == typeof e3 && !!e3;
     }
-    function de2(e3) {
-      return typeof Event < "u" && ge2(e3, Event);
+    function ue2(e3) {
+      return typeof Event < "u" && de2(e3, Event);
     }
-    function he2(e3) {
+    function pe2(e3) {
       return Boolean(e3?.then && "function" == typeof e3.then);
     }
-    function ge2(e3, t3) {
+    function de2(e3, t3) {
       try {
         return e3 instanceof t3;
       } catch {
         return false;
       }
     }
-    function Ae2(e3) {
-      return typeof Request < "u" && ge2(e3, Request);
+    function he2(e3) {
+      return typeof Request < "u" && de2(e3, Request);
     }
-    function me2(e3, t3, s3) {
+    function ge2(e3, t3, s3) {
       if (!(t3 in e3)) return;
       let n3 = e3[t3];
       if ("function" != typeof n3) return;
       let r3 = s3(n3);
-      if ("function" == typeof r3) L2(r3, n3);
+      if ("function" == typeof r3) R2(r3, n3);
       try {
         e3[t3] = r3;
       } catch {
         i2 && f2.log(`Failed to replace method "${String(t3)}" in object`, e3);
       }
     }
-    function M2(e3, t3, s3) {
+    function T2(e3, t3, s3) {
       try {
         Object.defineProperty(e3, t3, { value: s3, writable: true, configurable: true });
       } catch {
         i2 && f2.log(`Failed to add non-enumerable property "${String(t3)}" to object`, e3);
       }
     }
-    function L2(e3, t3) {
+    function R2(e3, t3) {
       try {
-        e3.prototype = t3.prototype = t3.prototype || {}, M2(e3, "__sentry_original__", t3);
+        e3.prototype = t3.prototype = t3.prototype || {}, T2(e3, "__sentry_original__", t3);
       } catch {
       }
     }
-    function fe2(e3) {
+    function Ae2(e3) {
       return e3.__sentry_original__;
     }
-    function ye2(e3) {
-      if (re2(e3)) return { message: e3.message, name: e3.name, stack: e3.stack, ...X2(e3) };
-      if (de2(e3)) {
+    function me2(e3) {
+      if (_2(e3)) return { message: e3.message, name: e3.name, stack: e3.stack, ...X2(e3) };
+      if (ue2(e3)) {
         let { type, target, currentTarget, detail: t3 } = e3;
         return { type, target, currentTarget, ...t3 ? { detail: t3 } : {}, ...X2(e3) };
       }
       return e3;
     }
     function X2(e3) {
-      return D2(e3) ? Object.fromEntries(Object.entries(e3)) : {};
+      return L2(e3) ? Object.fromEntries(Object.entries(e3)) : {};
     }
-    function be2(e3) {
-      let t3 = Object.keys(ye2(e3));
+    function fe2(e3) {
+      let t3 = Object.keys(me2(e3));
       return t3.sort(), t3[0] ? t3.join(", ") : "[object has no keys]";
     }
-    let T2;
-    function ve2(e3) {
-      if (T2 !== void 0) return T2 ? T2(e3) : e3();
+    let P2;
+    function ye2(e3) {
+      if (P2 !== void 0) return P2 ? P2(e3) : e3();
       let t3 = Symbol.for("__SENTRY_SAFE_RANDOM_ID_WRAPPER__"), s3 = r2;
-      return t3 in s3 && "function" == typeof s3[t3] ? (T2 = s3[t3])(e3) : (T2 = null, e3());
+      return t3 in s3 && "function" == typeof s3[t3] ? (P2 = s3[t3])(e3) : (P2 = null, e3());
     }
-    function R2() {
-      return ve2(() => Math.random());
+    function O2() {
+      return ye2(() => Math.random());
     }
-    function P2() {
-      return ve2(() => Date.now());
+    function N2() {
+      return ye2(() => Date.now());
     }
-    let Ie2 = Symbol.for("sentry.skipNormalization"), O2 = Symbol.for("sentry.overrideNormalizationDepth"), Ce2;
-    function ke2(e3) {
-      Ce2 = e3;
+    let be2 = Symbol.for("sentry.skipNormalization"), F2 = Symbol.for("sentry.overrideNormalizationDepth"), ve2;
+    function Ie2(e3) {
+      ve2 = e3;
     }
-    function we2(e3, t3 = 100, s3 = 1 / 0) {
+    function Ce2(e3, t3 = 100, s3 = 1 / 0) {
       try {
-        return Se2("", e3, t3, s3);
+        return Ee2("", e3, t3, s3);
       } catch (e4) {
-        return { ERROR: `**non-serializable** (${Ee2(e4)})` };
+        return { ERROR: `**non-serializable** (${ke2(e4)})` };
       }
     }
-    function Ee2(e3) {
+    function ke2(e3) {
       try {
         return String(e3);
       } catch {
         return "unknown error";
       }
     }
-    function Be2(e3, t3 = 3, s3 = 102400) {
-      let n3 = we2(e3, t3);
-      return ~-encodeURI(JSON.stringify(n3)).split(/%..|./).length > s3 ? Be2(e3, t3 - 1, s3) : n3;
+    function we2(e3, t3 = 3, s3 = 102400) {
+      let n3 = Ce2(e3, t3);
+      return ~-encodeURI(JSON.stringify(n3)).split(/%..|./).length > s3 ? we2(e3, t3 - 1, s3) : n3;
     }
-    function Se2(e3, t3, s3 = 1 / 0, n3 = 1 / 0, i3 = /* @__PURE__ */ function() {
+    function Ee2(e3, t3, s3 = 1 / 0, n3 = 1 / 0, i3 = /* @__PURE__ */ function() {
       let e4 = /* @__PURE__ */ new WeakSet();
       return [function(t4) {
         return e4.has(t4) ? true : (e4.add(t4), false);
@@ -14035,33 +14189,33 @@ Error:`, t4);
     }()) {
       let [r3, a3] = i3;
       if (t3 == null || ["boolean", "string"].includes(typeof t3) || "number" == typeof t3 && Number.isFinite(t3)) return t3;
-      let o3 = _e2(e3, t3);
+      let o3 = Be2(e3, t3);
       if (!o3.startsWith("[object ")) return o3;
-      if (Boolean(t3[Ie2])) return t3;
+      if (Boolean(t3[be2])) return t3;
       let l3 = function(e4) {
-        let t4 = e4[O2];
+        let t4 = e4[F2];
         if ("number" == typeof t4) return t4;
       }(t3), c3 = l3 !== void 0 ? l3 : s3;
       if (c3 === 0) return o3.replace("object ", "");
       if (r3(t3)) return "[Circular ~]";
       if (t3 && "function" == typeof t3.toJSON) try {
-        return Se2("", t3.toJSON(), c3 - 1, n3, i3);
+        return Ee2("", t3.toJSON(), c3 - 1, n3, i3);
       } catch {
       }
-      let u3 = Array.isArray(t3) ? [] : {}, p3 = 0, d3 = ye2(t3);
+      let u3 = Array.isArray(t3) ? [] : {}, p3 = 0, d3 = me2(t3);
       for (let e4 in d3) if (Object.prototype.hasOwnProperty.call(d3, e4)) {
         if (p3 >= n3) {
           u3[e4] = "[MaxProperties ~]";
           break;
         }
-        u3[e4] = Se2(e4, d3[e4], c3 - 1, n3, i3), p3++;
+        u3[e4] = Ee2(e4, d3[e4], c3 - 1, n3, i3), p3++;
       }
       return a3(t3), u3;
     }
-    function _e2(e3, t3) {
+    function Be2(e3, t3) {
       try {
-        if (Ce2) {
-          let e4 = Ce2(t3);
+        if (ve2) {
+          let e4 = ve2(t3);
           if (e4) return e4;
         }
         return s2.g !== void 0 && t3 === s2.g ? "[Global]" : "number" == typeof t3 && !Number.isFinite(t3) ? `[${t3}]` : "function" == typeof t3 ? `[Function: ${w2(t3)}]` : "symbol" == typeof t3 ? `[${String(t3)}]` : "bigint" == typeof t3 ? `[BigInt: ${String(t3)}]` : `[object ${function(e4) {
@@ -14069,10 +14223,10 @@ Error:`, t4);
           return t4?.constructor ? t4.constructor.name : "null prototype";
         }(t3)}]`;
       } catch (e4) {
-        return `**non-serializable** (${Ee2(e4)})`;
+        return `**non-serializable** (${ke2(e4)})`;
       }
     }
-    function N2(e3, t3 = "[unserializable]") {
+    function q2(e3, t3 = "[unserializable]") {
       if ("string" == typeof e3) return e3;
       try {
         return JSON.stringify(e3);
@@ -14080,58 +14234,58 @@ Error:`, t4);
         return "function" == typeof t3 ? t3(e3) : t3;
       }
     }
-    function Qe(e3, t3 = 0) {
+    function Se(e3, t3 = 0) {
       return "string" != typeof e3 || t3 === 0 ? e3 : e3.length <= t3 ? e3 : `${e3.slice(0, t3)}...`;
     }
-    function xe(e3, t3) {
+    function _e(e3, t3) {
       if (!Array.isArray(e3)) return "";
       let s3 = [];
       for (let t4 = 0; t4 < e3.length; t4++) {
         let n3 = e3[t4];
-        Q2(n3) ? s3.push(String(n3)) : n3 instanceof Error ? s3.push(n3.message ? `${n3.name}: ${n3.message}` : n3.name) : s3.push(_e2(0, n3));
+        D2(n3) ? s3.push(String(n3)) : n3 instanceof Error ? s3.push(n3.message ? `${n3.name}: ${n3.message}` : n3.name) : s3.push(Be2(0, n3));
       }
       return s3.join(t3);
     }
-    function De2(e3, t3, s3 = false) {
-      return !ce2(e3) ? false : ae2(t3, "RegExp") ? t3.test(e3) : ce2(t3) ? s3 ? e3 === t3 : e3.includes(t3) : "function" == typeof t3 && t3(e3);
+    function Qe2(e3, t3, s3 = false) {
+      return !le2(e3) ? false : re2(t3, "RegExp") ? t3.test(e3) : le2(t3) ? s3 ? e3 === t3 : e3.includes(t3) : "function" == typeof t3 && t3(e3);
     }
-    function Me2(e3, t3 = [], s3 = false) {
-      for (let n3 of t3) if (De2(e3, n3, s3)) return true;
+    function xe2(e3, t3 = [], s3 = false) {
+      for (let n3 of t3) if (Qe2(e3, n3, s3)) return true;
       return false;
     }
-    let Le2;
-    function Te2(e3 = ((e4) => e4.crypto || e4.msCrypto)(r2)) {
+    let De2;
+    function Me2(e3 = ((e4) => e4.crypto || e4.msCrypto)(r2)) {
       try {
-        if (e3?.randomUUID) return ve2(() => e3.randomUUID()).replace(/-/g, "");
+        if (e3?.randomUUID) return ye2(() => e3.randomUUID()).replace(/-/g, "");
       } catch {
       }
-      if (!Le2) Le2 = "10000000100040008000100000000000";
-      return Le2.replace(/[018]/g, (e4) => (e4 ^ (R2() * 16 & 15) >> e4 / 4).toString(16));
+      if (!De2) De2 = "10000000100040008000100000000000";
+      return De2.replace(/[018]/g, (e4) => (e4 ^ (O2() * 16 & 15) >> e4 / 4).toString(16));
     }
-    function F2(e3) {
+    function G2(e3) {
       return e3.exception?.values?.[0];
     }
-    function q2(e3) {
+    function U2(e3) {
       let { message: t3, event_id: s3 } = e3;
       if (t3) return t3;
-      let n3 = F2(e3);
+      let n3 = G2(e3);
       return n3 ? n3.type && n3.value ? `${n3.type}: ${n3.value}` : n3.type || n3.value || s3 || "<unknown>" : s3 || "<unknown>";
     }
-    function G2(e3, t3, s3) {
+    function K2(e3, t3, s3) {
       let n3 = e3.exception = e3.exception || {}, i3 = n3.values = n3.values || [], r3 = i3[0] = i3[0] || {};
       if (!r3.value) r3.value = t3 || "";
       if (!r3.type) r3.type = s3 || "Error";
     }
-    function Re2(e3, t3) {
-      let s3 = F2(e3);
-      s3 && Pe2(s3, t3);
+    function Le2(e3, t3) {
+      let s3 = G2(e3);
+      s3 && Te2(s3, t3);
     }
-    function Pe2(e3, t3) {
+    function Te2(e3, t3) {
       let s3 = e3.mechanism;
       e3.mechanism = { type: "generic", handled: true, ...s3, ...t3 };
       if (t3 && "data" in t3) e3.mechanism.data = { ...s3?.data, ...t3.data };
     }
-    function Oe2(e3) {
+    function Re2(e3) {
       if (function(e4) {
         try {
           return e4.__sentry_captured__;
@@ -14139,47 +14293,47 @@ Error:`, t4);
         }
       }(e3)) return true;
       try {
-        M2(e3, "__sentry_captured__", true);
+        T2(e3, "__sentry_captured__", true);
       } catch {
       }
       return false;
     }
-    let Ne2 = 1e3, Fe2 = 1e3, qe2 = 100;
-    function U2() {
-      return P2() / Ne2;
+    let Pe2 = 1e3, Oe2 = 1e3, Ne2 = 100;
+    function z2() {
+      return N2() / Pe2;
     }
-    let Ge2 = [], K2;
-    function Ke2() {
-      return (K2 ?? (K2 = function() {
+    let Fe2 = [], H2;
+    function Ge2() {
+      return (H2 ?? (H2 = function() {
         let { performance: e3 } = r2;
         if (!e3?.now || !e3.timeOrigin) {
-          if (e3?.now) Ge2 = [{ from: 0, origin: P2() - ve2(() => e3.now()) }];
-          return U2;
+          if (e3?.now) Fe2 = [{ from: 0, origin: N2() - ye2(() => e3.now()) }];
+          return z2;
         }
         let t3 = e3.timeOrigin;
-        Ge2 = [{ from: 0, origin: t3 }];
+        Fe2 = [{ from: 0, origin: t3 }];
         let s3 = true, n3 = 0;
-        return () => ve2(() => {
+        return () => ye2(() => {
           let i3 = e3.now(), r3 = Date.now();
-          if (Math.abs(t3 + i3 - r3) > Fe2) {
+          if (Math.abs(t3 + i3 - r3) > Oe2) {
             t3 = r3 - i3;
-            if (s3) Ge2 = [{ from: 0, origin: t3 }];
-            else Ge2.push({ from: n3, origin: t3 }), Ge2.length > qe2 && Ge2.splice(1, 1);
+            if (s3) Fe2 = [{ from: 0, origin: t3 }];
+            else Fe2.push({ from: n3, origin: t3 }), Fe2.length > Ne2 && Fe2.splice(1, 1);
           }
           s3 = false, n3 = i3;
-          return (t3 + i3) / Ne2;
+          return (t3 + i3) / Pe2;
         });
       }()))();
     }
-    function ze2(e3, t3 = {}) {
+    function Ue2(e3, t3 = {}) {
       if (t3.user) {
         if (!e3.ipAddress && t3.user.ip_address) e3.ipAddress = t3.user.ip_address;
         if (!e3.did && !t3.did) e3.did = t3.user.id || t3.user.email || t3.user.username;
       }
-      e3.timestamp = t3.timestamp || Ke2();
+      e3.timestamp = t3.timestamp || Ge2();
       if (t3.abnormal_mechanism) e3.abnormal_mechanism = t3.abnormal_mechanism;
       if (t3.ignoreDuration) e3.ignoreDuration = t3.ignoreDuration;
-      if (t3.sid) e3.sid = t3.sid.length === 32 ? t3.sid : Te2();
+      if (t3.sid) e3.sid = t3.sid.length === 32 ? t3.sid : Me2();
       if (t3.init !== void 0) e3.init = t3.init;
       if (!e3.did && t3.did) e3.did = `${t3.did}`;
       if ("number" == typeof t3.started) e3.started = t3.started;
@@ -14196,22 +14350,22 @@ Error:`, t4);
       if ("number" == typeof t3.errors) e3.errors = t3.errors;
       if (t3.status) e3.status = t3.status;
     }
-    function He2(e3, t3, s3 = 2) {
+    function Ke2(e3, t3, s3 = 2) {
       if (!t3 || "object" != typeof t3 || s3 <= 0) return t3;
       if (e3 && Object.keys(t3).length === 0) return e3;
       let n3 = { ...e3 };
-      for (let e4 in t3) if (Object.prototype.hasOwnProperty.call(t3, e4)) n3[e4] = He2(n3[e4], t3[e4], s3 - 1);
+      for (let e4 in t3) if (Object.prototype.hasOwnProperty.call(t3, e4)) n3[e4] = Ke2(n3[e4], t3[e4], s3 - 1);
       return n3;
     }
-    function Je2() {
-      return Te2();
+    function ze2() {
+      return Me2();
     }
-    function Ve2() {
-      return Te2().substring(16);
+    function He2() {
+      return Me2().substring(16);
     }
-    var je2 = class e3 {
+    var Je2 = class e3 {
       constructor() {
-        this._notifyingListeners = false, this._scopeListeners = [], this._eventProcessors = [], this._breadcrumbs = [], this._attachments = [], this._user = {}, this._tags = {}, this._attributes = {}, this._extra = {}, this._contexts = {}, this._sdkProcessingMetadata = {}, M2(this, "refs", {}), this._propagationContext = { traceId: Je2(), sampleRand: R2() };
+        this._notifyingListeners = false, this._scopeListeners = [], this._eventProcessors = [], this._breadcrumbs = [], this._attachments = [], this._user = {}, this._tags = {}, this._attributes = {}, this._extra = {}, this._contexts = {}, this._sdkProcessingMetadata = {}, T2(this, "refs", {}), this._propagationContext = { traceId: ze2(), sampleRand: O2() };
       }
       clone() {
         let t3 = new e3();
@@ -14239,7 +14393,7 @@ Error:`, t4);
       }
       setUser(e4) {
         this._user = e4 || { email: void 0, id: void 0, ip_address: void 0, username: void 0 };
-        if (this._session) ze2(this._session, { user: e4 });
+        if (this._session) Ue2(this._session, { user: e4 });
         return this._notifyScopeListeners(), this;
       }
       getUser() {
@@ -14290,7 +14444,7 @@ Error:`, t4);
       }
       update(t3) {
         if (!t3) return this;
-        let s3 = "function" == typeof t3 ? t3(this) : t3, { tags: n3, attributes: i3, extra: r3, user: a3, contexts: o3, level: l3, fingerprint: c3 = [], propagationContext: u3, conversationId: p3 } = (s3 instanceof e3 ? s3.getScopeData() : pe2(s3) ? t3 : void 0) || {};
+        let s3 = "function" == typeof t3 ? t3(this) : t3, { tags: n3, attributes: i3, extra: r3, user: a3, contexts: o3, level: l3, fingerprint: c3 = [], propagationContext: u3, conversationId: p3 } = (s3 instanceof e3 ? s3.getScopeData() : M2(s3) ? t3 : void 0) || {};
         this._tags = { ...this._tags, ...n3 }, this._attributes = { ...this._attributes, ...i3 }, this._extra = { ...this._extra, ...r3 }, this._contexts = { ...this._contexts, ...o3 };
         if (a3 && Object.keys(a3).length) this._user = a3;
         if (l3) this._level = l3;
@@ -14302,7 +14456,7 @@ Error:`, t4);
       addBreadcrumb(e4, t3) {
         let s3 = "number" == typeof t3 ? t3 : 100;
         if (s3 <= 0) return this;
-        let n3 = { timestamp: U2(), ...e4, message: e4.message && Qe(e4.message, 2048) };
+        let n3 = { timestamp: z2(), ...e4, message: e4.message && Se(e4.message, 2048) };
         this._breadcrumbs.push(n3);
         if (this._breadcrumbs.length > s3) this._breadcrumbs = this._breadcrumbs.slice(-s3);
         return this._notifyScopeListeners(), this;
@@ -14323,7 +14477,7 @@ Error:`, t4);
         return { breadcrumbs: this._breadcrumbs, attachments: this._attachments, contexts: this._contexts, tags: this._tags, attributes: this._attributes, extra: this._extra, user: this._user, level: this._level, fingerprint: this._fingerprint || [], eventProcessors: this._eventProcessors, propagationContext: this._propagationContext, sdkProcessingMetadata: this._sdkProcessingMetadata, transactionName: this._transactionName, conversationId: this._conversationId };
       }
       setSDKProcessingMetadata(e4) {
-        return this._sdkProcessingMetadata = He2(this._sdkProcessingMetadata, e4, 2), this;
+        return this._sdkProcessingMetadata = Ke2(this._sdkProcessingMetadata, e4, 2), this;
       }
       setPropagationContext(e4) {
         return this._propagationContext = e4, this;
@@ -14332,19 +14486,19 @@ Error:`, t4);
         return this._propagationContext;
       }
       captureException(e4, t3) {
-        let s3 = t3?.event_id || Te2();
+        let s3 = t3?.event_id || Me2();
         if (!this._client) return i2 && f2.warn("No client configured on scope - will not capture exception!"), s3;
         let n3 = Error("Sentry syntheticException");
         return this._client.captureException(e4, { originalException: e4, syntheticException: n3, ...t3, event_id: s3 }, this), s3;
       }
       captureMessage(e4, t3, s3) {
-        let n3 = s3?.event_id || Te2();
+        let n3 = s3?.event_id || Me2();
         if (!this._client) return i2 && f2.warn("No client configured on scope - will not capture message!"), n3;
         let r3 = s3?.syntheticException ?? Error(e4);
         return this._client.captureMessage(e4, t3, { originalException: e4, syntheticException: r3, ...s3, event_id: n3 }, this), n3;
       }
       captureEvent(e4, t3) {
-        let s3 = e4.event_id || t3?.event_id || Te2();
+        let s3 = e4.event_id || t3?.event_id || Me2();
         return !this._client ? (i2 && f2.warn("No client configured on scope - will not capture event!"), s3) : (this._client.captureEvent(e4, { ...t3, event_id: s3 }, this), s3);
       }
       _notifyScopeListeners() {
@@ -14353,13 +14507,13 @@ Error:`, t4);
         }), this._notifyingListeners = false;
       }
     };
-    let Ye2 = "__SENTRY_SUPPRESS_TRACING__", We2 = (e3) => e3 instanceof Promise && !e3[$e2], $e2 = Symbol("chained PromiseLike"), Ze2 = (e3, t3, s3) => {
+    let Ve2 = "__SENTRY_SUPPRESS_TRACING__", je2 = (e3) => e3 instanceof Promise && !e3[Ye2], Ye2 = Symbol("chained PromiseLike"), We2 = (e3, t3, s3) => {
       let n3 = e3.then((e4) => (t3(e4), e4), (e4) => {
         s3(e4);
         throw e4;
       });
-      return We2(n3) && We2(e3) ? n3 : Xe2(e3, n3);
-    }, Xe2 = (e3, t3) => {
+      return je2(n3) && je2(e3) ? n3 : $e2(e3, n3);
+    }, $e2 = (e3, t3) => {
       if (!t3) return e3;
       let s3 = false;
       for (let n3 in e3) {
@@ -14368,15 +14522,15 @@ Error:`, t4);
         let i3 = e3[n3];
         "function" == typeof i3 ? Object.defineProperty(t3, n3, { value: (...t4) => i3.apply(e3, t4), enumerable: true, configurable: true, writable: true }) : t3[n3] = i3;
       }
-      if (s3) Object.assign(t3, { [$e2]: true });
+      if (s3) Object.assign(t3, { [Ye2]: true });
       return t3;
     };
-    var et2 = class {
+    var Ze2 = class {
       constructor(e3, t3) {
         let s3;
-        s3 = e3 ? e3 : new je2();
+        s3 = e3 ? e3 : new Je2();
         let n3;
-        n3 = t3 ? t3 : new je2(), this._stack = [{ scope: s3 }], this._isolationScope = n3;
+        n3 = t3 ? t3 : new Je2(), this._stack = [{ scope: s3 }], this._isolationScope = n3;
       }
       withScope(e3) {
         let t3 = this._pushScope(), s3;
@@ -14386,7 +14540,7 @@ Error:`, t4);
           this._popScope();
           throw e4;
         }
-        return he2(s3) ? Ze2(s3, () => this._popScope(), () => this._popScope()) : (this._popScope(), s3);
+        return pe2(s3) ? We2(s3, () => this._popScope(), () => this._popScope()) : (this._popScope(), s3);
       }
       getClient() {
         return this.getStackTop().client;
@@ -14408,32 +14562,32 @@ Error:`, t4);
         return this._stack.length <= 1 ? false : !!this._stack.pop();
       }
     };
-    function tt2() {
+    function Xe2() {
       let e3 = l2(o2());
-      return e3.stack = e3.stack || new et2(c2("defaultCurrentScope", () => new je2()), c2("defaultIsolationScope", () => new je2()));
+      return e3.stack = e3.stack || new Ze2(c2("defaultCurrentScope", () => new Je2()), c2("defaultIsolationScope", () => new Je2()));
     }
-    function st2(e3) {
-      return tt2().withScope(e3);
+    function et2(e3) {
+      return Xe2().withScope(e3);
     }
-    function nt2(e3, t3) {
-      let s3 = tt2();
+    function tt2(e3, t3) {
+      let s3 = Xe2();
       return s3.withScope(() => (s3.getStackTop().scope = e3, t3(e3)));
     }
-    function it2(e3) {
-      return tt2().withScope(() => e3(tt2().getIsolationScope()));
+    function st2(e3) {
+      return Xe2().withScope(() => e3(Xe2().getIsolationScope()));
     }
-    function rt2(e3) {
-      return st2((t3) => {
-        t3.setSDKProcessingMetadata({ [Ye2]: true });
+    function nt2(e3) {
+      return et2((t3) => {
+        t3.setSDKProcessingMetadata({ [Ve2]: true });
         let s3 = e3();
-        return t3.setSDKProcessingMetadata({ [Ye2]: void 0 }), s3;
+        return t3.setSDKProcessingMetadata({ [Ve2]: void 0 }), s3;
       });
     }
-    function at2(e3) {
+    function it2(e3) {
       let t3 = l2(e3);
-      return t3.acs || { suppressTracing: rt2, withIsolationScope: it2, withScope: st2, withSetScope: nt2, withSetIsolationScope: (e4, t4) => it2(t4), getCurrentScope: () => tt2().getScope(), getIsolationScope: () => tt2().getIsolationScope() };
+      return t3.acs || { suppressTracing: nt2, withIsolationScope: st2, withScope: et2, withSetScope: tt2, withSetIsolationScope: (e4, t4) => st2(t4), getCurrentScope: () => Xe2().getScope(), getIsolationScope: () => Xe2().getIsolationScope() };
     }
-    function ot2(e3, t3) {
+    function rt2(e3, t3) {
       let { value: s3, unit: n3 } = "object" == typeof e3 && !!e3 && !Array.isArray(e3) && Object.keys(e3).includes("value") ? e3 : { value: e3, unit: void 0 }, i3 = function(e4) {
         if (Array.isArray(e4)) return { value: e4, type: "array" };
         let t4 = "string" == typeof e4 ? "string" : "boolean" == typeof e4 ? "boolean" : "number" == typeof e4 && !Number.isNaN(e4) ? Number.isInteger(e4) ? "integer" : "double" : null;
@@ -14448,43 +14602,43 @@ Error:`, t4);
       }
       return { value: a3, type: "string", ...r3 };
     }
-    function lt2(e3, t3 = false) {
+    function at2(e3, t3 = false) {
       let s3 = {};
       for (let [n3, i3] of Object.entries(e3 ?? {})) {
-        let e4 = ot2(i3, t3);
+        let e4 = rt2(i3, t3);
         if (e4) s3[n3] = e4;
       }
       return s3;
     }
-    function ct2() {
+    function ot2() {
       return l2(o2()).externalPropagationContextProvider?.();
     }
-    function ut2() {
-      return at2(o2()).getCurrentScope();
+    function lt2() {
+      return it2(o2()).getCurrentScope();
     }
-    function pt2() {
-      return at2(o2()).getIsolationScope();
+    function ct2() {
+      return it2(o2()).getIsolationScope();
     }
-    function dt2(...e3) {
-      let t3 = at2(o2());
+    function ut2(...e3) {
+      let t3 = it2(o2());
       if (e3.length === 2) {
         let [s3, n3] = e3;
         return s3 ? t3.withSetScope(s3, n3) : t3.withScope(n3);
       }
       return t3.withScope(e3[0]);
     }
-    function z2() {
-      return ut2().getClient();
+    function J2() {
+      return lt2().getClient();
     }
-    function ht2(e3) {
-      let t3 = ct2();
+    function pt2(e3) {
+      let t3 = ot2();
       if (t3) return { trace_id: t3.traceId, span_id: t3.spanId };
-      let { traceId: s3, parentSpanId: n3, propagationSpanId: i3 } = e3.getPropagationContext(), r3 = { trace_id: s3, span_id: i3 || Ve2() };
+      let { traceId: s3, parentSpanId: n3, propagationSpanId: i3 } = e3.getPropagationContext(), r3 = { trace_id: s3, span_id: i3 || He2() };
       if (n3) r3.parent_span_id = n3;
       return r3;
     }
-    let gt2 = ["ok", "deadline_exceeded", "unauthenticated", "permission_denied", "not_found", "resource_exhausted", "invalid_argument", "unimplemented", "unavailable", "internal_error", "unknown_error", "cancelled", "already_exists", "failed_precondition", "aborted", "out_of_range", "data_loss"];
-    function At2(e3) {
+    let dt2 = ["ok", "deadline_exceeded", "unauthenticated", "permission_denied", "not_found", "resource_exhausted", "invalid_argument", "unimplemented", "unavailable", "internal_error", "unknown_error", "cancelled", "already_exists", "failed_precondition", "aborted", "out_of_range", "data_loss"];
+    function ht2(e3) {
       if (e3) {
         if ("object" == typeof e3 && "deref" in e3 && "function" == typeof e3.deref) try {
           return e3.deref();
@@ -14494,13 +14648,13 @@ Error:`, t4);
         return e3;
       }
     }
-    let mt2 = "_sentryScope", ft2 = "_sentryIsolationScope";
+    let gt2 = "_sentryScope", At2 = "_sentryIsolationScope";
     Symbol.for("sentry.tracerProviderSpan");
-    function yt2(e3) {
-      return { scope: e3[mt2], isolationScope: At2(e3[ft2]) };
+    function mt2(e3) {
+      return { scope: e3[gt2], isolationScope: ht2(e3[At2]) };
     }
-    function bt2(e3) {
-      let t3 = vt2(e3);
+    function ft2(e3) {
+      let t3 = yt2(e3);
       if (!t3) return;
       let s3 = Object.entries(t3).reduce((e4, [t4, s4]) => {
         if (t4.startsWith("sentry-")) e4[t4.slice(7)] = s4;
@@ -14508,16 +14662,16 @@ Error:`, t4);
       }, {});
       if (Object.keys(s3).length > 0) return s3;
     }
-    function vt2(e3) {
-      if (!e3 || !ce2(e3) && !Array.isArray(e3)) return;
+    function yt2(e3) {
+      if (!e3 || !le2(e3) && !Array.isArray(e3)) return;
       return Array.isArray(e3) ? e3.reduce((e4, t3) => {
-        let s3 = It2(t3);
+        let s3 = bt2(t3);
         return Object.entries(s3).forEach(([t4, s4]) => {
           e4[t4] = s4;
         }), e4;
-      }, {}) : It2(e3);
+      }, {}) : bt2(e3);
     }
-    function It2(e3) {
+    function bt2(e3) {
       return e3.split(",").map((e4) => {
         let t3 = e4.indexOf("=");
         return t3 === -1 ? [] : [e4.slice(0, t3), e4.slice(t3 + 1)].map((e5) => {
@@ -14531,25 +14685,25 @@ Error:`, t4);
         return e4;
       }, {});
     }
-    let Ct2 = /^o(\d+)\./, kt2 = /^(?:(\w+):)\/\/(?:(\w+)(?::(\w+)?)?@)((?:\[[:.%\w]+\]|[\w.-]+))(?::(\d+))?\/(.+)/;
-    function wt(e3, t3 = false) {
+    let vt2 = /^o(\d+)\./, It2 = /^(?:(\w+):)\/\/(?:(\w+)(?::(\w+)?)?@)((?:\[[:.%\w]+\]|[\w.-]+))(?::(\d+))?\/(.+)/;
+    function Ct(e3, t3 = false) {
       let { host: s3, path: n3, pass: i3, port: r3, projectId: a3, protocol: o3, publicKey: l3 } = e3;
       return `${o3}://${l3}${t3 && i3 ? `:${i3}` : ""}@${s3}${r3 ? `:${r3}` : ""}/${n3 && `${n3}/`}${a3}`;
     }
-    function Et2(e3) {
+    function kt2(e3) {
       return { protocol: e3.protocol, publicKey: e3.publicKey || "", pass: e3.pass || "", host: e3.host, port: e3.port || "", path: e3.path || "", projectId: e3.projectId };
     }
-    function Bt2(e3) {
+    function wt2(e3) {
       let t3 = e3.getOptions(), { host: s3 } = e3.getDsn() || {}, n3;
       if (t3.orgId) n3 = String(t3.orgId);
       else if (s3) n3 = function(e4) {
-        return e4.match(Ct2)?.[1];
+        return e4.match(vt2)?.[1];
       }(s3);
       return n3;
     }
-    function St2(e3) {
+    function Et2(e3) {
       let t3 = "string" == typeof e3 ? function(e4) {
-        let t4 = kt2.exec(e4);
+        let t4 = It2.exec(e4);
         if (!t4) {
           h2(() => {
             console.error(`Invalid Sentry Dsn: ${e4}`);
@@ -14562,8 +14716,8 @@ Error:`, t4);
           let e5 = c3.match(/^\d+/);
           if (e5) c3 = e5[0];
         }
-        return Et2({ host: r3, pass: i3, path: l3, projectId: c3, port: a3, protocol: s3, publicKey: n3 });
-      }(e3) : Et2(e3);
+        return kt2({ host: r3, pass: i3, path: l3, projectId: c3, port: a3, protocol: s3, publicKey: n3 });
+      }(e3) : kt2(e3);
       if (!(!t3 || !function(e4) {
         if (!i2) return true;
         let { port: t4, projectId: s3, protocol: n3 } = e4;
@@ -14572,99 +14726,99 @@ Error:`, t4);
         }(n3) ? (f2.error(`Invalid Sentry Dsn: Invalid protocol ${n3}`), false) : t4 && isNaN(parseInt(t4, 10)) ? (f2.error(`Invalid Sentry Dsn: Invalid port ${t4}`), false) : true;
       }(t3))) return t3;
     }
-    function _t2(e3) {
+    function Bt2(e3) {
       if ("boolean" == typeof e3) return Number(e3);
       let t3 = "string" == typeof e3 ? parseFloat(e3) : e3;
       if (!("number" != typeof t3 || isNaN(t3) || t3 < 0 || t3 > 1)) return t3;
     }
-    let Qt2 = "span";
-    function xt2(e3) {
-      let { spanId: t3, traceId: s3, isRemote: n3 } = e3.spanContext(), i3 = n3 ? t3 : Tt2(e3).parent_span_id, r3 = yt2(e3).scope;
-      return { parent_span_id: i3, span_id: n3 ? r3?.getPropagationContext().propagationSpanId || Ve2() : t3, trace_id: s3 };
+    let St2 = "span";
+    function _t2(e3) {
+      let { spanId: t3, traceId: s3, isRemote: n3 } = e3.spanContext(), i3 = n3 ? t3 : Mt2(e3).parent_span_id, r3 = mt2(e3).scope;
+      return { parent_span_id: i3, span_id: n3 ? r3?.getPropagationContext().propagationSpanId || He2() : t3, trace_id: s3 };
     }
-    function Dt2(e3) {
+    function Qt2(e3) {
       if (e3 && e3.length > 0) return e3.map(({ context: { spanId: e4, traceId: t3, traceFlags: s3, ...n3 }, attributes }) => ({ span_id: e4, trace_id: t3, sampled: s3 === 1, attributes, ...n3 }));
     }
-    function Mt2(e3) {
-      return "number" == typeof e3 ? Lt2(e3) : Array.isArray(e3) ? e3[0] + e3[1] / 1e9 : e3 instanceof Date ? Lt2(e3.getTime()) : Ke2();
+    function xt2(e3) {
+      return "number" == typeof e3 ? Dt2(e3) : Array.isArray(e3) ? e3[0] + e3[1] / 1e9 : e3 instanceof Date ? Dt2(e3.getTime()) : Ge2();
     }
-    function Lt2(e3) {
+    function Dt2(e3) {
       return e3 > 9999999999 ? e3 / 1e3 : e3;
     }
-    function Tt2(e3) {
-      if (Nt2(e3)) return e3.getStaticSpanJSON();
+    function Mt2(e3) {
+      if (Pt2(e3)) return e3.getStaticSpanJSON();
       let { spanId: t3, traceId: s3 } = e3.spanContext();
-      if (Ot2(e3)) {
+      if (Rt2(e3)) {
         let { attributes: i3, startTime: r3, name: a3, endTime: o3, status: l3, links: c3 } = e3;
-        return { span_id: t3, trace_id: s3, data: i3, description: a3, parent_span_id: Rt2(e3), start_timestamp: Mt2(r3), timestamp: Mt2(o3) || void 0, status: qt2(l3), op: i3[n2.kHP], origin: i3[n2.D5], links: Dt2(c3) };
+        return { span_id: t3, trace_id: s3, data: i3, description: a3, parent_span_id: Lt2(e3), start_timestamp: xt2(r3), timestamp: xt2(o3) || void 0, status: Nt2(l3), op: i3[n2.kHP], origin: i3[n2.D5], links: Qt2(c3) };
       }
       return { span_id: t3, trace_id: s3, start_timestamp: 0, status: "ok", data: {} };
     }
-    function Rt2(e3) {
+    function Lt2(e3) {
       return "parentSpanId" in e3 ? e3.parentSpanId : "parentSpanContext" in e3 ? e3.parentSpanContext?.spanId : void 0;
     }
-    function Pt2(e3) {
-      return { ...e3, end_timestamp: e3.end_timestamp ?? e3.start_timestamp, attributes: lt2(e3.attributes), links: e3.links?.map((e4) => ({ ...e4, attributes: lt2(e4.attributes) })) };
+    function Tt2(e3) {
+      return { ...e3, end_timestamp: e3.end_timestamp ?? e3.start_timestamp, attributes: at2(e3.attributes), links: e3.links?.map((e4) => ({ ...e4, attributes: at2(e4.attributes) })) };
     }
-    function Ot2(e3) {
+    function Rt2(e3) {
       return !!e3.attributes && !!e3.startTime && !!e3.name && !!e3.endTime && !!e3.status;
     }
-    function Nt2(e3) {
+    function Pt2(e3) {
       return "function" == typeof e3.getSpanJSON;
     }
-    function Ft2(e3) {
+    function Ot2(e3) {
       let { traceFlags: t3 } = e3.spanContext();
       return t3 === 1;
     }
-    function qt2(e3) {
+    function Nt2(e3) {
       return !e3 || e3.code === 0 ? "ok" : e3.code === 1 ? "ok" : e3.message && function(e4) {
-        return e4 !== "ok" && gt2.includes(e4);
+        return e4 !== "ok" && dt2.includes(e4);
       }(e3.message) ? e3.message : "internal_error";
     }
-    let Gt2 = "_sentryRootSpan", Ut2 = Kt2;
-    function Kt2(e3) {
-      return e3[Gt2] || e3;
+    let Ft2 = "_sentryRootSpan", qt2 = Gt2;
+    function Gt2(e3) {
+      return e3[Ft2] || e3;
+    }
+    function Ut2(e3) {
+      let t3 = it2(o2());
+      return t3.getActiveSpan ? t3.getActiveSpan(e3) : ht2((e3 || lt2()).refs[St2]);
     }
     function zt2(e3) {
-      let t3 = at2(o2());
-      return t3.getActiveSpan ? t3.getActiveSpan(e3) : At2((e3 || ut2()).refs[Qt2]);
-    }
-    function Jt2(e3) {
       if ("boolean" == typeof __SENTRY_TRACING__ && !__SENTRY_TRACING__) return false;
-      let t3 = e3 || z2()?.getOptions();
+      let t3 = e3 || J2()?.getOptions();
       return !!t3 && (t3.tracesSampleRate != null || !!t3.tracesSampler);
     }
-    function Vt2(e3) {
+    function Ht2(e3) {
       f2.log(`Ignoring span ${e3.op} - ${e3.description} because it matches \`ignoreSpans\`.`);
     }
-    function jt2(e3, t3) {
+    function Jt2(e3, t3) {
       if (!t3?.length) return false;
       for (let s3 of t3) {
-        if ($t2(s3)) {
-          if (e3.description && De2(e3.description, s3)) return i2 && Vt2(e3), true;
+        if (Yt2(s3)) {
+          if (e3.description && Qe2(e3.description, s3)) return i2 && Ht2(e3), true;
           continue;
         }
         let t4 = !!s3.attributes && Object.keys(s3.attributes).length > 0;
         if (!s3.name && !s3.op && !t4) continue;
-        let n3 = !s3.name || e3.description && De2(e3.description, s3.name), r3 = !s3.op || e3.op && De2(e3.op, s3.op), a3 = !s3.attributes || Object.entries(s3.attributes).every(([t5, s4]) => Yt2(e3.attributes?.[t5], s4));
-        if (n3 && r3 && a3) return i2 && Vt2(e3), true;
+        let n3 = !s3.name || e3.description && Qe2(e3.description, s3.name), r3 = !s3.op || e3.op && Qe2(e3.op, s3.op), a3 = !s3.attributes || Object.entries(s3.attributes).every(([t5, s4]) => Vt2(e3.attributes?.[t5], s4));
+        if (n3 && r3 && a3) return i2 && Ht2(e3), true;
       }
       return false;
     }
-    function Yt2(e3, t3) {
-      return "string" == typeof e3 && ("string" == typeof t3 || t3 instanceof RegExp) ? De2(e3, t3) : Array.isArray(e3) && Array.isArray(t3) ? e3.length === t3.length && e3.every((e4, s3) => e4 === t3[s3]) : e3 === t3;
+    function Vt2(e3, t3) {
+      return "string" == typeof e3 && ("string" == typeof t3 || t3 instanceof RegExp) ? Qe2(e3, t3) : Array.isArray(e3) && Array.isArray(t3) ? e3.length === t3.length && e3.every((e4, s3) => e4 === t3[s3]) : e3 === t3;
     }
-    function Wt2(e3, t3) {
+    function jt2(e3, t3) {
       let s3 = t3.parent_span_id, n3 = t3.span_id;
       if (s3) {
         for (let t4 of e3) if (t4.parent_span_id === n3) t4.parent_span_id = s3;
       }
     }
-    function $t2(e3) {
+    function Yt2(e3) {
       return "string" == typeof e3 || e3 instanceof RegExp;
     }
-    let Zt2 = [];
-    function Xt2(e3) {
+    let Wt2 = [];
+    function $t2(e3) {
       let t3 = e3.defaultIntegrations || [], s3 = e3.integrations;
       t3.forEach((e4) => {
         e4.isDefaultInstance = true;
@@ -14683,24 +14837,24 @@ Error:`, t4);
         }), Object.values(t4);
       }(n3);
     }
-    function es2(e3, t3) {
+    function Zt2(e3, t3) {
       let s3 = {};
       return t3.forEach((t4) => {
         if (t4?.beforeSetup) t4.beforeSetup(e3);
       }), t3.forEach((t4) => {
-        if (t4) ss2(e3, t4, s3);
+        if (t4) es2(e3, t4, s3);
       }), s3;
     }
-    function ts2(e3, t3) {
+    function Xt2(e3, t3) {
       for (let s3 of t3) if (s3?.afterAllSetup) s3.afterAllSetup(e3);
     }
-    function ss2(e3, t3, s3) {
+    function es2(e3, t3, s3) {
       if (s3[t3.name]) {
         i2 && f2.log(`Integration skipped because it was already installed: ${t3.name}`);
         return;
       }
       s3[t3.name] = t3;
-      if (!Zt2.includes(t3.name) && "function" == typeof t3.setupOnce) t3.setupOnce(), Zt2.push(t3.name);
+      if (!Wt2.includes(t3.name) && "function" == typeof t3.setupOnce) t3.setupOnce(), Wt2.push(t3.name);
       if (t3.setup && "function" == typeof t3.setup) t3.setup(e3);
       if ("function" == typeof t3.preprocessEvent) {
         let s4 = t3.preprocessEvent.bind(t3);
@@ -14715,59 +14869,59 @@ Error:`, t4);
         if ("function" == typeof n3) e3.on(s4, (s5) => n3.call(t3, s5, e3));
       }), i2 && f2.log(`Integration installed: ${t3.name}`);
     }
-    function ns2(e3, t3) {
+    function ts2(e3, t3) {
       return (...s3) => {
-        let n3 = pe2(s3[0]) ? { ...s3[0] } : s3[0], i3 = e3(...s3);
+        let n3 = M2(s3[0]) ? { ...s3[0] } : s3[0], i3 = e3(...s3);
         return i3._options = n3, i3._libraryOptions = t3?.libraryOptions, i3;
       };
     }
-    let is2 = "production", rs2 = Symbol.for("sentry.nonRecordingSpan");
-    function as2(e3) {
-      return !!e3 && e3[rs2] === true;
+    let ss2 = "production", ns2 = Symbol.for("sentry.nonRecordingSpan");
+    function is2(e3) {
+      return !!e3 && e3[ns2] === true;
     }
-    let os2 = "_frozenDsc";
-    function ls2(e3, t3) {
-      let s3 = t3.getOptions(), { publicKey: n3 } = t3.getDsn() || {}, i3 = { environment: s3.environment || "production", release: s3.release, public_key: n3, trace_id: e3, org_id: Bt2(t3) };
+    let rs2 = "_frozenDsc";
+    function as2(e3, t3) {
+      let s3 = t3.getOptions(), { publicKey: n3 } = t3.getDsn() || {}, i3 = { environment: s3.environment || "production", release: s3.release, public_key: n3, trace_id: e3, org_id: wt2(t3) };
       return t3.emit("createDsc", i3), i3;
     }
-    function cs2(e3, t3) {
-      if (ct2()) return;
+    function os2(e3, t3) {
+      if (ot2()) return;
       let s3 = t3.getPropagationContext();
-      return s3.dsc || ls2(s3.traceId, e3);
+      return s3.dsc || as2(s3.traceId, e3);
     }
-    function us2(e3) {
-      let t3 = z2();
+    function ls2(e3) {
+      let t3 = J2();
       if (!t3) return {};
-      let s3 = Ut2(e3), i3 = Tt2(s3), r3 = i3.data, a3 = s3.spanContext().traceState, o3 = a3?.get("sentry.sample_rate") ?? r3["sentry.sample_rate"] ?? r3["sentry.previous_trace_sample_rate"];
+      let s3 = qt2(e3), i3 = Mt2(s3), r3 = i3.data, a3 = s3.spanContext().traceState, o3 = a3?.get("sentry.sample_rate") ?? r3["sentry.sample_rate"] ?? r3["sentry.previous_trace_sample_rate"];
       function l3(e4) {
         if ("number" == typeof o3 || "string" == typeof o3) e4.sample_rate = `${o3}`;
         return e4;
       }
-      let c3 = s3[os2];
+      let c3 = s3[rs2];
       if (c3) return l3(c3);
-      let u3 = as2(s3), p3 = u3 && s3.dropReason === "ignored";
-      if (u3 && (!Jt2(t3.getOptions()) || p3)) {
-        let e4 = yt2(s3).scope, n3 = e4 && cs2(t3, e4);
+      let u3 = is2(s3), p3 = u3 && s3.dropReason === "ignored";
+      if (u3 && (!zt2(t3.getOptions()) || p3)) {
+        let e4 = mt2(s3).scope, n3 = e4 && os2(t3, e4);
         if (n3) {
           let e5 = { ...n3 };
           if (p3) e5.sampled = "false";
           return l3(e5);
         }
       }
-      let d3 = a3?.get("sentry.dsc"), h3 = d3 && bt2(d3);
+      let d3 = a3?.get("sentry.dsc"), h3 = d3 && ft2(d3);
       if (h3) return l3(h3);
-      let g3 = ls2(e3.spanContext().traceId, t3), A3 = r3[n2.SXT], m3 = i3.description;
+      let g3 = as2(e3.spanContext().traceId, t3), A3 = r3[n2.SXT], m3 = i3.description;
       if (A3 !== "url" && m3) g3.transaction = m3;
-      if (Jt2()) {
-        let e4 = yt2(s3).scope?.getPropagationContext(), t4 = Ft2(s3);
+      if (zt2()) {
+        let e4 = mt2(s3).scope?.getPropagationContext(), t4 = Ot2(s3);
         g3.sampled = String(t4), g3.sample_rand = a3?.get("sentry.sample_rand") ?? e4?.sampleRand.toString();
         if (o3 == null && "boolean" == typeof e4?.sampled) g3.sample_rate = t4 ? "1" : "0";
       }
       return l3(g3), t3.emit("createDsc", g3, s3), g3;
     }
-    function ps2(e3, t3) {
+    function cs2(e3, t3) {
       let { extra: s3, tags: n3, attributes: i3, user: r3, contexts: a3, level: o3, sdkProcessingMetadata: l3, breadcrumbs: c3, fingerprint: u3, eventProcessors: p3, attachments: d3, propagationContext: h3, transactionName: g3 } = t3;
-      ds2(e3, "extra", s3), ds2(e3, "tags", n3), ds2(e3, "attributes", i3), ds2(e3, "user", r3), ds2(e3, "contexts", a3), e3.sdkProcessingMetadata = He2(e3.sdkProcessingMetadata, l3, 2);
+      us2(e3, "extra", s3), us2(e3, "tags", n3), us2(e3, "attributes", i3), us2(e3, "user", r3), us2(e3, "contexts", a3), e3.sdkProcessingMetadata = Ke2(e3.sdkProcessingMetadata, l3, 2);
       if (o3) e3.level = o3;
       if (g3) e3.transactionName = g3;
       if (c3.length) e3.breadcrumbs = [...e3.breadcrumbs, ...c3];
@@ -14776,71 +14930,71 @@ Error:`, t4);
       if (d3.length) e3.attachments = [...e3.attachments, ...d3];
       e3.propagationContext = { ...e3.propagationContext, ...h3 };
     }
-    function ds2(e3, t3, s3) {
-      e3[t3] = He2(e3[t3], s3, 1);
+    function us2(e3, t3, s3) {
+      e3[t3] = Ke2(e3[t3], s3, 1);
     }
-    function hs2(e3, t3) {
-      let s3 = c2("globalScope", () => new je2()).getScopeData();
-      return e3 && ps2(s3, e3.getScopeData()), t3 && ps2(s3, t3.getScopeData()), s3;
+    function ps2(e3, t3) {
+      let s3 = c2("globalScope", () => new Je2()).getScopeData();
+      return e3 && cs2(s3, e3.getScopeData()), t3 && cs2(s3, t3.getScopeData()), s3;
     }
     Symbol.for("SentryCallbackError");
-    function gs2(e3, t3, s3) {
+    function ds2(e3, t3, s3) {
       let n3;
       try {
         n3 = t3();
       } catch (t4) {
-        return As2(e3, t4, s3);
+        return hs2(e3, t4, s3);
       }
-      return he2(n3) ? n3.then(void 0, (t4) => As2(e3, t4, s3)) : n3;
+      return pe2(n3) ? n3.then(void 0, (t4) => hs2(e3, t4, s3)) : n3;
     }
-    function As2(e3, t3, s3) {
+    function hs2(e3, t3, s3) {
       return i2 && f2.error(e3, t3), s3(t3);
     }
-    function ms2(e3) {
+    function gs2(e3) {
       return !!e3 && "function" == typeof e3 && "_static" in e3 && !!e3._static;
     }
+    function As2(e3, t3) {
+      return ds2(i2 ? "The `beforeSendSpan` callback threw an error, sending the span unmodified:" : "", () => t3(e3), () => e3) || e3;
+    }
+    function ms2(e3) {
+      return Tt2({ trace_id: e3.trace_id, span_id: e3.span_id, parent_span_id: e3.parent_span_id, name: e3.description || "", start_timestamp: e3.start_timestamp, end_timestamp: e3.timestamp, status: !e3.status || e3.status === "ok" || e3.status === "cancelled" ? "ok" : "error", is_segment: false, attributes: { ...e3.data }, links: e3.links });
+    }
     function fs2(e3, t3) {
-      return gs2(i2 ? "The `beforeSendSpan` callback threw an error, sending the span unmodified:" : "", () => t3(e3), () => e3) || e3;
-    }
-    function ys2(e3) {
-      return Pt2({ trace_id: e3.trace_id, span_id: e3.span_id, parent_span_id: e3.parent_span_id, name: e3.description || "", start_timestamp: e3.start_timestamp, end_timestamp: e3.timestamp, status: !e3.status || e3.status === "ok" || e3.status === "cancelled" ? "ok" : "error", is_segment: false, attributes: { ...e3.data }, links: e3.links });
-    }
-    function bs2(e3, t3) {
       let s3 = e3.attributes ?? (e3.attributes = {});
       Object.entries(t3).forEach(([e4, t4]) => {
         if (t4 != null && !(e4 in s3)) s3[e4] = t4;
       });
     }
-    function vs2(e3) {
+    function ys2(e3) {
       return e3.getOptions().traceLifecycle === "stream";
     }
-    function Is2(e3) {
+    function bs2(e3) {
       if ("object" == typeof e3 && "function" == typeof e3.unref) e3.unref();
       return e3;
     }
-    function Cs2(e3) {
+    function vs2(e3) {
       let t3 = l2(r2);
       return t3.encodePolyfill ? t3.encodePolyfill(e3) : new TextEncoder().encode(e3);
     }
-    function ks2(e3, t3 = []) {
+    function Is2(e3, t3 = []) {
       return [e3, t3];
     }
-    function ws2(e3, t3) {
+    function Cs2(e3, t3) {
       let [s3, n3] = e3;
       return [s3, [...n3, t3]];
     }
-    function Es2(e3, t3) {
+    function ks2(e3, t3) {
       let s3 = e3[1];
       for (let e4 of s3) if (t3(e4, e4[0].type)) return true;
       return false;
     }
-    function Bs2(e3, t3) {
-      return Es2(e3, (e4, s3) => t3.includes(s3));
+    function ws2(e3, t3) {
+      return ks2(e3, (e4, s3) => t3.includes(s3));
     }
-    function Ss2(e3) {
+    function Es2(e3) {
       let [t3, s3] = e3, n3 = JSON.stringify(t3);
       function i3(e4) {
-        "string" == typeof n3 ? n3 = "string" == typeof e4 ? n3 + e4 : [Cs2(n3), e4] : n3.push("string" == typeof e4 ? Cs2(e4) : e4);
+        "string" == typeof n3 ? n3 = "string" == typeof e4 ? n3 + e4 : [vs2(n3), e4] : n3.push("string" == typeof e4 ? vs2(e4) : e4);
       }
       for (let e4 of s3) {
         let [t4, s4] = e4;
@@ -14853,7 +15007,7 @@ ${JSON.stringify(t4)}
           try {
             e5 = JSON.stringify(s4);
           } catch {
-            e5 = JSON.stringify(we2(s4));
+            e5 = JSON.stringify(Ce2(s4));
           }
           i3(e5);
         }
@@ -14864,69 +15018,69 @@ ${JSON.stringify(t4)}
         return t4;
       }(n3);
     }
-    function _s2(e3) {
-      let t3 = "string" == typeof e3.data ? Cs2(e3.data) : e3.data;
+    function Bs2(e3) {
+      let t3 = "string" == typeof e3.data ? vs2(e3.data) : e3.data;
       return [{ type: "attachment", length: t3.length, filename: e3.filename, content_type: e3.contentType, attachment_type: e3.attachmentType }, t3];
     }
-    let Qs2 = { sessions: "session", event: "error", client_report: "internal", user_report: "default", replay_event: "replay", replay_recording: "replay", check_in: "monitor", raw_security: "security", log: "log_item", metric: "trace_metric" };
-    function xs2(e3) {
-      return e3 in Qs2 ? Qs2[e3] : e3;
+    let Ss2 = { sessions: "session", event: "error", client_report: "internal", user_report: "default", replay_event: "replay", replay_recording: "replay", check_in: "monitor", raw_security: "security", log: "log_item", metric: "trace_metric" };
+    function _s2(e3) {
+      return e3 in Ss2 ? Ss2[e3] : e3;
     }
-    function H2(e3) {
+    function Qs2(e3) {
       if (!e3?.sdk) return;
       let { name, version } = e3.sdk;
       return { name, version };
     }
-    function Ds2(e3, t3, s3, n3) {
+    function xs2(e3, t3, s3, n3) {
       let i3 = e3.sdkProcessingMetadata?.dynamicSamplingContext;
-      return { event_id: e3.event_id, sent_at: new Date(P2()).toISOString(), ...t3 && { sdk: t3 }, ...!!s3 && n3 && { dsn: wt(n3) }, ...i3 && { trace: i3 } };
+      return { event_id: e3.event_id, sent_at: new Date(N2()).toISOString(), ...t3 && { sdk: t3 }, ...!!s3 && n3 && { dsn: Ct(n3) }, ...i3 && { trace: i3 } };
     }
-    function Ms2(e3) {
+    function Ds2(e3) {
       return e3 === "replay_event" ? "replay" : e3 || "error";
     }
-    function Ls2() {
+    function V2() {
       return "npm";
     }
-    function Ts2() {
+    function Ms2() {
       return typeof window < "u" && (!(!(typeof __SENTRY_BROWSER_BUNDLE__ < "u" && !!__SENTRY_BROWSER_BUNDLE__) && Object.prototype.toString.call(typeof process < "u" ? process : 0) === "[object process]") || r2.process?.type === "renderer");
     }
-    function Rs2(e3, t3) {
+    function Ls2(e3, t3) {
       let s3 = t3.getDataCollectionOptions().userInfo ? "auto" : "never";
-      return [{ type: "span", item_count: e3.length, content_type: "application/vnd.sentry.items.span.v2+json" }, { version: 2, ingest_settings: Ts2() ? { infer_ip: s3, infer_user_agent: s3 } : void 0, items: e3 }];
+      return [{ type: "span", item_count: e3.length, content_type: "application/vnd.sentry.items.span.v2+json" }, { version: 2, ingest_settings: Ms2() ? { infer_ip: s3, infer_user_agent: s3 } : void 0, items: e3 }];
     }
-    let Ps2 = /* @__PURE__ */ new WeakMap();
-    function Os2(e3) {
-      return Q2(e3) ? void 0 : e3;
+    let Ts2 = /* @__PURE__ */ new WeakMap();
+    function Rs2(e3) {
+      return D2(e3) ? void 0 : e3;
     }
     Symbol("SentryScopeBoundListeners");
-    let Fs2 = "[Filtered]", qs2 = ["auth", "token", "secret", "session", "password", "passwd", "pwd", "key", "jwt", "bearer", "sso", "saml", "csrf", "xsrf", "credentials", "sid", "identity", "set-cookie", "cookie"];
-    function Gs2(e3, t3, s3) {
+    let Os2 = "[Filtered]", Ns2 = ["auth", "token", "secret", "session", "password", "passwd", "pwd", "key", "jwt", "bearer", "sso", "saml", "csrf", "xsrf", "credentials", "sid", "identity", "set-cookie", "cookie"];
+    function Fs2(e3, t3, s3) {
       if (t3 === false) return true;
       let n3 = e3.toLowerCase();
       if (function(e4, t4) {
         return t4.some((t5) => e4.includes(t5));
-      }(n3, s3 != null ? [...qs2, ...s3] : qs2)) return true;
+      }(n3, s3 != null ? [...Ns2, ...s3] : Ns2)) return true;
       if (t3 === true) return false;
       let i3 = ("deny" in t3 ? t3.deny : t3.allow).some((e4) => n3.includes(e4.toLowerCase()));
       return "deny" in t3 ? i3 : !i3;
     }
-    function Us2(e3, t3, s3) {
+    function qs2(e3, t3, s3) {
       if (t3 === false) return {};
       let n3 = {};
-      for (let [i3, r3] of Object.entries(e3)) n3[i3] = Gs2(i3, t3, s3) ? Fs2 : r3;
+      for (let [i3, r3] of Object.entries(e3)) n3[i3] = Fs2(i3, t3, s3) ? Os2 : r3;
       return n3;
     }
-    function Ks2(e3) {
-      return new zs2((t3) => {
+    function Gs2(e3) {
+      return new Ks2((t3) => {
         t3(e3);
       });
     }
-    function J2(e3) {
-      return new zs2((t3, s3) => {
+    function Us2(e3) {
+      return new Ks2((t3, s3) => {
         s3(e3);
       });
     }
-    var zs2 = class e3 {
+    var Ks2 = class e3 {
       constructor(e4) {
         this._state = 0, this._handlers = [], this._runExecutor(e4);
       }
@@ -14980,7 +15134,7 @@ ${JSON.stringify(t4)}
       _runExecutor(e4) {
         let t3 = (e5, t4) => {
           if (this._state === 0) {
-            if (he2(t4)) {
+            if (pe2(t4)) {
               t4.then(s3, n3);
               return;
             }
@@ -14998,32 +15152,32 @@ ${JSON.stringify(t4)}
         }
       }
     };
-    function Hs2(e3, t3, s3, n3, r3) {
+    function zs2(e3, t3, s3, n3, r3) {
       let a3 = s3[n3];
       if (!e3 || !a3) return e3;
-      let o3 = `Event processor "${a3.id || "?"}"`, l3 = false, c3 = gs2(i2 ? `${o3} threw an error, dropping event:` : "", () => a3({ ...e3 }, t3), () => (l3 = true, null));
-      return i2 && c3 === null && f2.log(`${o3} dropped event`), he2(c3) ? c3.then((e4) => e4 ? Hs2(e4, t3, s3, n3 + 1, r3) : (r3?.(l3 ? "callback_error" : "event_processor"), null)) : c3 ? Hs2(c3, t3, s3, n3 + 1, r3) : (r3?.(l3 ? "callback_error" : "event_processor"), null);
+      let o3 = `Event processor "${a3.id || "?"}"`, l3 = false, c3 = ds2(i2 ? `${o3} threw an error, dropping event:` : "", () => a3({ ...e3 }, t3), () => (l3 = true, null));
+      return i2 && c3 === null && f2.log(`${o3} dropped event`), pe2(c3) ? c3.then((e4) => e4 ? zs2(e4, t3, s3, n3 + 1, r3) : (r3?.(l3 ? "callback_error" : "event_processor"), null)) : c3 ? zs2(c3, t3, s3, n3 + 1, r3) : (r3?.(l3 ? "callback_error" : "event_processor"), null);
     }
-    let Js2, Vs2, V2, js2;
-    function Ys2(e3) {
+    let Hs2, Js2, Vs2, js2;
+    function Ys(e3) {
       let t3 = r2._sentryDebugIds, s3 = r2._debugIds;
       if (!t3 && !s3) return {};
       let n3 = t3 ? Object.keys(t3) : [], i3 = s3 ? Object.keys(s3) : [];
-      if (js2 && n3.length === Vs2 && i3.length === V2) return js2;
-      Vs2 = n3.length, V2 = i3.length, js2 = {};
-      if (!Js2) Js2 = {};
+      if (js2 && n3.length === Js2 && i3.length === Vs2) return js2;
+      Js2 = n3.length, Vs2 = i3.length, js2 = {};
+      if (!Hs2) Hs2 = {};
       let a3 = (t4, s4) => {
         for (let n4 of t4) {
-          let t5 = s4[n4], i4 = Js2?.[n4];
+          let t5 = s4[n4], i4 = Hs2?.[n4];
           if (i4 && js2 && t5) {
             js2[i4[0]] = t5;
-            if (Js2) Js2[n4] = [i4[0], t5];
+            if (Hs2) Hs2[n4] = [i4[0], t5];
           } else if (t5) {
             let s5 = e3(n4);
             for (let e4 = s5.length - 1; e4 >= 0; e4--) {
               let i5 = s5[e4]?.filename;
-              if (i5 && js2 && Js2) {
-                js2[i5] = t5, Js2[n4] = [i5, t5];
+              if (i5 && js2 && Hs2) {
+                js2[i5] = t5, Hs2[n4] = [i5, t5];
                 break;
               }
             }
@@ -15034,10 +15188,10 @@ ${JSON.stringify(t4)}
       if (s3) a3(i3, s3);
       return js2;
     }
-    function Ws2(e3) {
+    function Ws(e3) {
       return e3.data?.__sentry__ === true;
     }
-    function j2(e3) {
+    function j(e3) {
       let t3 = [];
       if (e3.message) t3.push(e3.message);
       try {
@@ -15047,24 +15201,24 @@ ${JSON.stringify(t4)}
       }
       return t3;
     }
-    function $s2(e3, t3, s3, n3, i3, r3) {
-      let { normalizeDepth: a3 = 3, normalizeMaxBreadth: o3 = 1e3 } = e3, l3 = { ...t3, event_id: t3.event_id || s3.event_id || Te2(), timestamp: t3.timestamp || U2() }, c3 = s3.integrations || e3.integrations.map((e4) => e4.name);
+    function $s(e3, t3, s3, n3, i3, r3) {
+      let { normalizeDepth: a3 = 3, normalizeMaxBreadth: o3 = 1e3 } = e3, l3 = { ...t3, event_id: t3.event_id || s3.event_id || Me2(), timestamp: t3.timestamp || z2() }, c3 = s3.integrations || e3.integrations.map((e4) => e4.name);
       !function(e4, t4) {
         let { environment: s4, release: n4, dist: i4, maxValueLength: r4 } = t4;
         e4.environment = e4.environment || s4 || "production";
         if (!e4.release && n4) e4.release = n4;
         if (!e4.dist && i4) e4.dist = i4;
         let a4 = e4.request;
-        if (a4?.url && r4) a4.url = Qe(a4.url, r4);
+        if (a4?.url && r4) a4.url = Se(a4.url, r4);
         if (r4) e4.exception?.values?.forEach((e5) => {
-          if (e5.value) e5.value = Qe(e5.value, r4);
+          if (e5.value) e5.value = Se(e5.value, r4);
         });
       }(l3, e3), function(e4, t4) {
         if (t4.length > 0) e4.sdk = e4.sdk || {}, e4.sdk.integrations = [...e4.sdk.integrations || [], ...t4];
       }(l3, c3);
       if (i3) i3.emit("applyFrameMetadata", t3);
       if (t3.type === void 0) !function(e4, t4) {
-        let s4 = Ys2(t4);
+        let s4 = Ys(t4);
         e4.exception?.values?.forEach((e5) => {
           e5.stacktrace?.frames?.forEach((e6) => {
             if (e6.filename) e6.debug_id = s4[e6.filename];
@@ -15073,14 +15227,14 @@ ${JSON.stringify(t4)}
       }(l3, e3.stackParser);
       let u3 = function(e4, t4) {
         if (!t4) return e4;
-        let s4 = e4 ? e4.clone() : new je2();
+        let s4 = e4 ? e4.clone() : new Je2();
         return s4.update(t4), s4;
       }(n3, s3.captureContext);
       if (s3.mechanism) !function(e4, t4) {
         let s4 = e4.exception?.values, n4 = s4?.find((e5) => e5.mechanism?.exception_id === 0) ?? s4?.[0];
-        n4 && Pe2(n4, t4);
+        n4 && Te2(n4, t4);
       }(l3, s3.mechanism);
-      let p3 = i3 ? i3.getEventProcessors() : [], d3 = hs2(r3, u3), h3 = [...s3.attachments || [], ...d3.attachments];
+      let p3 = i3 ? i3.getEventProcessors() : [], d3 = ps2(r3, u3), h3 = [...s3.attachments || [], ...d3.attachments];
       if (h3.length) s3.attachments = h3;
       !function(e4, t4) {
         let { fingerprint: s4, breadcrumbs: n4, sdkProcessingMetadata: i4 } = t4;
@@ -15103,29 +15257,29 @@ ${JSON.stringify(t4)}
           e5.sdkProcessingMetadata = { ...e5.sdkProcessingMetadata, ...t5 };
         }(e4, i4);
       }(l3, d3);
-      let g3 = zt2(u3);
+      let g3 = Ut2(u3);
       if (g3) !function(e4, t4) {
-        e4.contexts = { trace: xt2(t4), ...e4.contexts }, e4.sdkProcessingMetadata = { dynamicSamplingContext: us2(t4), ...e4.sdkProcessingMetadata };
-        let s4 = Tt2(Ut2(t4)).description;
+        e4.contexts = { trace: _t2(t4), ...e4.contexts }, e4.sdkProcessingMetadata = { dynamicSamplingContext: ls2(t4), ...e4.sdkProcessingMetadata };
+        let s4 = Mt2(qt2(t4)).description;
         if (s4 && !e4.transaction && e4.type === "transaction") e4.transaction = s4;
       }(l3, g3);
       !function(e4, t4, s4) {
-        let n4 = Os2(t4.originalException), i4 = n4 && Ps2.get(n4);
+        let n4 = Rs2(t4.originalException), i4 = n4 && Ts2.get(n4);
         if (!i4) return;
         let r4 = e4.contexts?.trace;
-        (r4?.trace_id ?? (s4 && ht2(s4).trace_id)) !== i4.trace_id || (e4.contexts = { ...e4.contexts, trace: { ...r4, ...i4 } });
+        (r4?.trace_id ?? (s4 && pt2(s4).trace_id)) !== i4.trace_id || (e4.contexts = { ...e4.contexts, trace: { ...r4, ...i4 } });
       }(l3, s3, u3);
       let A3 = [...p3, ...d3.eventProcessors], m3 = t3.type === "transaction", f3 = t3.spans?.length || 0;
-      return (Ws2(s3) ? Ks2(l3) : function(e4, t4, s4, n4 = 0, i4) {
+      return (Ws(s3) ? Gs2(l3) : function(e4, t4, s4, n4 = 0, i4) {
         try {
-          let r4 = Hs2(t4, s4, e4, n4, i4);
-          return he2(r4) ? r4 : Ks2(r4);
+          let r4 = zs2(t4, s4, e4, n4, i4);
+          return pe2(r4) ? r4 : Gs2(r4);
         } catch (e5) {
-          return J2(e5);
+          return Us2(e5);
         }
       }(A3, l3, s3, 0, (e4) => {
         if (i3) {
-          i3.recordDroppedEvent(e4, Ms2(t3.type));
+          i3.recordDroppedEvent(e4, Ds2(t3.type));
           if (m3) i3.recordDroppedEvent(e4, "span", 1 + f3);
         }
       })).then((e4) => {
@@ -15154,69 +15308,69 @@ ${JSON.stringify(t4)}
         }(e4);
         return "number" == typeof a3 && a3 > 0 ? function(e5, t4, s4) {
           if (!e5) return null;
-          let n4 = { ...e5, ...e5.breadcrumbs && { breadcrumbs: e5.breadcrumbs.map((e6) => ({ ...e6, ...e6.data && { data: we2(e6.data, t4, s4) } })) }, ...e5.user && { user: we2(e5.user, t4, s4) }, ...e5.contexts && { contexts: we2(e5.contexts, t4, s4) }, ...e5.extra && { extra: we2(e5.extra, t4, s4) } };
+          let n4 = { ...e5, ...e5.breadcrumbs && { breadcrumbs: e5.breadcrumbs.map((e6) => ({ ...e6, ...e6.data && { data: Ce2(e6.data, t4, s4) } })) }, ...e5.user && { user: Ce2(e5.user, t4, s4) }, ...e5.contexts && { contexts: Ce2(e5.contexts, t4, s4) }, ...e5.extra && { extra: Ce2(e5.extra, t4, s4) } };
           if (e5.contexts?.trace && n4.contexts) {
             n4.contexts.trace = e5.contexts.trace;
-            if (e5.contexts.trace.data) n4.contexts.trace.data = we2(e5.contexts.trace.data, t4, s4);
+            if (e5.contexts.trace.data) n4.contexts.trace.data = Ce2(e5.contexts.trace.data, t4, s4);
           }
-          if (e5.spans) n4.spans = e5.spans.map((e6) => ({ ...e6, ...e6.data && { data: we2(e6.data, t4, s4) } }));
-          if (e5.contexts?.flags && n4.contexts) n4.contexts.flags = we2(e5.contexts.flags, 3, s4);
+          if (e5.spans) n4.spans = e5.spans.map((e6) => ({ ...e6, ...e6.data && { data: Ce2(e6.data, t4, s4) } }));
+          if (e5.contexts?.flags && n4.contexts) n4.contexts.flags = Ce2(e5.contexts.flags, 3, s4);
           return n4;
         }(e4, a3, o3) : e4;
       });
     }
-    let Zs2 = ["user", "level", "extra", "contexts", "tags", "fingerprint", "propagationContext"];
-    function Xs2(e3, t3) {
-      return ut2().captureException(e3, function(e4) {
+    let Zs = ["user", "level", "extra", "contexts", "tags", "fingerprint", "propagationContext"];
+    function Xs(e3, t3) {
+      return lt2().captureException(e3, function(e4) {
         if (e4) {
-          return e4 instanceof je2 || "function" == typeof e4 || Object.keys(e4).some((e5) => Zs2.includes(e5)) ? { captureContext: e4 } : e4;
+          return e4 instanceof Je2 || "function" == typeof e4 || Object.keys(e4).some((e5) => Zs.includes(e5)) ? { captureContext: e4 } : e4;
         }
       }(t3));
     }
-    function en2(e3, t3) {
-      return ut2().captureEvent(e3, t3);
+    function en(e3, t3) {
+      return lt2().captureEvent(e3, t3);
     }
-    function tn2(e3, t3) {
-      pt2().setContext(e3, t3);
+    function tn(e3, t3) {
+      ct2().setContext(e3, t3);
     }
-    function sn2() {
-      return pt2().lastEventId();
+    function sn() {
+      return ct2().lastEventId();
     }
-    function nn2() {
-      let e3 = z2();
+    function nn() {
+      let e3 = J2();
       return e3?.getOptions().enabled !== false && !!e3?.getTransport();
     }
-    function rn2(e3) {
-      let t3 = pt2(), { user } = hs2(t3, ut2()), s3 = r2.navigator?.userAgent;
+    function rn(e3) {
+      let t3 = ct2(), { user } = ps2(t3, lt2()), s3 = r2.navigator?.userAgent;
       if (s3) {
-        let e4 = z2()?.getDataCollectionOptions().httpHeaders.request ?? true;
-        s3 = Us2({ "User-Agent": s3 }, e4)["User-Agent"];
+        let e4 = J2()?.getDataCollectionOptions().httpHeaders.request ?? true;
+        s3 = qs2({ "User-Agent": s3 }, e4)["User-Agent"];
       }
       let n3 = function(e4) {
-        let t4 = Ke2(), s4 = { sid: Te2(), init: true, timestamp: t4, started: t4, duration: 0, status: "ok", errors: 0, ignoreDuration: false, toJSON: () => function(e5) {
+        let t4 = Ge2(), s4 = { sid: Me2(), init: true, timestamp: t4, started: t4, duration: 0, status: "ok", errors: 0, ignoreDuration: false, toJSON: () => function(e5) {
           return { sid: `${e5.sid}`, init: e5.init, started: new Date(e5.started * 1e3).toISOString(), timestamp: new Date(e5.timestamp * 1e3).toISOString(), status: e5.status, errors: e5.errors, did: "number" == typeof e5.did || "string" == typeof e5.did ? `${e5.did}` : void 0, duration: e5.duration, abnormal_mechanism: e5.abnormal_mechanism, attrs: { release: e5.release, environment: e5.environment, ip_address: e5.ipAddress, user_agent: e5.userAgent } };
         }(s4) };
-        if (e4) ze2(s4, e4);
+        if (e4) Ue2(s4, e4);
         return s4;
       }({ user, userAgent: s3, ...e3 }), i3 = t3.getSession();
-      if (i3?.status === "ok") ze2(i3, { status: "exited" });
-      return an2(), t3.setSession(n3), n3;
+      if (i3?.status === "ok") Ue2(i3, { status: "exited" });
+      return an(), t3.setSession(n3), n3;
     }
-    function an2() {
-      let e3 = pt2(), t3 = ut2().getSession() || e3.getSession();
+    function an() {
+      let e3 = ct2(), t3 = lt2().getSession() || e3.getSession();
       if (t3) !function(e4) {
         let t4 = {};
         if (e4.status === "ok") t4 = { status: "exited" };
-        ze2(e4, t4);
+        Ue2(e4, t4);
       }(t3);
-      on2(), e3.setSession();
+      on(), e3.setSession();
     }
-    function on2() {
-      let e3 = pt2(), t3 = z2(), s3 = e3.getSession();
+    function on() {
+      let e3 = ct2(), t3 = J2(), s3 = e3.getSession();
       if (s3 && t3) t3.captureSession(s3);
     }
-    function ln2(e3 = false) {
-      e3 ? an2() : on2();
+    function ln(e3 = false) {
+      e3 ? an() : on();
     }
   }, 536(e2, t2, s2) {
     s2.d(t2, { c3: () => d2, fW: () => g2, lA: () => A2, Kw: () => f2 });
@@ -15322,24 +15476,24 @@ ${JSON.stringify(t4)}
     return e[n2](r2, r2.exports, s), r2.exports;
   }
   s.m = e;
-  var Zs = Symbol("webpack queues"), Xs = Symbol("webpack exports"), en = Symbol("webpack error"), tn = (e2) => {
+  var Os = Symbol("webpack queues"), Ns = Symbol("webpack exports"), Fs = Symbol("webpack error"), qs = (e2) => {
     if (e2?.d < 1) e2.d = 1, e2.forEach((e3) => e3.r--), e2.forEach((e3) => e3.r-- ? e3.r++ : e3());
-  }, sn = (e2) => e2.map((e3) => {
+  }, Gs = (e2) => e2.map((e3) => {
     if (e3 && "object" == typeof e3) {
-      if (e3[Zs]) return e3;
+      if (e3[Os]) return e3;
       if (e3.then) {
         var t2 = [];
         t2.d = 0, e3.then((e4) => {
-          s2[Xs] = e4, tn(t2);
+          s2[Ns] = e4, qs(t2);
         }, (e4) => {
-          s2[en] = e4, tn(t2);
+          s2[Fs] = e4, qs(t2);
         });
         var s2 = {};
-        return s2[Zs] = (e4) => e4(t2), s2;
+        return s2[Os] = (e4) => e4(t2), s2;
       }
     }
-    return { [Zs]: (e4) => {
-    }, [Xs]: e3 };
+    return { [Os]: (e4) => {
+    }, [Ns]: e3 };
   });
   s.a = (e2, t2, s2) => {
     var n2, a2, o2, l2;
@@ -15347,19 +15501,19 @@ ${JSON.stringify(t4)}
     var i2 = /* @__PURE__ */ new Set(), r2 = e2.exports, c2 = new Promise((e3, t3) => {
       l2 = t3, o2 = e3;
     });
-    c2[Xs] = r2, c2[Zs] = (e3) => (n2 && e3(n2), i2.forEach(e3), c2.catch((e4) => {
+    c2[Ns] = r2, c2[Os] = (e3) => (n2 && e3(n2), i2.forEach(e3), c2.catch((e4) => {
     })), e2.exports = c2, t2((e3) => {
-      a2 = sn(e3);
+      a2 = Gs(e3);
       var t3, s3 = () => a2.map((e4) => {
-        if (e4[en]) throw e4[en];
-        return e4[Xs];
+        if (e4[Fs]) throw e4[Fs];
+        return e4[Ns];
       }), r3 = new Promise((e4) => {
         (t3 = () => (n2 || ((n2 = []).d = 0), e4(s3))).r = 0;
         var r4 = (e5) => e5 !== n2 && !i2.has(e5) && (i2.add(e5), e5 && !e5.d && (t3.r++, e5.push(t3)));
-        a2.forEach((e5) => e5[Zs](r4));
+        a2.forEach((e5) => e5[Os](r4));
       });
       return t3.r ? r3 : s3();
-    }, (e3) => (e3 ? l2(c2[en] = e3) : o2(r2), tn(n2))), n2?.d < 0 && (n2.d = 0);
+    }, (e3) => (e3 ? l2(c2[Fs] = e3) : o2(r2), qs(n2))), n2?.d < 0 && (n2.d = 0);
   }, s.d = (e2, t2) => {
     if (Array.isArray(t2)) {
       var n2 = 0;
@@ -15371,7 +15525,7 @@ ${JSON.stringify(t4)}
   }, s.f = {}, s.e = (e2) => {
     var t2 = [];
     return s.f.j(e2, t2), Promise.all(t2);
-  }, s.u = (e2) => "assets/js/" + e2 + "." + { 307: "3e8bb6cf", 515: "8131b27b", 579: "0c6d8724", 615: "696d65c6", 760: "2a302e5c", 845: "8ae11059" }[e2] + ".js", s.g = function() {
+  }, s.u = (e2) => "assets/js/" + e2 + "." + { 307: "dbc01f95", 515: "edbd020d", 579: "d7e188fc", 615: "f9012830", 760: "0322ff9f", 845: "8ae11059" }[e2] + ".js", s.g = function() {
     if ("object" == typeof globalThis) return globalThis;
     try {
       return this || Function("return this")();
@@ -15379,10 +15533,10 @@ ${JSON.stringify(t4)}
       if ("object" == typeof window) return window;
     }
   }(), s.o = (e2, t2) => Object.prototype.hasOwnProperty.call(e2, t2);
-  var nn = {};
+  var Us = {};
   s.l = (e2, t2, n2, i2) => {
-    if (nn[e2]) {
-      nn[e2].push(t2);
+    if (Us[e2]) {
+      Us[e2].push(t2);
       return;
     }
     var r2, a2;
@@ -15401,33 +15555,33 @@ ${JSON.stringify(t4)}
       if (s.nc) r2.setAttribute("nonce", s.nc);
       r2.src = e2;
     }
-    nn[e2] = [t2];
+    Us[e2] = [t2];
     var u2 = (t3, s2) => {
       r2.onerror = r2.onload = null, clearTimeout(p2);
-      var n3 = nn[e2];
-      delete nn[e2], n3?.forEach((e3) => e3(s2)), r2.parentNode?.removeChild(r2);
+      var n3 = Us[e2];
+      delete Us[e2], n3?.forEach((e3) => e3(s2)), r2.parentNode?.removeChild(r2);
       if (t3) return t3(s2);
     }, p2 = setTimeout(u2.bind(0, 0, { type: "timeout", target: r2 }), 12e4);
     r2.onerror = u2.bind(0, r2.onerror), r2.onload = u2.bind(0, r2.onload), a2 && document.head.appendChild(r2);
   }, s.r = (e2) => Object.defineProperties(e2, { [Symbol.toStringTag]: { value: "Module" }, __esModule: { value: true } });
-  var rn, an = "../../";
+  var Ks, zs = "../../";
   if (typeof document < "u") {
-    var on = document.currentScript;
-    rn = on && /^script$/i.test(on.tagName) && on.src || (an = "", document.baseURI);
-  } else if (typeof importScripts < "u") rn = location + "";
-  if (!rn) throw Error("Automatic publicPath is not supported in this browser");
-  s.p = rn.replace(/^blob:|[?#].*$/g, "").replace(/\/[^/]+$/, "/") + an, s.b = typeof document < "u" && "string" == typeof document.baseURI && document.baseURI || self.location.href;
-  var ln = { 621: 0 };
+    var Hs = document.currentScript;
+    Ks = Hs && /^script$/i.test(Hs.tagName) && Hs.src || (zs = "", document.baseURI);
+  } else if (typeof importScripts < "u") Ks = location + "";
+  if (!Ks) throw Error("Automatic publicPath is not supported in this browser");
+  s.p = Ks.replace(/^blob:|[?#].*$/g, "").replace(/\/[^/]+$/, "/") + zs, s.b = typeof document < "u" && "string" == typeof document.baseURI && document.baseURI || self.location.href;
+  var Js = { 621: 0 };
   s.f.j = (e2, t2) => {
-    var n2 = s.o(ln, e2) ? ln[e2] : void 0;
+    var n2 = s.o(Js, e2) ? Js[e2] : void 0;
     if (n2 !== 0) if (n2) t2.push(n2[2]);
     else {
-      var i2 = new Promise((t3, s2) => n2 = ln[e2] = [t3, s2]);
+      var i2 = new Promise((t3, s2) => n2 = Js[e2] = [t3, s2]);
       t2.push(n2[2] = i2);
       var r2 = Error();
       s.l(s.p + s.u(e2), (t3) => {
-        if (s.o(ln, e2)) {
-          if ((n2 = ln[e2]) !== 0) ln[e2] = void 0;
+        if (s.o(Js, e2)) {
+          if ((n2 = Js[e2]) !== 0) Js[e2] = void 0;
           if (n2) {
             var i3 = t3 && (t3.type === "load" ? "missing" : t3.type), a2 = t3?.target?.src;
             r2.message = "Loading chunk " + e2 + " failed.\n(" + i3 + ": " + a2 + ")", r2.name = "ChunkLoadError", r2.type = i3, r2.request = a2, r2.event = t3, n2[1](r2);
@@ -15436,21 +15590,21 @@ ${JSON.stringify(t4)}
       }, "chunk-" + e2, e2);
     }
   };
-  var cn = (e2, t2) => {
+  var Vs = (e2, t2) => {
     let [n2, i2, r2] = t2;
     var a2, o2;
-    if (n2.some((e3) => ln[e3] !== 0)) {
+    if (n2.some((e3) => Js[e3] !== 0)) {
       for (a2 in i2) if (s.o(i2, a2)) s.m[a2] = i2[a2];
       if (r2) r2(s);
     }
     if (e2) e2(t2);
     for (o2 of n2) {
-      if (s.o(ln, o2) && ln[o2]) ln[o2][0]();
-      ln[o2] = 0;
+      if (s.o(Js, o2) && Js[o2]) Js[o2][0]();
+      Js[o2] = 0;
     }
-  }, un = self.webpackChunk;
-  if (!Array.isArray(un)) un = self.webpackChunk = [];
-  un.forEach(cn.bind(0, 0)), un.push = cn.bind(0, un.push.bind(un));
+  }, js = self.webpackChunk;
+  if (!Array.isArray(js)) js = self.webpackChunk = [];
+  js.forEach(Vs.bind(0, 0)), js.push = Vs.bind(0, js.push.bind(js));
   var n = s(536), i = s(181), r = s(269);
   function a(e2) {
     let t2 = e2.protocol ? `${e2.protocol}:` : "", s2 = e2.port ? `:${e2.port}` : "";
@@ -15914,15 +16068,15 @@ Reason: ${e3}`);
       return (t3 >>> 0).toString(36);
     }((0, i.Bn)(t2))}`;
   }
-  function re(e2) {
+  function _(e2) {
     let t2 = (e2?.startsWith("./") ? e2.slice(1) : e2 ?? "").replace(/\/$/, "");
     return !t2 || t2.startsWith("/") ? t2 : `/${t2}`;
   }
-  let ae = "sentry-release", oe = 100;
-  function _(e2, t2) {
+  let re = "sentry-release", ae = 100;
+  function Q(e2, t2) {
     let s2 = (0, i.Lr)(), n2 = (0, i.Vr)();
     if (!s2) return;
-    let { beforeBreadcrumb: r2 = null, maxBreadcrumbs: a2 = oe } = s2.getOptions();
+    let { beforeBreadcrumb: r2 = null, maxBreadcrumbs: a2 = ae } = s2.getOptions();
     if (a2 <= 0) return;
     let o2 = { timestamp: (0, i.si)(), ...e2 }, l2 = r2 ? (0, i.Wt)(i.Oa ? "The `beforeBreadcrumb` callback threw an error, dropping the breadcrumb:" : "", () => (0, i.xa)(() => r2(o2, t2)), () => null) : o2;
     if (l2 !== null) {
@@ -15930,13 +16084,13 @@ Reason: ${e3}`);
       n2.addBreadcrumb(l2, a2);
     }
   }
-  let le = "__sentry_fetch_stack__";
-  function ce(e2) {
-    let t2 = e2[le];
+  let oe = "__sentry_fetch_stack__";
+  function le(e2) {
+    let t2 = e2[oe];
     if ("string" == typeof t2) return t2;
   }
-  let ue = "__sentry_fetch_url_host__";
-  function Q(e2) {
+  let ce = "__sentry_fetch_url_host__";
+  function D(e2) {
     let t2 = function(e3) {
       if ("string" == typeof e3) return e3;
       if (e3 == null) return "";
@@ -15947,14 +16101,14 @@ Reason: ${e3}`);
       }
       return (0, i.ki)(void 0, e3);
     }(e2.message), s2 = function(e3) {
-      let t3 = (0, i.qi)(e3) ? e3[ue] : void 0;
+      let t3 = (0, i.qi)(e3) ? e3[ce] : void 0;
       if ("string" == typeof t3) return t3;
     }(e2);
     return s2 ? `${t2} (${s2})` : t2;
   }
-  let pe = i.Da;
-  function D() {
-    if (!("fetch" in pe)) return false;
+  let M = i.Da;
+  function L() {
+    if (!("fetch" in M)) return false;
     try {
       new Headers(), new Request("data:,"), new Response();
       return true;
@@ -15962,23 +16116,23 @@ Reason: ${e3}`);
       return false;
     }
   }
-  function de(e2) {
+  function ue(e2) {
     return e2 && /^function\s+\w+\(\)\s+\{\s+\[native code\]\s+\}$/.test(e2.toString());
   }
-  function he(e2) {
+  function pe(e2) {
     let t2 = (0, i.la)("fetch", e2);
-    return (0, i.ua)("fetch", () => ge()), t2;
+    return (0, i.ua)("fetch", () => de()), t2;
   }
-  function ge(e2) {
+  function de(e2) {
     (0, i._t)() && !function() {
       if ("string" == typeof EdgeRuntime) return true;
-      if (!D()) return false;
-      if (de(pe.fetch)) return true;
-      let e3 = false, t2 = pe.document;
+      if (!L()) return false;
+      if (ue(M.fetch)) return true;
+      let e3 = false, t2 = M.document;
       if (t2 && "function" == typeof t2.createElement) try {
         let s2 = t2.createElement("iframe");
         s2.hidden = true, t2.head.appendChild(s2);
-        if (s2.contentWindow?.fetch) e3 = de(s2.contentWindow.fetch);
+        if (s2.contentWindow?.fetch) e3 = ue(s2.contentWindow.fetch);
         t2.head.removeChild(s2);
       } catch (e4) {
         i.Oa && i.Sa.warn("Could not create sandbox iframe for pure fetch check, bailing to window.fetch: ", e4);
@@ -15990,10 +16144,10 @@ Reason: ${e3}`);
           if (e3.length === 0) return { method: "GET", url: "" };
           if (e3.length === 2) {
             let [t5, s3] = e3;
-            return { url: me(t5), method: Ae(s3, "method") ? String(s3.method).toUpperCase() : (0, i.na)(t5) && Ae(t5, "method") ? String(t5.method).toUpperCase() : "GET" };
+            return { url: ge(t5), method: he(s3, "method") ? String(s3.method).toUpperCase() : (0, i.na)(t5) && he(t5, "method") ? String(t5.method).toUpperCase() : "GET" };
           }
           let t4 = e3[0];
-          return { url: me(t4), method: Ae(t4, "method") ? String(t4.method).toUpperCase() : "GET" };
+          return { url: ge(t4), method: he(t4, "method") ? String(t4.method).toUpperCase() : "GET" };
         }(n2), a2 = { args: n2, fetchData: { method, url }, startTimestamp: (0, i.li)() * 1e3, virtualError: r2, headers: function(e3) {
           let [t4, s3] = e3;
           try {
@@ -16006,13 +16160,13 @@ Reason: ${e3}`);
         return Reflect.apply(t3, i.Da, n2).then(async (t4) => (e2 ? e2(t4) : (0, i.fa)("fetch", { ...a2, endTimestamp: (0, i.li)() * 1e3, response: t4 }), t4), (e3) => {
           (0, i.fa)("fetch", { ...a2, endTimestamp: (0, i.li)() * 1e3, error: e3 });
           if ((0, i.qi)(e3) && e3.stack === void 0) !function(e4, t4) {
-            (0, i.Fi)(e4, le, t4);
+            (0, i.Fi)(e4, oe, t4);
           }(e3, r2.stack);
-          else if ((0, i._t)() && de(t3) && (0, i.qi)(e3) && e3.name === "TypeError") (0, i.Fi)(e3, "__sentry_fetch_frame__", true);
+          else if ((0, i._t)() && ue(t3) && (0, i.qi)(e3) && e3.name === "TypeError") (0, i.Fi)(e3, "__sentry_fetch_frame__", true);
           let s3 = (0, i.Lr)()?.getOptions().enhanceFetchErrorMessages ?? "always";
           if (s3 !== false && (0, i.qi)(e3) && e3.name === "TypeError" && (e3.message === "Failed to fetch" || e3.message === "Load failed" || e3.message === "NetworkError when attempting to fetch resource.")) try {
             let t4 = new URL(a2.fetchData.url, i.Da.location?.href).host;
-            if (t4) s3 === "always" ? e3.message = `${e3.message} (${t4})` : (0, i.Fi)(e3, ue, t4);
+            if (t4) s3 === "always" ? e3.message = `${e3.message} (${t4})` : (0, i.Fi)(e3, ce, t4);
           } catch {
           }
           throw e3;
@@ -16020,30 +16174,30 @@ Reason: ${e3}`);
       } });
     });
   }
-  function Ae(e2, t2) {
+  function he(e2, t2) {
     return (0, i.Zi)(e2) && !!e2[t2];
   }
-  function me(e2) {
-    return "string" == typeof e2 ? e2 : !e2 ? "" : Ae(e2, "url") ? e2.url : e2.toString ? e2.toString() : "";
+  function ge(e2) {
+    return "string" == typeof e2 ? e2 : !e2 ? "" : he(e2, "url") ? e2.url : e2.toString ? e2.toString() : "";
   }
-  function M(e2) {
+  function T(e2) {
     if (e2 !== void 0) {
       if (e2 >= 400 && e2 < 500) return "warning";
       if (e2 >= 500) return "error";
     }
   }
-  function L(e2) {
+  function R(e2) {
     if ("aggregates" in e2) {
       if (e2.attrs?.ip_address === void 0) e2.attrs = { ...e2.attrs, ip_address: "{{auto}}" };
     } else if (e2.ipAddress === void 0) e2.ipAddress = "{{auto}}";
   }
-  let fe = /* @__PURE__ */ new WeakMap(), ye = (0, i.rn)(() => ({ name: "FunctionToString", setupOnce() {
+  let Ae = /* @__PURE__ */ new WeakMap(), me = (0, i.rn)(() => ({ name: "FunctionToString", setupOnce() {
     let e2 = Function.prototype.toString, t2 = Function.prototype.call.bind(e2), s2 = Function.prototype.call.bind(Object.prototype.hasOwnProperty);
     try {
       Function.prototype.toString = function() {
         let e3;
         try {
-          if (fe.has((0, i.Lr)()) && s2(this, "__sentry_original__")) e3 = (0, i.Bi)(this);
+          if (Ae.has((0, i.Lr)()) && s2(this, "__sentry_original__")) e3 = (0, i.Bi)(this);
         } catch {
         }
         return t2(e3 ?? this);
@@ -16051,13 +16205,13 @@ Reason: ${e3}`);
     } catch {
     }
   }, setup(e2) {
-    fe.set(e2, true);
-  } })), be = [/^Script error\.?$/, /^Javascript error: Script error\.? on line 0$/, /^ResizeObserver loop completed with undelivered notifications.$/, /^Cannot redefine property: googletag$/, /^Can't find variable: gmo$/, /^undefined is not an object \(evaluating 'a\.[A-Z]'\)$/, /can't redefine non-configurable property "solana"/, /vv\(\)\.getRestrictions is not a function/, /Can't find variable: _AutofillCallbackHandler/, /Object Not Found Matching Id:\d+, MethodName:simulateEvent/, /Java exception was raised during method invocation$/, /Java object is gone$/], T = (0, i.rn)((e2 = {}) => {
+    Ae.set(e2, true);
+  } })), fe = [/^Script error\.?$/, /^Javascript error: Script error\.? on line 0$/, /^ResizeObserver loop completed with undelivered notifications.$/, /^Cannot redefine property: googletag$/, /^Can't find variable: gmo$/, /^undefined is not an object \(evaluating 'a\.[A-Z]'\)$/, /can't redefine non-configurable property "solana"/, /vv\(\)\.getRestrictions is not a function/, /Can't find variable: _AutofillCallbackHandler/, /Object Not Found Matching Id:\d+, MethodName:simulateEvent/, /Java exception was raised during method invocation$/, /Java object is gone$/], P = (0, i.rn)((e2 = {}) => {
     let t2;
     return { name: "EventFilters", setup(s2) {
-      t2 = ve(e2, s2.getOptions());
+      t2 = ye(e2, s2.getOptions());
     }, processEvent(s2, n2, r2) {
-      if (!t2) t2 = ve(e2, r2.getOptions());
+      if (!t2) t2 = ye(e2, r2.getOptions());
       return function(e3, t3) {
         if (!e3.type) {
           if (function(e4, t4) {
@@ -16070,18 +16224,18 @@ Event: ${(0, i.mi)(e3)}`), true;
 Event: ${(0, i.mi)(e3)}`), true;
           if (function(e4, t4) {
             if (!t4?.length) return false;
-            let s3 = R(e4);
+            let s3 = O(e4);
             return !!s3 && (0, i.xi)(s3, t4);
           }(e3, t3.denyUrls)) return i.Oa && i.Sa.warn(`Event dropped due to being matched by \`denyUrls\` option.
 Event: ${(0, i.mi)(e3)}.
-Url: ${R(e3)}`), true;
+Url: ${O(e3)}`), true;
           if (!function(e4, t4) {
             if (!t4?.length) return true;
-            let s3 = R(e4);
+            let s3 = O(e4);
             return !s3 || (0, i.xi)(s3, t4);
           }(e3, t3.allowUrls)) return i.Oa && i.Sa.warn(`Event dropped due to not being matched by \`allowUrls\` option.
 Event: ${(0, i.mi)(e3)}.
-Url: ${R(e3)}`), true;
+Url: ${O(e3)}`), true;
         } else if (e3.type === "transaction" && function(e4, t4) {
           if (!t4?.length) return false;
           let s3 = e4.transaction;
@@ -16092,10 +16246,10 @@ Event: ${(0, i.mi)(e3)}`), true;
       }(s2, t2) ? null : s2;
     } };
   });
-  function ve(e2 = {}, t2 = {}) {
-    return { allowUrls: [...e2.allowUrls || [], ...t2.allowUrls || []], denyUrls: [...e2.denyUrls || [], ...t2.denyUrls || []], ignoreErrors: [...e2.ignoreErrors || [], ...t2.ignoreErrors || [], ...e2.disableErrorDefaults ? [] : be], ignoreTransactions: [...e2.ignoreTransactions || [], ...t2.ignoreTransactions || []] };
+  function ye(e2 = {}, t2 = {}) {
+    return { allowUrls: [...e2.allowUrls || [], ...t2.allowUrls || []], denyUrls: [...e2.denyUrls || [], ...t2.denyUrls || []], ignoreErrors: [...e2.ignoreErrors || [], ...t2.ignoreErrors || [], ...e2.disableErrorDefaults ? [] : fe], ignoreTransactions: [...e2.ignoreTransactions || [], ...t2.ignoreTransactions || []] };
   }
-  function R(e2) {
+  function O(e2) {
     try {
       let t2 = [...e2.exception?.values ?? []].reverse().find((e3) => e3.mechanism?.parent_id === void 0 && e3.stacktrace?.frames?.length)?.stacktrace?.frames;
       return t2 ? function(e3 = []) {
@@ -16109,67 +16263,67 @@ Event: ${(0, i.mi)(e3)}`), true;
       return i.Oa && i.Sa.error(`Cannot extract url for event ${(0, i.mi)(e2)}`), null;
     }
   }
-  function P(e2, t2, s2, n2, r2, a2) {
+  function N(e2, t2, s2, n2, r2, a2) {
     if (!r2.exception?.values || !a2 || !(0, i.qi)(a2.originalException)) return;
     let o2 = r2.exception.values.length > 0 ? r2.exception.values[r2.exception.values.length - 1] : void 0;
-    if (o2) r2.exception.values = Ie(e2, t2, n2, a2.originalException, s2, r2.exception.values, o2, 0);
+    if (o2) r2.exception.values = be(e2, t2, n2, a2.originalException, s2, r2.exception.values, o2, 0);
   }
-  function Ie(e2, t2, s2, n2, r2, a2, o2, l2) {
+  function be(e2, t2, s2, n2, r2, a2, o2, l2) {
     if (a2.length >= s2 + 1) return a2;
     let c2 = [...a2];
     if ((0, i.qi)(n2[r2])) {
-      Ce(o2, l2, n2);
+      ve(o2, l2, n2);
       let i2 = e2(t2, n2[r2]), a3 = c2.length;
-      ke(i2, r2, a3, l2), c2 = Ie(e2, t2, s2, n2[r2], r2, [i2, ...c2], i2, a3);
+      Ie(i2, r2, a3, l2), c2 = be(e2, t2, s2, n2[r2], r2, [i2, ...c2], i2, a3);
     }
-    if (O(n2)) n2.errors.forEach((a3, u2) => {
+    if (F(n2)) n2.errors.forEach((a3, u2) => {
       if (c2.length < s2 + 1 && (0, i.qi)(a3)) {
-        Ce(o2, l2, n2);
+        ve(o2, l2, n2);
         let i2 = e2(t2, a3), p2 = c2.length;
-        ke(i2, `errors[${u2}]`, p2, l2), c2 = Ie(e2, t2, s2, a3, r2, [i2, ...c2], i2, p2);
+        Ie(i2, `errors[${u2}]`, p2, l2), c2 = be(e2, t2, s2, a3, r2, [i2, ...c2], i2, p2);
       }
     });
     if ("error" in n2 && "suppressed" in n2) ["error", "suppressed"].forEach((a3) => {
       let u2 = n2[a3];
       if (c2.length < s2 + 1 && (0, i.qi)(u2)) {
-        Ce(o2, l2, n2);
+        ve(o2, l2, n2);
         let i2 = e2(t2, u2), p2 = c2.length;
-        ke(i2, a3, p2, l2), c2 = Ie(e2, t2, s2, u2, r2, [i2, ...c2], i2, p2);
+        Ie(i2, a3, p2, l2), c2 = be(e2, t2, s2, u2, r2, [i2, ...c2], i2, p2);
       }
     });
     return c2;
   }
-  function O(e2) {
+  function F(e2) {
     return Array.isArray(e2.errors);
   }
-  function Ce(e2, t2, s2) {
-    e2.mechanism = { handled: true, type: "auto.core.linked_errors", ...O(s2) && { is_exception_group: true }, ...e2.mechanism, exception_id: t2 };
+  function ve(e2, t2, s2) {
+    e2.mechanism = { handled: true, type: "auto.core.linked_errors", ...F(s2) && { is_exception_group: true }, ...e2.mechanism, exception_id: t2 };
   }
-  function ke(e2, t2, s2, n2) {
+  function Ie(e2, t2, s2, n2) {
     e2.mechanism = { handled: true, ...e2.mechanism, type: "chained", source: t2, exception_id: s2, parent_id: n2 };
   }
-  let we = /* @__PURE__ */ new Set([]);
-  function Ee(e2) {
+  let Ce = /* @__PURE__ */ new Set([]);
+  function ke(e2) {
     let t2 = (0, i.la)("console", e2);
-    return (0, i.ua)("console", Se), t2;
+    return (0, i.ua)("console", Ee), t2;
   }
-  let Be = /* @__PURE__ */ new Set();
-  function Se() {
+  let we = /* @__PURE__ */ new Set();
+  function Ee() {
     "console" in i.Da && i.ba.forEach(function(e2) {
-      if (Be.has(e2) || !(e2 in i.Da.console)) return;
-      Be.add(e2), (0, i.zi)(i.Da.console, e2, function(t2) {
+      if (we.has(e2) || !(e2 in i.Da.console)) return;
+      we.add(e2), (0, i.zi)(i.Da.console, e2, function(t2) {
         return i.Ca[e2] = t2, function(...t3) {
-          let s2 = t3[0], n2 = i.Ca[e2], r2 = we.size && "string" == typeof s2 && (0, i.xi)(s2, we);
+          let s2 = t3[0], n2 = i.Ca[e2], r2 = Ce.size && "string" == typeof s2 && (0, i.xi)(s2, Ce);
           if (!r2) (0, i.fa)("console", { args: t3, level: e2 });
           if (!r2 || i.Oa && i.Sa.isEnabled()) n2?.apply(i.Da.console, t3);
         };
       });
     });
   }
-  function _e(e2) {
+  function Be(e2) {
     return e2 === "warn" ? "warning" : ["fatal", "error", "warning", "log", "info", "debug"].includes(e2) ? e2 : "log";
   }
-  let N = (0, i.rn)(() => {
+  let q = (0, i.rn)(() => {
     let e2 = [];
     return { name: "Dedupe", processEvent(t2) {
       if (t2.type) return t2;
@@ -16186,35 +16340,35 @@ Event: ${(0, i.mi)(e3)}`), true;
         return e3.some((e4, s3) => e4 && e4 === t3[s3]);
       }(s2, e2) ? (i.Oa && i.Sa.warn("Event dropped due to being a duplicate of previously captured event."), null) : (e2 = s2, t2);
     } };
-  }), De = (0, i.rn)((e2 = {}) => {
+  }), Qe = (0, i.rn)((e2 = {}) => {
     let t2 = new Set(e2.levels || i.ba);
     return { name: "Console", setup(s2) {
-      let n2 = Ee(({ args: e3, level: n3 }) => {
+      let n2 = ke(({ args: e3, level: n3 }) => {
         if (!((0, i.Lr)() !== s2 || !t2.has(n3))) !function(e4, t3) {
-          let s3 = { category: "console", data: { arguments: t3, logger: "console" }, level: _e(e4), message: Me(t3) };
+          let s3 = { category: "console", data: { arguments: t3, logger: "console" }, level: Be(e4), message: xe(t3) };
           if (e4 === "assert") if (t3[0] === false) {
             let e5 = t3.slice(1);
-            s3.message = e5.length > 0 ? `Assertion failed: ${Me(e5)}` : "Assertion failed", s3.data.arguments = e5;
+            s3.message = e5.length > 0 ? `Assertion failed: ${xe(e5)}` : "Assertion failed", s3.data.arguments = e5;
           } else return;
-          _(s3, { input: t3, level: e4 });
+          Q(s3, { input: t3, level: e4 });
         }(n3, e3);
       });
       s2.registerCleanup(n2);
       if (e2.filter) {
         let t3 = function(e3) {
-          for (let t4 of e3) we.add(t4);
+          for (let t4 of e3) Ce.add(t4);
           return () => {
-            for (let t4 of e3) we.delete(t4);
+            for (let t4 of e3) Ce.delete(t4);
           };
         }(e2.filter);
         s2.registerCleanup(t3);
       }
     } };
   });
-  function Me(e2) {
+  function xe(e2) {
     return "util" in i.Da && "function" == typeof i.Da.util.format ? i.Da.util.format(...e2) : (0, i.yi)(e2, " ");
   }
-  let Le = (0, i.rn)(() => ({ name: "ConversationId", setup(e2) {
+  let De = (0, i.rn)(() => ({ name: "ConversationId", setup(e2) {
     e2.on("spanStart", (e3) => {
       let t2 = (0, i.Rr)().getScopeData(), s2 = (0, i.Vr)().getScopeData(), n2 = t2.conversationId || s2.conversationId;
       if (n2) {
@@ -16229,28 +16383,28 @@ Event: ${(0, i.mi)(e3)}`), true;
       super(e2), this.message = e2, this.logLevel = t2;
     }
   });
-  let Te = typeof __SENTRY_DEBUG__ > "u" || __SENTRY_DEBUG__, F = /* @__PURE__ */ new WeakMap();
-  function q(e2 = (0, i.Lr)()) {
-    return e2 && F.get(e2);
+  let Me = typeof __SENTRY_DEBUG__ > "u" || __SENTRY_DEBUG__, G = /* @__PURE__ */ new WeakMap();
+  function U(e2 = (0, i.Lr)()) {
+    return e2 && G.get(e2);
   }
-  function G(e2, t2) {
-    let s2 = Pe(e2, t2), n2 = { type: function(e3) {
+  function K(e2, t2) {
+    let s2 = Te(e2, t2), n2 = { type: function(e3) {
       let t3 = e3?.name;
-      return !t3 && Ne(e3) ? e3.message && Array.isArray(e3.message) && e3.message.length == 2 ? e3.message[0] : "WebAssembly.Exception" : t3;
+      return !t3 && Pe(e3) ? e3.message && Array.isArray(e3.message) && e3.message.length == 2 ? e3.message[0] : "WebAssembly.Exception" : t3;
     }(t2), value: function(e3) {
       let t3 = e3?.message;
-      return Ne(e3) ? Array.isArray(e3.message) && e3.message.length == 2 ? e3.message[1] : "wasm exception" : !t3 ? "No error message" : t3.error && "string" == typeof t3.error.message ? Q(t3.error) : Q(e3);
+      return Pe(e3) ? Array.isArray(e3.message) && e3.message.length == 2 ? e3.message[1] : "wasm exception" : !t3 ? "No error message" : t3.error && "string" == typeof t3.error.message ? D(t3.error) : D(e3);
     }(t2) };
     if (s2.length) n2.stacktrace = { frames: s2 };
     if (n2.type === void 0 && n2.value === "") n2.value = "Unrecoverable error caught";
     return n2;
   }
-  function Re(e2, t2) {
-    return { exception: { values: [G(e2, t2)] } };
+  function Le(e2, t2) {
+    return { exception: { values: [K(e2, t2)] } };
   }
-  function Pe(e2, t2) {
-    let s2 = t2.stacktrace || t2.stack || "", n2 = s2 ? void 0 : ce(t2), i2 = function(e3) {
-      return e3 && Oe.test(e3.message) ? 1 : 0;
+  function Te(e2, t2) {
+    let s2 = t2.stacktrace || t2.stack || "", n2 = s2 ? void 0 : le(t2), i2 = function(e3) {
+      return e3 && Re.test(e3.message) ? 1 : 0;
     }(t2), r2 = n2 ? 1 : function(e3) {
       return "number" == typeof e3.framesToPop ? e3.framesToPop : 0;
     }(t2);
@@ -16260,30 +16414,30 @@ Event: ${(0, i.mi)(e3)}`), true;
     }
     return [];
   }
-  let Oe = /Minified React error #\d+;/i;
-  function Ne(e2) {
+  let Re = /Minified React error #\d+;/i;
+  function Pe(e2) {
     return typeof WebAssembly < "u" && WebAssembly.Exception !== void 0 ? e2 instanceof WebAssembly.Exception : false;
   }
-  function Fe(e2, t2, s2, n2, r2) {
+  function Oe(e2, t2, s2, n2, r2) {
     let a2;
-    if ((0, i.Ji)(t2) && t2.error) return Re(e2, t2.error);
+    if ((0, i.Ji)(t2) && t2.error) return Le(e2, t2.error);
     if ((0, i.Wi)(t2) || (0, i.Gi)(t2)) {
       if ("stack" in t2) {
-        let r3 = (a2 = Re(e2, t2)).exception?.values?.[0];
+        let r3 = (a2 = Le(e2, t2)).exception?.values?.[0];
         if (n2 && s2 && r3 && !r3.stacktrace) {
-          let t3 = Pe(e2, s2);
+          let t3 = Te(e2, s2);
           if (t3.length) r3.stacktrace = { frames: t3 }, (0, i.di)(a2, { synthetic: true });
         }
       } else {
         let r3 = t2.name || ((0, i.Wi)(t2) ? "DOMError" : "DOMException"), o3 = t2.message ? `${r3}: ${t2.message}` : r3;
-        a2 = qe(e2, o3, s2, n2), (0, i.fi)(a2, o3);
+        a2 = Ne(e2, o3, s2, n2), (0, i.fi)(a2, o3);
       }
       return a2;
     }
-    if ((0, i.qi)(t2)) return Re(e2, t2);
+    if ((0, i.qi)(t2)) return Le(e2, t2);
     if ((0, i.$i)(t2) || (0, i.Yi)(t2)) return a2 = function(e3, t3, s3, n3) {
       let r3 = (0, i.Lr)()?.getOptions().normalizeDepth, a3 = Object.values(t3).find(i.qi), o3 = { __serialized__: (0, i.Ei)(t3, r3) };
-      if (a3) return { exception: { values: [G(e3, a3)] }, extra: o3 };
+      if (a3) return { exception: { values: [K(e3, a3)] }, extra: o3 };
       let l2 = { exception: { values: [{ type: (0, i.Yi)(t3) ? t3.constructor.name : n3 ? "UnhandledRejection" : "Error", value: function(e4, { isUnhandledRejection: t4 }) {
         let s4 = (0, i.Ri)(e4), n4 = t4 ? "promise rejection" : "exception";
         return (0, i.Ji)(e4) ? `Event \`ErrorEvent\` captured as ${n4} with message \`${e4.message}\`` : (0, i.Yi)(e4) ? `Event \`${function(e5) {
@@ -16295,18 +16449,18 @@ Event: ${(0, i.mi)(e3)}`), true;
         }(e4)}\` (type=${e4.type}) captured as ${n4}` : `Object captured as ${n4} with keys: ${s4}`;
       }(t3, { isUnhandledRejection: n3 }) }] }, extra: o3 };
       if (s3) {
-        let t4 = Pe(e3, s3);
+        let t4 = Te(e3, s3);
         if (t4.length) l2.exception.values[0].stacktrace = { frames: t4 };
       }
       return l2;
     }(e2, t2, s2, r2), (0, i.di)(a2, { synthetic: true }), a2;
     let o2 = String(t2);
-    return a2 = qe(e2, o2, s2, n2), (0, i.fi)(a2, o2, void 0), (0, i.di)(a2, { synthetic: true }), a2;
+    return a2 = Ne(e2, o2, s2, n2), (0, i.fi)(a2, o2, void 0), (0, i.di)(a2, { synthetic: true }), a2;
   }
-  function qe(e2, t2, s2, n2) {
+  function Ne(e2, t2, s2, n2) {
     let r2 = {};
     if (n2 && s2) {
-      let n3 = Pe(e2, s2);
+      let n3 = Te(e2, s2);
       if (n3.length) r2.exception = { values: [{ value: t2, stacktrace: { frames: n3 } }] };
       (0, i.di)(r2, { synthetic: true });
     }
@@ -16316,21 +16470,21 @@ Event: ${(0, i.mi)(e3)}`), true;
     }
     return r2.message = t2, r2;
   }
-  let U = i.Da;
-  function Ge() {
+  let z = i.Da;
+  function Fe() {
     try {
-      return U.document?.location.href ?? "";
+      return z.document?.location.href ?? "";
     } catch {
       return "";
     }
   }
-  let K = i.Da, Ue = 0, Ke = [];
-  function ze(e2) {
-    if (Ue > 0) return true;
-    let t2 = e2 ? Ke.findIndex((t3) => t3.msg === e2.msg && t3.url === e2.url && t3.line === e2.line && t3.column === e2.column) : -1;
-    return t2 !== -1 && (Ke.splice(t2, 1), true);
+  let H = i.Da, qe = 0, Ge = [];
+  function Ue(e2) {
+    if (qe > 0) return true;
+    let t2 = e2 ? Ge.findIndex((t3) => t3.msg === e2.msg && t3.url === e2.url && t3.line === e2.line && t3.column === e2.column) : -1;
+    return t2 !== -1 && (Ge.splice(t2, 1), true);
   }
-  function He(e2, t2 = {}) {
+  function Ke(e2, t2 = {}) {
     if ("function" != typeof e2) return e2;
     try {
       if (Object.prototype.hasOwnProperty.call(e2, "__sentry_wrapped__")) {
@@ -16343,12 +16497,12 @@ Event: ${(0, i.mi)(e3)}`), true;
     }
     let s2 = function(...s3) {
       try {
-        let n2 = s3.map((e3) => He(e3, t2));
+        let n2 = s3.map((e3) => Ke(e3, t2));
         return e2.apply(this, n2);
       } catch (e3) {
         let n2 = Error();
-        Ue++, setTimeout(() => {
-          Ue--;
+        qe++, setTimeout(() => {
+          qe--;
         }), (0, i.Kr)((r2) => {
           r2.addEventProcessor((e4) => {
             if (t2.mechanism) (0, i.fi)(e4, void 0, void 0), (0, i.di)(e4, t2.mechanism);
@@ -16369,64 +16523,64 @@ Event: ${(0, i.mi)(e3)}`), true;
     }
     return s2;
   }
-  function Je(e2) {
-    let t2 = Ge(), { referrer: s2 } = K.document || {}, { userAgent: n2 } = K.navigator || {};
+  function ze(e2) {
+    let t2 = Fe(), { referrer: s2 } = H.document || {}, { userAgent: n2 } = H.navigator || {};
     return { url: t2, headers: { ...s2 && { Referer: S(s2, e2) }, ...n2 && { "User-Agent": n2 } } };
   }
-  let Ve = typeof __SENTRY_DEBUG__ > "u" || __SENTRY_DEBUG__;
-  function je(e2) {
+  let He = typeof __SENTRY_DEBUG__ > "u" || __SENTRY_DEBUG__;
+  function Je(e2) {
     let { tunnel: t2, dsn: s2, transportOptions: n2 } = e2;
     if (!t2) return { tunnel: t2, transportOptions: n2 };
     if ("string" == typeof t2) return { tunnel: t2, transportOptions: function(e3) {
-      let t3 = se(e3, K.location?.href);
-      return t3 ? x(t3) || t3.origin === K.location?.origin : false;
-    }(t2) ? Ye(n2) : n2 };
-    let r2 = t2 === true ? {} : t2, a2 = s2 && (0, i.Vn)(s2), o2 = re(r2.path) || a2 && ie(a2);
+      let t3 = se(e3, H.location?.href);
+      return t3 ? x(t3) || t3.origin === H.location?.origin : false;
+    }(t2) ? Ve(n2) : n2 };
+    let r2 = t2 === true ? {} : t2, a2 = s2 && (0, i.Vn)(s2), o2 = _(r2.path) || a2 && ie(a2);
     if (!o2) return { tunnel: void 0, transportOptions: n2 };
-    let l2 = `${re(r2.basePath)}${o2}${r2.trailingSlash ? "/" : ""}`;
-    Ve && i.Sa.log(`Tunneling events to "${l2}"`);
-    return { tunnel: l2, transportOptions: Ye(n2) };
+    let l2 = `${_(r2.basePath)}${o2}${r2.trailingSlash ? "/" : ""}`;
+    He && i.Sa.log(`Tunneling events to "${l2}"`);
+    return { tunnel: l2, transportOptions: Ve(n2) };
   }
-  function Ye(e2) {
+  function Ve(e2) {
     return { ...e2, headers: { "Content-Type": "application/x-sentry-envelope", ...e2?.headers } };
   }
-  var We = class extends I {
+  var je = class extends I {
     constructor(e2) {
       let t2 = function(e3) {
-        return { sendClientReports: true, parentSpanIsAlwaysRootSpan: true, ...e3, release: e3.release ?? ("string" == typeof __SENTRY_RELEASE__ ? __SENTRY_RELEASE__ : (K.document?.querySelector?.(`meta[name="${ae}"]`)?.getAttribute("content") || void 0) ?? K.SENTRY_RELEASE?.id) };
-      }({ ...e2, ...je(e2) });
+        return { sendClientReports: true, parentSpanIsAlwaysRootSpan: true, ...e3, release: e3.release ?? ("string" == typeof __SENTRY_RELEASE__ ? __SENTRY_RELEASE__ : (H.document?.querySelector?.(`meta[name="${re}"]`)?.getAttribute("content") || void 0) ?? H.SENTRY_RELEASE?.id) };
+      }({ ...e2, ...Je(e2) });
       !function(e3, t3, s3 = [t3], n3 = "npm") {
         let r3 = (e3._metadata = e3._metadata || {}).sdk = e3._metadata.sdk || {};
         if (!r3.name) r3.name = `sentry.javascript.${t3}`, r3.packages = s3.map((e4) => ({ name: `${n3}:@sentry/${e4}`, version: i.Ea })), r3.version = i.Ea;
-      }(t2, "browser", ["browser"], K.SENTRY_SDK_SOURCE || (0, i.bt)()), super(t2);
+      }(t2, "browser", ["browser"], H.SENTRY_SDK_SOURCE || (0, i.bt)()), super(t2);
       if (t2.routeProvider) !function(e3, t3 = (0, i.Lr)()) {
         if (!t3) {
-          Te && i.Sa.warn("Cannot set a route provider without a client.");
+          Me && i.Sa.warn("Cannot set a route provider without a client.");
           return;
         }
-        if (Te && q(t3)) i.Sa.warn("A route provider is already registered for this client and will be replaced. Routes only the previous provider knows about will no longer resolve.");
-        F.set(t3, e3);
+        if (Me && U(t3)) i.Sa.warn("A route provider is already registered for this client and will be replaced. Routes only the previous provider knows about will no longer resolve.");
+        G.set(t3, e3);
       }(t2.routeProvider, this);
       this._unhandledSessionStatus = "unhandled";
       let { userInfo: s2 } = this.getDataCollectionOptions();
       if (t2._metadata?.sdk) t2._metadata.sdk.settings = { infer_ip: s2 ? "auto" : "never", ...t2._metadata.sdk.settings };
       let { sendClientReports: n2 } = this._options, r2 = () => {
         (0, i.li)();
-      }, a2 = [[K.document, "visibilitychange", () => {
+      }, a2 = [[H.document, "visibilitychange", () => {
         r2();
-        if (K.document.visibilityState === "hidden") {
+        if (H.document.visibilityState === "hidden") {
           if (n2) this._flushOutcomes();
           queueMicrotask(() => {
             this.flush();
           });
         }
-      }], [K.document, "freeze", r2], [K.document, "resume", r2], [K, "pagehide", r2], [K, "pageshow", r2]];
+      }], [H.document, "freeze", r2], [H.document, "resume", r2], [H, "pagehide", r2], [H, "pageshow", r2]];
       a2.forEach(([e3, t3, s3]) => e3?.addEventListener?.(t3, s3)), this.on("close", () => a2.forEach(([e3, t3, s3]) => e3?.removeEventListener?.(t3, s3)));
-      if (s2) this.on("beforeSendSession", L);
+      if (s2) this.on("beforeSendSession", R);
     }
     eventFromException(e2, t2) {
       return function(e3, t3, s2, n2) {
-        let r2 = Fe(e3, t3, s2?.syntheticException || void 0, n2);
+        let r2 = Oe(e3, t3, s2?.syntheticException || void 0, n2);
         (0, i.di)(r2), r2.level = "error";
         if (s2?.event_id) r2.event_id = s2.event_id;
         return (0, i.L)(r2);
@@ -16434,7 +16588,7 @@ Event: ${(0, i.mi)(e3)}`), true;
     }
     eventFromMessage(e2, t2 = "info", s2) {
       return function(e3, t3, s3 = "info", n2, r2) {
-        let a2 = qe(e3, t3, n2?.syntheticException || void 0, r2);
+        let a2 = Ne(e3, t3, n2?.syntheticException || void 0, r2);
         a2.level = s3;
         if (n2?.event_id) a2.event_id = n2.event_id;
         return (0, i.L)(a2);
@@ -16444,21 +16598,21 @@ Event: ${(0, i.mi)(e3)}`), true;
       return e2.platform = e2.platform || "javascript", super._prepareEvent(e2, t2, s2, n2);
     }
   };
-  let $e = 1e3, Ze, Xe, et;
-  function tt(e2) {
+  let Ye = 1e3, We, $e, Ze;
+  function Xe(e2) {
     return "boolean" == typeof e2 ? e2 : !!e2?.capture;
   }
-  function st() {
-    if (!U.document) return;
-    let e2 = i.fa.bind(null, "dom"), t2 = nt(e2, true);
-    U.document.addEventListener("click", t2, false), U.document.addEventListener("keypress", t2, false), ["EventTarget", "Node"].forEach((t3) => {
-      let s2 = U[t3]?.prototype;
+  function et() {
+    if (!z.document) return;
+    let e2 = i.fa.bind(null, "dom"), t2 = tt(e2, true);
+    z.document.addEventListener("click", t2, false), z.document.addEventListener("keypress", t2, false), ["EventTarget", "Node"].forEach((t3) => {
+      let s2 = z[t3]?.prototype;
       if (s2?.hasOwnProperty?.("addEventListener")) (0, i.zi)(s2, "addEventListener", function(t4) {
         return function(s3, n2, i2) {
           if ((s3 === "click" || s3 == "keypress") && n2) try {
-            let r2 = this.__sentry_instrumentation_handlers__ = this.__sentry_instrumentation_handlers__ || {}, a2 = r2[s3] = r2[s3] || { captureListeners: /* @__PURE__ */ new WeakSet(), bubbleListeners: /* @__PURE__ */ new WeakSet(), listenerCount: 0 }, o2 = tt(i2);
+            let r2 = this.__sentry_instrumentation_handlers__ = this.__sentry_instrumentation_handlers__ || {}, a2 = r2[s3] = r2[s3] || { captureListeners: /* @__PURE__ */ new WeakSet(), bubbleListeners: /* @__PURE__ */ new WeakSet(), listenerCount: 0 }, o2 = Xe(i2);
             if (!a2.handler) {
-              let n3 = nt(e2);
+              let n3 = tt(e2);
               a2.handler = n3, a2.capture = o2, t4.call(this, s3, n3, a2.capture);
             }
             let l2 = a2[o2 ? "captureListeners" : "bubbleListeners"];
@@ -16471,7 +16625,7 @@ Event: ${(0, i.mi)(e3)}`), true;
         return function(t4, s3, n2) {
           if ((t4 === "click" || t4 == "keypress") && s3) try {
             let i2 = this.__sentry_instrumentation_handlers__ || {}, r2 = i2[t4];
-            if (r2?.[tt(n2) ? "captureListeners" : "bubbleListeners"].delete(s3)) {
+            if (r2?.[Xe(n2) ? "captureListeners" : "bubbleListeners"].delete(s3)) {
               if (!--r2.listenerCount && !r2.sticky) e3.call(this, t4, r2.handler, r2.capture), r2.handler = void 0, delete i2[t4];
               if (Object.keys(i2).length === 0) delete this.__sentry_instrumentation_handlers__;
             }
@@ -16482,7 +16636,7 @@ Event: ${(0, i.mi)(e3)}`), true;
       });
     });
   }
-  function nt(e2, t2 = false) {
+  function tt(e2, t2 = false) {
     return (s2) => {
       if (!s2 || s2._sentryCaptured) return;
       let n2 = function(e3) {
@@ -16499,21 +16653,21 @@ Event: ${(0, i.mi)(e3)}`), true;
       if (n2 && !n2._sentryId) (0, i.Fi)(n2, "_sentryId", (0, i._i)());
       let r2 = s2.type === "keypress" ? "input" : s2.type;
       if (!function(e3) {
-        if (e3.type !== Xe) return false;
+        if (e3.type !== $e) return false;
         try {
-          if (!e3.target || e3.target._sentryId !== et) return false;
+          if (!e3.target || e3.target._sentryId !== Ze) return false;
         } catch {
         }
         return true;
-      }(s2)) e2({ event: s2, name: r2, global: t2 }), Xe = s2.type, et = n2 ? n2._sentryId : void 0;
-      clearTimeout(Ze), Ze = U.setTimeout(() => {
-        et = void 0, Xe = void 0;
-      }, $e);
+      }(s2)) e2({ event: s2, name: r2, global: t2 }), $e = s2.type, Ze = n2 ? n2._sentryId : void 0;
+      clearTimeout(We), We = z.setTimeout(() => {
+        Ze = void 0, $e = void 0;
+      }, Ye);
     };
   }
-  let it = "__sentry_xhr_v3__";
-  function rt() {
-    if (!U.XMLHttpRequest) return;
+  let st = "__sentry_xhr_v3__";
+  function nt() {
+    if (!z.XMLHttpRequest) return;
     let e2 = XMLHttpRequest.prototype;
     e2.open = new Proxy(e2.open, { apply(e3, t2, s2) {
       let n2 = Error(), r2 = (0, i.li)() * 1e3, a2 = (0, i.ra)(s2[0]) ? s2[0].toUpperCase() : void 0, o2 = function(e4) {
@@ -16524,10 +16678,10 @@ Event: ${(0, i.mi)(e3)}`), true;
         }
       }(s2[1]);
       if (!a2 || o2 === void 0) return e3.apply(t2, s2);
-      t2[it] = { method: a2, url: o2, request_headers: {} };
+      t2[st] = { method: a2, url: o2, request_headers: {} };
       if (a2 === "POST" && o2.match(/sentry_key/)) t2.__sentry_own_request__ = true;
       let l2 = () => {
-        let e4 = t2[it];
+        let e4 = t2[st];
         if (e4 && t2.readyState === 4) {
           try {
             e4.status_code = t2.status;
@@ -16540,57 +16694,57 @@ Event: ${(0, i.mi)(e3)}`), true;
       return "onreadystatechange" in t2 && "function" == typeof t2.onreadystatechange ? t2.onreadystatechange = new Proxy(t2.onreadystatechange, { apply(e4, t3, s3) {
         return l2(), e4.apply(t3, s3);
       } }) : t2.addEventListener("readystatechange", l2), t2.setRequestHeader = new Proxy(t2.setRequestHeader, { apply(e4, t3, s3) {
-        let [n3, r3] = s3, a3 = t3[it];
+        let [n3, r3] = s3, a3 = t3[st];
         if (a3 && (0, i.ra)(n3) && (0, i.ra)(r3)) a3.request_headers[n3.toLowerCase()] = r3;
         return e4.apply(t3, s3);
       } }), e3.apply(t2, s2);
     } }), e2.send = new Proxy(e2.send, { apply(e3, t2, s2) {
-      let n2 = t2[it];
+      let n2 = t2[st];
       if (!n2) return e3.apply(t2, s2);
       if (s2[0] !== void 0) n2.body = s2[0];
       let r2 = { startTimestamp: (0, i.li)() * 1e3, xhr: t2 };
       return (0, i.fa)("xhr", r2), e3.apply(t2, s2);
     } });
   }
-  let at;
-  function ot(e2) {
-    (0, i.la)("history", e2), (0, i.ua)("history", lt);
+  let it;
+  function rt(e2) {
+    (0, i.la)("history", e2), (0, i.ua)("history", at);
   }
-  function lt() {
-    U.addEventListener("popstate", () => {
-      let e3 = U.location.href, t2 = at;
-      at = e3, t2 === e3 || (0, i.fa)("history", { from: t2, to: e3 });
+  function at() {
+    z.addEventListener("popstate", () => {
+      let e3 = z.location.href, t2 = it;
+      it = e3, t2 === e3 || (0, i.fa)("history", { from: t2, to: e3 });
     });
-    if (!("history" in U && !!U.history)) return;
+    if (!("history" in z && !!z.history)) return;
     function e2(e3) {
       return function(...t2) {
         let s2 = t2.length > 2 ? t2[2] : void 0;
         if (s2) {
-          let n2 = at, r2 = function(e4) {
+          let n2 = it, r2 = function(e4) {
             try {
-              return new URL(e4, U.location.origin).toString();
+              return new URL(e4, z.location.origin).toString();
             } catch {
               return e4;
             }
           }(String(s2));
-          at = r2;
+          it = r2;
           if (n2 === r2) return e3.apply(this, t2);
           (0, i.fa)("history", { from: n2, to: r2 });
         }
         return e3.apply(this, t2);
       };
     }
-    (0, i.zi)(U.history, "pushState", e2), (0, i.zi)(U.history, "replaceState", e2);
+    (0, i.zi)(z.history, "pushState", e2), (0, i.zi)(z.history, "replaceState", e2);
   }
-  let ct = 80, ut = {};
+  let ot = 80, lt = {};
   try {
-    if (typeof Node < "u") ut.parentNode = Object.getOwnPropertyDescriptor(Node.prototype, "parentNode").get;
-    if (typeof Element < "u") ut.tagName = Object.getOwnPropertyDescriptor(Element.prototype, "tagName").get, ut.id = Object.getOwnPropertyDescriptor(Element.prototype, "id").get, ut.className = Object.getOwnPropertyDescriptor(Element.prototype, "className").get, ut.getAttribute = Element.prototype.getAttribute;
-    if (typeof HTMLElement < "u") ut.dataset = Object.getOwnPropertyDescriptor(HTMLElement.prototype, "dataset").get;
+    if (typeof Node < "u") lt.parentNode = Object.getOwnPropertyDescriptor(Node.prototype, "parentNode").get;
+    if (typeof Element < "u") lt.tagName = Object.getOwnPropertyDescriptor(Element.prototype, "tagName").get, lt.id = Object.getOwnPropertyDescriptor(Element.prototype, "id").get, lt.className = Object.getOwnPropertyDescriptor(Element.prototype, "className").get, lt.getAttribute = Element.prototype.getAttribute;
+    if (typeof HTMLElement < "u") lt.dataset = Object.getOwnPropertyDescriptor(HTMLElement.prototype, "dataset").get;
   } catch {
   }
-  function pt(e2, t2, s2) {
-    let n2 = ut[t2];
+  function ct(e2, t2, s2) {
+    let n2 = lt[t2];
     if (n2) try {
       return n2.call(e2, s2);
     } catch {
@@ -16598,60 +16752,60 @@ Event: ${(0, i.mi)(e3)}`), true;
     let i2 = e2[t2];
     return "function" == typeof i2 ? i2.call(e2, s2) : i2;
   }
-  function dt(e2, t2 = {}) {
+  function ut(e2, t2 = {}) {
     if (!e2) return "<unknown>";
     try {
-      let s2 = e2, n2 = [], i2 = 0, r2 = 0, a2, o2 = Array.isArray(t2) ? t2 : t2.keyAttrs, l2 = Array.isArray(t2) ? void 0 : t2.maskAttributeFn, c2 = !Array.isArray(t2) && t2.maxStringLength || ct;
-      while (s2 && i2++ < 5 && !((a2 = z(s2, o2, l2)) === "html" || i2 > 1 && r2 + n2.length * 3 + a2.length >= c2)) n2.push(a2), r2 += a2.length, s2 = pt(s2, "parentNode");
+      let s2 = e2, n2 = [], i2 = 0, r2 = 0, a2, o2 = Array.isArray(t2) ? t2 : t2.keyAttrs, l2 = Array.isArray(t2) ? void 0 : t2.maskAttributeFn, c2 = !Array.isArray(t2) && t2.maxStringLength || ot;
+      while (s2 && i2++ < 5 && !((a2 = J(s2, o2, l2)) === "html" || i2 > 1 && r2 + n2.length * 3 + a2.length >= c2)) n2.push(a2), r2 += a2.length, s2 = ct(s2, "parentNode");
       return n2.reverse().join(" > ");
     } catch {
       return "<unknown>";
     }
   }
-  function z(e2, t2, s2) {
-    let n2 = [], r2 = pt(e2, "tagName");
+  function J(e2, t2, s2) {
+    let n2 = [], r2 = ct(e2, "tagName");
     if (!r2) return "";
     if (typeof HTMLElement < "u" && e2 instanceof HTMLElement) {
-      let t3 = pt(e2, "dataset");
+      let t3 = ct(e2, "dataset");
       if (t3) {
         if (t3.sentryComponent) return s2 ? s2("data-sentry-component", t3.sentryComponent, e2) : t3.sentryComponent;
         if (t3.sentryElement) return s2 ? s2("data-sentry-element", t3.sentryElement, e2) : t3.sentryElement;
       }
     }
     n2.push(r2.toLowerCase());
-    let a2 = t2?.length ? t2.filter((t3) => pt(e2, "getAttribute", t3)).map((t3) => [t3, pt(e2, "getAttribute", t3)]) : null;
+    let a2 = t2?.length ? t2.filter((t3) => ct(e2, "getAttribute", t3)).map((t3) => [t3, ct(e2, "getAttribute", t3)]) : null;
     if (a2?.length) a2.forEach(([t3, i2]) => {
       n2.push(`[${t3}="${s2 && i2 ? s2(t3, i2, e2) : i2}"]`);
     });
     else {
-      let t3 = pt(e2, "id");
+      let t3 = ct(e2, "id");
       if (t3) n2.push(`#${s2 ? s2("id", t3, e2) : t3}`);
-      let r3 = pt(e2, "className");
+      let r3 = ct(e2, "className");
       if (r3 && (0, i.ra)(r3)) {
         let t4 = (s2 ? s2("class", r3, e2) : r3).split(/\s+/);
         for (let e3 of t4) n2.push(`.${e3}`);
       }
     }
     for (let t3 of ["aria-label", "type", "name", "title", "alt"]) {
-      let i2 = pt(e2, "getAttribute", t3);
+      let i2 = ct(e2, "getAttribute", t3);
       if (i2) n2.push(`[${t3}="${s2 ? s2(t3, i2, e2) : i2}"]`);
     }
     return n2.join("");
   }
-  let ht = 1024, gt = (0, i.rn)((e2 = {}) => {
+  let pt = 1024, dt = (0, i.rn)((e2 = {}) => {
     let t2 = { dom: true, fetch: true, history: true, sentry: true, xhr: true, ...e2 };
     return { name: "Breadcrumbs", setup(e3) {
       if (t2.dom) !function(e4) {
-        (0, i.la)("dom", e4), (0, i.ua)("dom", st);
+        (0, i.la)("dom", e4), (0, i.ua)("dom", et);
       }(/* @__PURE__ */ function(e4, t3) {
         return function(s2) {
           if ((0, i.Lr)() !== e4) return;
           let n2, r2, a2 = "object" == typeof t3 ? t3.serializeAttribute : void 0, o2 = "object" == typeof t3 ? t3.maskAttribute : void 0, l2 = "object" == typeof t3 && "number" == typeof t3.maxStringLength ? t3.maxStringLength : void 0;
-          if (l2 && l2 > ht) Ve && i.Sa.warn(`\`dom.maxStringLength\` cannot exceed ${ht}, but a value of ${l2} was configured. Sentry will use ${ht} instead.`), l2 = ht;
+          if (l2 && l2 > pt) He && i.Sa.warn(`\`dom.maxStringLength\` cannot exceed ${pt}, but a value of ${l2} was configured. Sentry will use ${pt} instead.`), l2 = pt;
           if ("string" == typeof a2) a2 = [a2];
           try {
             let e5 = s2.event, t4 = !!e5 && !!e5.target ? e5.target : e5;
-            n2 = dt(t4, { keyAttrs: a2, maxStringLength: l2, maskAttributeFn: o2 }), r2 = function(e6, t5 = 5) {
+            n2 = ut(t4, { keyAttrs: a2, maxStringLength: l2, maskAttributeFn: o2 }), r2 = function(e6, t5 = 5) {
               if (!i.Da.HTMLElement) return null;
               let s3 = e6;
               for (let e7 = 0; e7 < t5; e7++) {
@@ -16670,75 +16824,75 @@ Event: ${(0, i.mi)(e3)}`), true;
           if (n2.length === 0) return;
           let c2 = { category: `ui.${s2.name}`, message: n2 };
           if (r2) c2.data = { "ui.component_name": r2 };
-          _(c2, { event: s2.event, name: s2.name, global: s2.global });
+          Q(c2, { event: s2.event, name: s2.name, global: s2.global });
         };
       }(e3, t2.dom));
       if (t2.xhr) !function(e4) {
-        (0, i.la)("xhr", e4), (0, i.ua)("xhr", rt);
+        (0, i.la)("xhr", e4), (0, i.ua)("xhr", nt);
       }(/* @__PURE__ */ function(e4) {
         return function(t3) {
           if ((0, i.Lr)() !== e4) return;
-          let { startTimestamp: s2, endTimestamp: n2 } = t3, r2 = t3.xhr[it];
+          let { startTimestamp: s2, endTimestamp: n2 } = t3, r2 = t3.xhr[st];
           if (!s2 || !n2 || !r2) return;
-          let { method, url: a2, status_code: o2, body: l2 } = r2, c2 = { method, url: mt(a2, e4), status_code: o2 }, u2 = { xhr: t3.xhr, input: l2, startTimestamp: s2, endTimestamp: n2 }, p2 = { category: "xhr", data: c2, type: "http", level: M(o2) };
-          e4.emit("beforeOutgoingRequestBreadcrumb", p2, u2), _(p2, u2);
+          let { method, url: a2, status_code: o2, body: l2 } = r2, c2 = { method, url: gt(a2, e4), status_code: o2 }, u2 = { xhr: t3.xhr, input: l2, startTimestamp: s2, endTimestamp: n2 }, p2 = { category: "xhr", data: c2, type: "http", level: T(o2) };
+          e4.emit("beforeOutgoingRequestBreadcrumb", p2, u2), Q(p2, u2);
         };
       }(e3));
-      if (t2.fetch) he(/* @__PURE__ */ function(e4) {
+      if (t2.fetch) pe(/* @__PURE__ */ function(e4) {
         return function(t3) {
           if ((0, i.Lr)() !== e4) return;
           let { startTimestamp, endTimestamp: s2 } = t3;
           if (!s2 || t3.fetchData.url.match(/sentry_key/) && t3.fetchData.method === "POST") return;
           if (t3.error) {
-            let n2 = { data: t3.error, input: t3.args, startTimestamp, endTimestamp: s2 }, i2 = { category: "fetch", data: { ...t3.fetchData, url: mt(t3.fetchData.url, e4) }, level: "error", type: "http" };
-            e4.emit("beforeOutgoingRequestBreadcrumb", i2, n2), _(i2, n2);
+            let n2 = { data: t3.error, input: t3.args, startTimestamp, endTimestamp: s2 }, i2 = { category: "fetch", data: { ...t3.fetchData, url: gt(t3.fetchData.url, e4) }, level: "error", type: "http" };
+            e4.emit("beforeOutgoingRequestBreadcrumb", i2, n2), Q(i2, n2);
           } else {
-            let n2 = t3.response, i2 = { ...t3.fetchData, url: mt(t3.fetchData.url, e4), status_code: n2?.status }, r2 = { input: t3.args, response: n2, startTimestamp, endTimestamp: s2 }, a2 = { category: "fetch", data: i2, type: "http", level: M(i2.status_code) };
-            e4.emit("beforeOutgoingRequestBreadcrumb", a2, r2), _(a2, r2);
+            let n2 = t3.response, i2 = { ...t3.fetchData, url: gt(t3.fetchData.url, e4), status_code: n2?.status }, r2 = { input: t3.args, response: n2, startTimestamp, endTimestamp: s2 }, a2 = { category: "fetch", data: i2, type: "http", level: T(i2.status_code) };
+            e4.emit("beforeOutgoingRequestBreadcrumb", a2, r2), Q(a2, r2);
           }
         };
       }(e3));
-      if (t2.history) ot(/* @__PURE__ */ function(e4) {
+      if (t2.history) rt(/* @__PURE__ */ function(e4) {
         return function(t3) {
           if ((0, i.Lr)() !== e4) return;
-          let s2 = se(K.location.href), n2 = t3.from && se(t3.from) || s2, r2 = At(se(t3.to), s2) ?? t3.to;
-          _({ category: "navigation", data: { from: S(At(n2, s2) ?? t3.from), to: S(r2) } });
+          let s2 = se(H.location.href), n2 = t3.from && se(t3.from) || s2, r2 = ht(se(t3.to), s2) ?? t3.to;
+          Q({ category: "navigation", data: { from: S(ht(n2, s2) ?? t3.from), to: S(r2) } });
         };
       }(e3));
       if (t2.sentry) e3.on("beforeSendEvent", /* @__PURE__ */ function(e4) {
         return function(t3) {
-          (0, i.Lr)() !== e4 || _({ category: `sentry.${t3.type === "transaction" ? "transaction" : "event"}`, event_id: t3.event_id, level: t3.level, message: (0, i.mi)(t3) }, { event: t3 });
+          (0, i.Lr)() !== e4 || Q({ category: `sentry.${t3.type === "transaction" ? "transaction" : "event"}`, event_id: t3.event_id, level: t3.level, message: (0, i.mi)(t3) }, { event: t3 });
         };
       }(e3));
     } };
   });
-  function At(e2, t2) {
+  function ht(e2, t2) {
     if (e2 && t2 && !x(e2) && !x(t2) && e2.origin === t2.origin) return `${e2.pathname}${e2.search}${e2.hash}`;
   }
-  function mt(e2, t2) {
-    let s2 = e2 === "" ? K.location?.href : void 0;
+  function gt(e2, t2) {
+    let s2 = e2 === "" ? H.location?.href : void 0;
     return S(s2 ? s2.split("#")[0] ?? "" : e2, t2);
   }
-  let ft = "EventTarget,Window,Node,ApplicationCache,AudioTrackList,BroadcastChannel,ChannelMergerNode,CryptoOperation,EventSource,FileReader,HTMLUnknownElement,IDBDatabase,IDBRequest,IDBTransaction,KeyOperation,MediaController,MessagePort,ModalWindow,Notification,SVGElementInstance,Screen,SharedWorker,TextTrack,TextTrackCue,TextTrackList,WebSocket,WebSocketWorker,Worker,XMLHttpRequest,XMLHttpRequestEventTarget,XMLHttpRequestUpload".split(","), yt = (0, i.rn)((e2 = {}) => {
+  let At = "EventTarget,Window,Node,ApplicationCache,AudioTrackList,BroadcastChannel,ChannelMergerNode,CryptoOperation,EventSource,FileReader,HTMLUnknownElement,IDBDatabase,IDBRequest,IDBTransaction,KeyOperation,MediaController,MessagePort,ModalWindow,Notification,SVGElementInstance,Screen,SharedWorker,TextTrack,TextTrackCue,TextTrackList,WebSocket,WebSocketWorker,Worker,XMLHttpRequest,XMLHttpRequestEventTarget,XMLHttpRequestUpload".split(","), mt = (0, i.rn)((e2 = {}) => {
     let t2 = { XMLHttpRequest: true, eventTarget: true, requestAnimationFrame: true, setInterval: true, setTimeout: true, unregisterOriginalCallbacks: false, ...e2 };
     return { name: "BrowserApiErrors", setupOnce() {
-      if (t2.setTimeout) (0, i.zi)(K, "setTimeout", bt);
-      if (t2.setInterval) (0, i.zi)(K, "setInterval", bt);
-      if (t2.requestAnimationFrame) (0, i.zi)(K, "requestAnimationFrame", vt);
-      if (t2.XMLHttpRequest && "XMLHttpRequest" in K) (0, i.zi)(XMLHttpRequest.prototype, "send", It);
+      if (t2.setTimeout) (0, i.zi)(H, "setTimeout", ft);
+      if (t2.setInterval) (0, i.zi)(H, "setInterval", ft);
+      if (t2.requestAnimationFrame) (0, i.zi)(H, "requestAnimationFrame", yt);
+      if (t2.XMLHttpRequest && "XMLHttpRequest" in H) (0, i.zi)(XMLHttpRequest.prototype, "send", bt);
       let e3 = t2.eventTarget;
-      if (e3) (Array.isArray(e3) ? e3 : ft).forEach((e4) => function(e5, t3) {
-        let s2 = K[e5]?.prototype;
+      if (e3) (Array.isArray(e3) ? e3 : At).forEach((e4) => function(e5, t3) {
+        let s2 = H[e5]?.prototype;
         if (s2?.hasOwnProperty?.("addEventListener")) (0, i.zi)(s2, "addEventListener", function(s3) {
           return function(n2, r2, a2) {
             try {
-              if ("function" == typeof r2.handleEvent) r2.handleEvent = He(r2.handleEvent, { mechanism: { data: { handler: (0, i.ga)(r2), target: e5 }, handled: false, type: "auto.browser.browserapierrors.handleEvent" } });
+              if ("function" == typeof r2.handleEvent) r2.handleEvent = Ke(r2.handleEvent, { mechanism: { data: { handler: (0, i.ga)(r2), target: e5 }, handled: false, type: "auto.browser.browserapierrors.handleEvent" } });
             } catch {
             }
             if (t3.unregisterOriginalCallbacks) !function(e6, t4, s4) {
               if (e6 && "object" == typeof e6 && "removeEventListener" in e6 && "function" == typeof e6.removeEventListener) e6.removeEventListener(t4, s4);
             }(this, n2, r2);
-            return s3.apply(this, [n2, He(r2, { mechanism: { data: { handler: (0, i.ga)(r2), target: e5 }, handled: false, type: "auto.browser.browserapierrors.addEventListener" } }), a2]);
+            return s3.apply(this, [n2, Ke(r2, { mechanism: { data: { handler: (0, i.ga)(r2), target: e5 }, handled: false, type: "auto.browser.browserapierrors.addEventListener" } }), a2]);
           };
         }), (0, i.zi)(s2, "removeEventListener", function(e6) {
           return function(t4, s3, n2) {
@@ -16755,51 +16909,51 @@ Event: ${(0, i.mi)(e3)}`), true;
       }(e4, t2));
     } };
   });
-  function bt(e2) {
+  function ft(e2) {
     return function(...t2) {
-      return t2[0] = He(t2[0], { mechanism: { handled: false, type: `auto.browser.browserapierrors.${(0, i.ga)(e2)}` } }), e2.apply(this, t2);
+      return t2[0] = Ke(t2[0], { mechanism: { handled: false, type: `auto.browser.browserapierrors.${(0, i.ga)(e2)}` } }), e2.apply(this, t2);
     };
   }
-  function vt(e2) {
+  function yt(e2) {
     return function(t2) {
-      return e2.apply(this, [He(t2, { mechanism: { data: { handler: (0, i.ga)(e2) }, handled: false, type: "auto.browser.browserapierrors.requestAnimationFrame" } })]);
+      return e2.apply(this, [Ke(t2, { mechanism: { data: { handler: (0, i.ga)(e2) }, handled: false, type: "auto.browser.browserapierrors.requestAnimationFrame" } })]);
     };
   }
-  function It(e2) {
+  function bt(e2) {
     return function(...t2) {
       return ["onload", "onerror", "onprogress", "onreadystatechange"].forEach((e3) => {
         if (e3 in this && "function" == typeof this[e3]) (0, i.zi)(this, e3, function(t3) {
           let s2 = { mechanism: { data: { handler: (0, i.ga)(t3) }, handled: false, type: `auto.browser.browserapierrors.xhr.${e3}` } }, n2 = (0, i.Bi)(t3);
           if (n2) s2.mechanism.data.handler = (0, i.ga)(n2);
-          return He(t3, s2);
+          return Ke(t3, s2);
         });
       }), e2.apply(this, t2);
     };
   }
-  function Ct(e2, t2, s2) {
-    if (U.document) U.addEventListener(e2, t2, s2);
+  function vt(e2, t2, s2) {
+    if (z.document) z.addEventListener(e2, t2, s2);
   }
-  function kt(e2, t2, s2) {
-    if (U.document) U.removeEventListener(e2, t2, s2);
+  function It(e2, t2, s2) {
+    if (z.document) z.removeEventListener(e2, t2, s2);
   }
-  let Et = (0, i.rn)((e2 = {}) => {
+  let kt = (0, i.rn)((e2 = {}) => {
     let t2 = e2.lifecycle ?? "page";
     return { name: "BrowserSession", setupOnce() {
-      if (K.document === void 0) {
-        Ve && i.Sa.warn("Using the `browserSessionIntegration` in non-browser environments is not supported.");
+      if (H.document === void 0) {
+        He && i.Sa.warn("Using the `browserSessionIntegration` in non-browser environments is not supported.");
         return;
       }
       (0, i.O)({ ignoreDuration: true });
       let e3 = false;
       ((e4) => {
-        let t3 = U.requestIdleCallback || U.setTimeout;
-        if (U.document?.visibilityState === "hidden") e4();
+        let t3 = z.requestIdleCallback || z.setTimeout;
+        if (z.document?.visibilityState === "hidden") e4();
         else {
           let s3 = false, n3 = () => {
             if (!s3) e4(), s3 = true;
           };
-          Ct("visibilitychange", n3, { once: true, capture: true }), t3(() => {
-            n3(), kt("visibilitychange", n3, { capture: true });
+          vt("visibilitychange", n3, { once: true, capture: true }), t3(() => {
+            n3(), It("visibilitychange", n3, { capture: true });
           });
         }
       })(() => {
@@ -16810,27 +16964,27 @@ Event: ${(0, i.mi)(e3)}`), true;
         let s3 = t3.getUser();
         if (n2?.id !== s3?.id || n2?.ip_address !== s3?.ip_address) n2 = s3, e3 && (0, i.f)();
       });
-      if (t2 === "route") ot(({ from: t3, to: s3 }) => {
+      if (t2 === "route") rt(({ from: t3, to: s3 }) => {
         if (t3 !== s3) (0, i.O)({ ignoreDuration: true }), (0, i.f)(), e3 = true;
       });
     } };
-  }), Bt = (0, i.rn)(() => ({ name: "CultureContext", preprocessEvent(e2) {
-    let t2 = St();
+  }), wt = (0, i.rn)(() => ({ name: "CultureContext", preprocessEvent(e2) {
+    let t2 = Et();
     if (t2) e2.contexts = { ...e2.contexts, culture: { ...t2, ...e2.contexts?.culture } };
   }, processSegmentSpan(e2) {
-    let t2 = St();
+    let t2 = Et();
     if (t2) (0, i.Lt)(e2, { [r.sJ1]: t2.locale, [r.D5E]: t2.timezone, [r.Wg5]: t2.calendar });
   } }));
-  function St() {
+  function Et() {
     try {
-      let e2 = K.Intl;
+      let e2 = H.Intl;
       if (!e2) return;
       let t2 = e2.DateTimeFormat().resolvedOptions();
       return { locale: t2.locale, timezone: t2.timeZone, calendar: t2.calendar };
     } catch {
     }
   }
-  function _t(e2) {
+  function Bt(e2) {
     (0, i.fa)("error", function(e3) {
       if ((0, i.Ji)(e3)) {
         let { message: t2, filename: s2, lineno: n2, colno: i2, error } = e3;
@@ -16839,37 +16993,37 @@ Event: ${(0, i.mi)(e3)}`), true;
       return { msg: e3 };
     }(e2));
   }
-  function Qt(e2) {
+  function St(e2) {
     (0, i.fa)("unhandledrejection", e2);
   }
-  let xt = (0, i.rn)((e2 = {}) => {
+  let _t = (0, i.rn)((e2 = {}) => {
     let t2 = { onerror: true, onunhandledrejection: true, ...e2 };
     return { name: "GlobalHandlers", setupOnce() {
       Error.stackTraceLimit = 50;
     }, setup(e3) {
       if (t2.onerror) !function(e4) {
         !function(e5) {
-          (0, i.la)("error", e5), (0, i.ua)("error", () => K.addEventListener?.("error", _t));
+          (0, i.la)("error", e5), (0, i.ua)("error", () => H.addEventListener?.("error", Bt));
         }((t3) => {
-          let { stackParser: s2, attachStacktrace: n2 } = Mt();
-          if ((0, i.Lr)() !== e4 || ze(t3)) return;
+          let { stackParser: s2, attachStacktrace: n2 } = xt();
+          if ((0, i.Lr)() !== e4 || Ue(t3)) return;
           let { msg: r2, url: a2, line: o2, column: l2, error: c2 } = t3, u2 = function(e5, t4, s3, n3) {
             let r3 = e5.exception = e5.exception || {}, a3 = r3.values = r3.values || [], o3 = a3[0] = a3[0] || {}, l3 = o3.stacktrace = o3.stacktrace || {}, c3 = l3.frames = l3.frames || [];
             if (c3.length === 0) c3.push({ colno: n3, lineno: s3, filename: function(e6) {
               if (!(0, i.ra)(e6) || e6.length === 0) return;
               return e6.startsWith("data:") ? `<${ne(e6, false)}>` : e6;
-            }(t4) ?? Ge(), function: "?", in_app: true });
+            }(t4) ?? Fe(), function: "?", in_app: true });
             return e5;
-          }(Fe(s2, c2 || r2, void 0, n2, false), a2, o2, l2);
+          }(Oe(s2, c2 || r2, void 0, n2, false), a2, o2, l2);
           u2.level = "error", (0, i.l)(u2, { originalException: c2, mechanism: { handled: false, type: "auto.browser.global_handlers.onerror" } });
         });
-      }(e3), Dt("onerror");
+      }(e3), Qt("onerror");
       if (t2.onunhandledrejection) !function(e4) {
         !function(e5) {
-          (0, i.la)("unhandledrejection", e5), (0, i.ua)("unhandledrejection", () => K.addEventListener?.("unhandledrejection", Qt));
+          (0, i.la)("unhandledrejection", e5), (0, i.ua)("unhandledrejection", () => H.addEventListener?.("unhandledrejection", St));
         }((t3) => {
-          let { stackParser: s2, attachStacktrace: n2 } = Mt();
-          if ((0, i.Lr)() !== e4 || ze()) return;
+          let { stackParser: s2, attachStacktrace: n2 } = xt();
+          if ((0, i.Lr)() !== e4 || Ue()) return;
           let r2 = function(e5) {
             if ((0, i.ea)(e5)) return e5;
             try {
@@ -16878,75 +17032,75 @@ Event: ${(0, i.mi)(e3)}`), true;
             } catch {
             }
             return e5;
-          }(t3), a2 = (0, i.ea)(r2) ? { exception: { values: [{ type: "UnhandledRejection", value: `Non-Error promise rejection captured with value: ${String(r2)}` }] } } : Fe(s2, r2, void 0, n2, true);
+          }(t3), a2 = (0, i.ea)(r2) ? { exception: { values: [{ type: "UnhandledRejection", value: `Non-Error promise rejection captured with value: ${String(r2)}` }] } } : Oe(s2, r2, void 0, n2, true);
           a2.level = "error", (0, i.l)(a2, { originalException: r2, mechanism: { handled: false, type: "auto.browser.global_handlers.onunhandledrejection" } });
         });
-      }(e3), Dt("onunhandledrejection");
+      }(e3), Qt("onunhandledrejection");
     } };
   });
-  function Dt(e2) {
-    Ve && i.Sa.log(`Global Handler attached: ${e2}`);
+  function Qt(e2) {
+    He && i.Sa.log(`Global Handler attached: ${e2}`);
   }
-  function Mt() {
+  function xt() {
     return (0, i.Lr)()?.getOptions() || { stackParser: () => [], attachStacktrace: false };
   }
-  let Lt = (0, i.rn)(() => ({ name: "HttpContext", preprocessEvent(e2, t2, s2) {
-    if (!K.navigator && !K.location && !K.document) return;
-    let { url: n2, headers: r2 } = Je(s2), a2 = s2.getDataCollectionOptions().httpHeaders.request, o2 = Object.entries(e2.request?.headers ?? {}).filter(([e3]) => !(e3 in r2)), l2 = { ...(0, i.R)(r2, a2), ...Object.fromEntries(o2) };
+  let Dt = (0, i.rn)(() => ({ name: "HttpContext", preprocessEvent(e2, t2, s2) {
+    if (!H.navigator && !H.location && !H.document) return;
+    let { url: n2, headers: r2 } = ze(s2), a2 = s2.getDataCollectionOptions().httpHeaders.request, o2 = Object.entries(e2.request?.headers ?? {}).filter(([e3]) => !(e3 in r2)), l2 = { ...(0, i.R)(r2, a2), ...Object.fromEntries(o2) };
     e2.request = { url: S(n2, s2), ...e2.request, ...Object.keys(l2).length > 0 ? { headers: l2 } : { headers: void 0 } };
   }, processSpan(e2, t2) {
-    if (!K.navigator && !K.location && !K.document) return;
-    let s2 = Je(t2), n2 = (0, i.R)(s2.headers, t2.getDataCollectionOptions().httpHeaders.request), a2 = n2.Referer, { hostname: o2, protocol: l2 } = K.location || {};
+    if (!H.navigator && !H.location && !H.document) return;
+    let s2 = ze(t2), n2 = (0, i.R)(s2.headers, t2.getDataCollectionOptions().httpHeaders.request), a2 = n2.Referer, { hostname: o2, protocol: l2 } = H.location || {};
     (0, i.Lt)(e2, { [r.AKX]: n2["User-Agent"], [r.lab]: l2 === "file:" || o2 === "localhost" || o2 === "127.0.0.1" || o2 === "[::1]" || !!o2?.endsWith(".localhost"), ...e2.is_segment && { [r.aVR]: e2.attributes?.[r.kHP] !== "http.client" ? S(s2.url) : void 0, [`${r.HMV}.referer`]: a2 ? [a2] : void 0 } });
-  } })), Tt = (0, i.rn)((e2 = {}) => {
+  } })), Mt = (0, i.rn)((e2 = {}) => {
     let t2 = e2.limit || 5, s2 = e2.key || "cause";
     return { name: "LinkedErrors", preprocessEvent(e3, n2, i2) {
-      P(G, i2.getOptions().stackParser, s2, t2, e3, n2);
+      N(K, i2.getOptions().stackParser, s2, t2, e3, n2);
     } };
   });
-  function Rt(e2, t2, s2, n2) {
+  function Lt(e2, t2, s2, n2) {
     let i2 = { filename: e2, function: t2 === "<anonymous>" ? "?" : t2, in_app: true };
     if (s2 !== void 0) i2.lineno = s2;
     if (n2 !== void 0) i2.colno = n2;
     return i2;
   }
-  let Pt = /^\s*at (\S+?)(?::(\d+))(?::(\d+))\s*$/i, Ot = /^\s*at (?:(.+?\)(?: \[.+\])?|.*?) ?\((?![^(]*\) )(?:address at )?)?(?:async )?((?:<anonymous>|[-a-z]+:|.*bundle|\/)?.*?)(?::(\d+))?(?::(\d+))?\)?\s*$/i, Nt = /\((\S*)(?::(\d+))(?::(\d+))\)/, Ft = /at (.+?) ?\(data:(.+?),/, qt = [30, (e2) => {
-    let t2 = e2.match(Ft);
+  let Tt = /^\s*at (\S+?)(?::(\d+))(?::(\d+))\s*$/i, Rt = /^\s*at (?:(.+?\)(?: \[.+\])?|.*?) ?\((?![^(]*\) )(?:address at )?)?(?:async )?((?:<anonymous>|[-a-z]+:|.*bundle|\/)?.*?)(?::(\d+))?(?::(\d+))?\)?\s*$/i, Pt = /\((\S*)(?::(\d+))(?::(\d+))\)/, Ot = /at (.+?) ?\(data:(.+?),/, Nt = [30, (e2) => {
+    let t2 = e2.match(Ot);
     if (t2) return { filename: `<data:${t2[2]}>`, function: t2[1] };
-    let s2 = Pt.exec(e2);
+    let s2 = Tt.exec(e2);
     if (s2) {
       let [, e3, t3, n3] = s2;
-      return Rt(e3, "?", +t3, +n3);
+      return Lt(e3, "?", +t3, +n3);
     }
-    let n2 = Ot.exec(e2);
+    let n2 = Rt.exec(e2);
     if (n2) {
       if (n2[2]?.indexOf("eval") === 0) {
-        let e4 = Nt.exec(n2[2]);
+        let e4 = Pt.exec(n2[2]);
         if (e4) n2[2] = e4[1], n2[3] = e4[2], n2[4] = e4[3];
       }
-      let [e3, t3] = Ht(n2[1] || "?", n2[2]);
-      return Rt(t3, e3, n2[3] ? +n2[3] : void 0, n2[4] ? +n2[4] : void 0);
+      let [e3, t3] = Kt(n2[1] || "?", n2[2]);
+      return Lt(t3, e3, n2[3] ? +n2[3] : void 0, n2[4] ? +n2[4] : void 0);
     }
-  }], Gt = /^\s*(.*?)(?:\(([^()]*)\))?(?:^|@)?((?:[-a-z]+)?:\/.*?|\[native code\]|[^@]*(?:bundle|\d+\.js)|\/[\w\-. /=]+)(?::(\d+))?(?::(\d+))?\s*$/i, Ut = /(\S+) line (\d+)(?: > eval line \d+)* > eval/i, Kt = [50, (e2) => {
-    let t2 = Gt.exec(e2);
+  }], Ft = /^\s*(.*?)(?:\(([^()]*)\))?(?:^|@)?((?:[-a-z]+)?:\/.*?|\[native code\]|[^@]*(?:bundle|\d+\.js)|\/[\w\-. /=]+)(?::(\d+))?(?::(\d+))?\s*$/i, qt = /(\S+) line (\d+)(?: > eval line \d+)* > eval/i, Gt = [50, (e2) => {
+    let t2 = Ft.exec(e2);
     if (t2) {
       if (t2[3] && t2[3].indexOf(" > eval") > -1) {
-        let e4 = Ut.exec(t2[3]);
+        let e4 = qt.exec(t2[3]);
         if (e4) t2[1] = t2[1] || "eval", t2[3] = e4[1], t2[4] = e4[2], t2[5] = "";
       }
       let e3 = t2[3], s2 = t2[1] || "?";
-      return [s2, e3] = Ht(s2, e3), Rt(e3, s2, t2[4] ? +t2[4] : void 0, t2[5] ? +t2[5] : void 0);
+      return [s2, e3] = Kt(s2, e3), Lt(e3, s2, t2[4] ? +t2[4] : void 0, t2[5] ? +t2[5] : void 0);
     }
-  }], zt = (0, i.ma)(...[qt, Kt]), Ht = (e2, t2) => {
+  }], Ut = (0, i.ma)(...[Nt, Gt]), Kt = (e2, t2) => {
     let s2 = e2.indexOf("safari-extension") !== -1, n2 = e2.indexOf("safari-web-extension") !== -1;
     return s2 || n2 ? [e2.indexOf("@") !== -1 ? e2.split("@")[0] : "?", s2 ? `safari-extension:${t2}` : `safari-web-extension:${t2}`] : [e2, t2];
-  }, Jt = {};
-  function Vt(e2) {
-    let t2 = Jt[e2];
+  }, zt = {};
+  function Ht(e2) {
+    let t2 = zt[e2];
     if (t2) return t2;
-    let s2 = U[e2];
-    if (de(s2)) return Jt[e2] = s2.bind(U);
-    let n2 = U.document;
+    let s2 = z[e2];
+    if (ue(s2)) return zt[e2] = s2.bind(z);
+    let n2 = z.document;
     if (n2 && "function" == typeof n2.createElement) try {
       let t3 = n2.createElement("iframe");
       t3.hidden = true, n2.head.appendChild(t3);
@@ -16954,12 +17108,12 @@ Event: ${(0, i.mi)(e3)}`), true;
       if (i2?.[e2]) s2 = i2[e2];
       n2.head.removeChild(t3);
     } catch (t3) {
-      Te && i.Sa.warn(`Could not create sandbox iframe for ${e2} check, bailing to window.${e2}: `, t3);
+      Me && i.Sa.warn(`Could not create sandbox iframe for ${e2} check, bailing to window.${e2}: `, t3);
     }
-    return s2 ? Jt[e2] = s2.bind(U) : s2;
+    return s2 ? zt[e2] = s2.bind(z) : s2;
   }
-  let jt = 40;
-  function Yt(e2, t2 = Vt("fetch")) {
+  let Jt = 40;
+  function Vt(e2, t2 = Ht("fetch")) {
     let n2 = 0, r2 = 0;
     return function(e3, t3, s2 = u(e3.bufferSize || 64)) {
       let n3 = {};
@@ -17028,15 +17182,15 @@ Event: ${(0, i.mi)(e3)}`), true;
         let s3 = await t2(e2.url, a2);
         return { statusCode: s3.status, headers: { "x-sentry-rate-limits": s3.headers.get("X-Sentry-Rate-Limits"), "retry-after": s3.headers.get("Retry-After") } };
       } catch (e3) {
-        Jt.fetch = void 0;
+        zt.fetch = void 0;
         throw e3;
       } finally {
         n2 -= i2, r2--;
       }
-    }, u(e2.bufferSize || jt));
+    }, u(e2.bufferSize || Jt));
   }
-  let Wt = /^HTML(\w*)Element$/;
-  function $t(e2) {
+  let jt = /^HTML(\w*)Element$/;
+  function Yt(e2) {
     if (typeof window < "u" && e2 === window) return "[Window]";
     if (typeof document < "u" && e2 === document) return "[Document]";
     if (function(e3) {
@@ -17051,12 +17205,12 @@ Event: ${(0, i.mi)(e3)}`), true;
         let t3 = Object.getPrototypeOf(e3);
         return t3?.constructor ? t3.constructor.name : "null prototype";
       }(e2);
-      if (Wt.test(t2)) return `[HTMLElement: ${dt(e2)}]`;
+      if (jt.test(t2)) return `[HTMLElement: ${ut(e2)}]`;
     }
   }
-  let Zt = "sentry-sdk";
-  function Xt(e2) {
-    if (!e2.startsWith(`blob:${U.origin}/`) && !function(e3) {
+  let Wt = "sentry-sdk";
+  function $t(e2) {
+    if (!e2.startsWith(`blob:${z.origin}/`) && !function(e3) {
       let t2 = (0, i.Lr)()?.getDsn();
       return !!t2 && e3.startsWith(`${l(t2, {}).split("?")[0]}?`);
     }(e2) && !function(e3) {
@@ -17065,59 +17219,59 @@ Event: ${(0, i.mi)(e3)}`), true;
     }(e2)) throw TypeError(`Refusing to load ${e2} as a Sentry SDK script`);
     return e2;
   }
-  function es() {
+  function Zt() {
     try {
-      let e2 = U.trustedTypes?.createPolicy(Zt, { createScriptURL: Xt });
+      let e2 = z.trustedTypes?.createPolicy(Wt, { createScriptURL: $t });
       if (e2) return e2;
     } catch (e2) {
-      Te && i.Sa.warn(`Could not create the "${Zt}" Trusted Types policy. Add it to your \`trusted-types\` CSP directive (with \`'allow-duplicates'\` if the policy is created more than once, e.g. by different SDK versions on the same page).`, e2);
+      Me && i.Sa.warn(`Could not create the "${Wt}" Trusted Types policy. Add it to your \`trusted-types\` CSP directive (with \`'allow-duplicates'\` if the policy is created more than once, e.g. by different SDK versions on the same page).`, e2);
     }
     return { createScriptURL: (e2) => e2 };
   }
-  let ts = /* @__PURE__ */ new WeakMap(), ss = false;
-  function ns(e2) {
+  let Xt = /* @__PURE__ */ new WeakMap(), es = false;
+  function ts(e2) {
     if (e2 instanceof ArrayBuffer) return e2;
     if (ArrayBuffer.isView(e2)) {
       let { buffer: t2 } = e2;
       return t2 instanceof ArrayBuffer ? t2 : void 0;
     }
   }
-  function is(e2, t2) {
+  function ss(e2, t2) {
     try {
-      let s2 = ns(t2);
+      let s2 = ts(t2);
       if (s2 && e2.url && function(e3) {
         if (e3.headers.get("content-type")?.includes("application/wasm")) return true;
         let { url: t3 } = e3;
         return Boolean(t3 && /\.wasm(?:\?|#|$)/i.test(t3));
-      }(e2)) ts.set(s2, e2.url);
+      }(e2)) Xt.set(s2, e2.url);
     } catch {
     }
   }
-  let rs = false;
-  function as(e2, t2, s2) {
+  let ns = false;
+  function is(e2, t2, s2) {
     try {
       e2(t2, s2);
     } catch {
     }
   }
-  function os(e2, t2, s2) {
+  function rs(e2, t2, s2) {
     try {
       let n2 = t2 instanceof WebAssembly.Module ? t2 : "module" in t2 ? t2.module : void 0, i2 = function(e3) {
-        let t3 = ns(e3);
-        if (t3) return ts.get(t3);
+        let t3 = ts(e3);
+        if (t3) return Xt.get(t3);
       }(s2);
       if (n2 && i2) e2(n2, i2);
     } catch {
     }
   }
-  function ls(e2) {
+  function as(e2) {
     try {
       e2();
     } catch {
     }
   }
-  function cs(e2) {
-    let t2 = { offset: 0 }, s2 = us(e2, t2);
+  function os(e2) {
+    let t2 = { offset: 0 }, s2 = ls(e2, t2);
     if (s2 === void 0 || s2 === 0 || t2.offset + s2 !== e2.length) return null;
     try {
       return new TextDecoder("utf-8", { fatal: true }).decode(e2.subarray(t2.offset));
@@ -17125,7 +17279,7 @@ Event: ${(0, i.mi)(e3)}`), true;
       return null;
     }
   }
-  function us(e2, t2) {
+  function ls(e2, t2) {
     let s2 = 0, n2 = 0;
     while (t2.offset < e2.length) {
       let i2 = e2[t2.offset];
@@ -17136,8 +17290,8 @@ Event: ${(0, i.mi)(e3)}`), true;
       n2 += 7;
     }
   }
-  let ps = [];
-  function ds(e2, t2) {
+  let cs = [];
+  function us(e2, t2) {
     let { buildId: s2, debugFile: n2, moduleName: i2 } = function(e3) {
       let t3 = WebAssembly.Module.customSections(e3, "build_id"), s3 = null, n3 = null, i3 = t3[0];
       if (i3) {
@@ -17160,11 +17314,11 @@ Event: ${(0, i.mi)(e3)}`), true;
                 let s4 = e5[t5.offset];
                 t5.offset += 1;
                 if (s4 === void 0) return null;
-                let n4 = us(e5, t5);
+                let n4 = ls(e5, t5);
                 if (n4 === void 0 || t5.offset + n4 > e5.length) return null;
                 let i4 = t5.offset;
                 t5.offset += n4;
-                if (s4 === 0) return cs(e5.subarray(i4, i4 + n4));
+                if (s4 === 0) return os(e5.subarray(i4, i4 + n4));
               }
               return null;
             }(function(e5) {
@@ -17180,8 +17334,8 @@ Event: ${(0, i.mi)(e3)}`), true;
       return { buildId: s3, debugFile: n3, moduleName: a3 };
     }(e2);
     if (!s2) return null;
-    let r2 = As(t2);
-    if (r2 >= 0) ps.splice(r2, 1);
+    let r2 = hs(t2);
+    if (r2 >= 0) cs.splice(r2, 1);
     let a2 = null;
     if (n2) try {
       a2 = new URL(n2, t2).href;
@@ -17189,44 +17343,44 @@ Event: ${(0, i.mi)(e3)}`), true;
     }
     let o2 = { type: "wasm", code_id: s2, code_file: t2, debug_file: a2, debug_id: `${s2.padEnd(32, "0").slice(0, 32)}0` };
     if (i2) o2.moduleName = i2;
-    return ps.push(o2), o2;
+    return cs.push(o2), o2;
   }
-  function hs() {
-    return ps;
+  function ps() {
+    return cs;
   }
-  function gs(e2) {
+  function ds(e2) {
     let { moduleName, ...t2 } = e2;
     return t2;
   }
-  function As(e2) {
-    return ps.findIndex((t2) => t2.type === "wasm" && t2.code_file === e2);
+  function hs(e2) {
+    return cs.findIndex((t2) => t2.type === "wasm" && t2.code_file === e2);
   }
-  let ms = "_sentryBundlerPluginAppKey:", fs = i.Da, ys = (0, i.rn)((e2 = {}) => ({ name: "Wasm", setupOnce() {
+  let gs = "_sentryBundlerPluginAppKey:", As = i.Da, ms = (0, i.rn)((e2 = {}) => ({ name: "Wasm", setupOnce() {
     !function(e3) {
-      ls(() => function() {
-        if (ss || typeof Response > "u") return;
-        ss = true, (0, i.zi)(Response.prototype, "arrayBuffer", (e4) => function() {
-          return e4.call(this).then((e5) => (is(this, e5), e5));
+      as(() => function() {
+        if (es || typeof Response > "u") return;
+        es = true, (0, i.zi)(Response.prototype, "arrayBuffer", (e4) => function() {
+          return e4.call(this).then((e5) => (ss(this, e5), e5));
         }), (0, i.zi)(Response.prototype, "bytes", (e4) => function() {
-          return e4.call(this).then((e5) => (is(this, e5), e5));
+          return e4.call(this).then((e5) => (ss(this, e5), e5));
         });
-      }()), ls(() => function(e4) {
-        if (rs) return;
-        rs = true;
+      }()), as(() => function(e4) {
+        if (ns) return;
+        ns = true;
         let t2 = WebAssembly.instantiate;
         WebAssembly.instantiate = function(s3, ...n2) {
-          return t2(s3, ...n2).then((t3) => (os(e4, t3, s3), t3));
+          return t2(s3, ...n2).then((t3) => (rs(e4, t3, s3), t3));
         };
         let s2 = WebAssembly.compile;
         WebAssembly.compile = function(t3, ...n2) {
-          return s2(t3, ...n2).then((s3) => (os(e4, s3, t3), s3));
+          return s2(t3, ...n2).then((s3) => (rs(e4, s3, t3), s3));
         };
-      }(e3)), ls(() => function(e4) {
+      }(e3)), as(() => function(e4) {
         if ("instantiateStreaming" in WebAssembly) {
           let t2 = WebAssembly.instantiateStreaming;
           WebAssembly.instantiateStreaming = function(s2, ...n2) {
             return Promise.resolve(s2).then((s3) => t2(s3, ...n2).then((t3) => {
-              if (s3.url) as(e4, t3.module, s3.url);
+              if (s3.url) is(e4, t3.module, s3.url);
               return t3;
             }));
           };
@@ -17235,13 +17389,13 @@ Event: ${(0, i.mi)(e3)}`), true;
           let t2 = WebAssembly.compileStreaming;
           WebAssembly.compileStreaming = function(s2, ...n2) {
             return Promise.resolve(s2).then((s3) => t2(s3, ...n2).then((t3) => {
-              if (s3.url) as(e4, t3, s3.url);
+              if (s3.url) is(e4, t3, s3.url);
               return t3;
             }));
           };
         }
       }(e3));
-    }(ds);
+    }(us);
   }, processEvent(t2) {
     let s2 = false, n2 = t2.debug_meta?.images?.length || 0;
     if (t2.exception?.values) t2.exception.values.forEach((t3) => {
@@ -17249,14 +17403,14 @@ Event: ${(0, i.mi)(e3)}`), true;
         let n3 = false;
         return e3.forEach((e4) => {
           if (!e4.filename) return;
-          let i2 = e4.filename.split("("), r2 = i2[i2.length - 1].match(bs);
-          if (!r2) r2 = e4.filename.match(bs);
+          let i2 = e4.filename.split("("), r2 = i2[i2.length - 1].match(fs);
+          if (!r2) r2 = e4.filename.match(fs);
           if (r2) {
-            let i3 = As(r2[1]), a2 = function(e5) {
-              return (fs._sentryWasmImages || []).findIndex((t5) => t5.type === "wasm" && t5.code_file === e5);
+            let i3 = hs(r2[1]), a2 = function(e5) {
+              return (As._sentryWasmImages || []).findIndex((t5) => t5.type === "wasm" && t5.code_file === e5);
             }(r2[1]);
             e4.instruction_addr = r2[2], e4.filename = r2[1], e4.platform = "native";
-            if (t4) e4.module_metadata = { ...e4.module_metadata, [`${ms}${t4}`]: true };
+            if (t4) e4.module_metadata = { ...e4.module_metadata, [`${gs}${t4}`]: true };
             if (i3 < 0 && a2 < 0) {
               let t5 = function(e5, t6, s4) {
                 let n4 = function(e6) {
@@ -17274,44 +17428,44 @@ Event: ${(0, i.mi)(e3)}`), true;
                 r3(t6, false), r3(s4, true);
                 let a3 = i4[0];
                 if (!(!a3 || i4.some((e6) => e6.debugId !== a3.debugId))) return { index: a3.index, worker: a3.worker, codeFile: a3.codeFile };
-              }(r2[1], hs(), fs._sentryWasmImages || []);
+              }(r2[1], ps(), As._sentryWasmImages || []);
               if (t5) e4.filename = t5.codeFile, t5.worker ? a2 = t5.index : i3 = t5.index;
             }
             if (i3 >= 0) e4.addr_mode = `rel:${s3 + i3}`, n3 = true;
-            else if (a2 >= 0) e4.addr_mode = `rel:${s3 + hs().length + a2}`, n3 = true;
+            else if (a2 >= 0) e4.addr_mode = `rel:${s3 + ps().length + a2}`, n3 = true;
           }
         }), n3;
       }(t3.stacktrace.frames, e2.applicationKey, n2) || s2;
     });
     if (s2) {
       t2.debug_meta = t2.debug_meta || {};
-      let e3 = hs().map(gs), s3 = (fs._sentryWasmImages || []).map(gs);
+      let e3 = ps().map(ds), s3 = (As._sentryWasmImages || []).map(ds);
       t2.debug_meta.images = [...t2.debug_meta.images || [], ...e3, ...s3];
     }
     return t2;
-  } })), bs = /^(.*?):wasm-function\[\d+\]:(0x[a-fA-F0-9]+)$/, vs = location.href, Is = document.title, Cs = vs, ks = (e2) => {
+  } })), fs = /^(.*?):wasm-function\[\d+\]:(0x[a-fA-F0-9]+)$/, ys = location.href, bs = document.title, vs = ys, Is = (e2) => {
     try {
-      let t2 = e2 === void 0 ? vs : new URL(`/games/${encodeURIComponent(e2)}`, vs).href;
-      if (t2 === Cs) return;
-      let s2 = { page_location: t2, page_title: e2 ?? Is, page_referrer: Cs };
-      Cs = t2, window.gtag?.("set", s2), window.gtag?.("event", "page_view", s2);
+      let t2 = e2 === void 0 ? ys : new URL(`/games/${encodeURIComponent(e2)}`, ys).href;
+      if (t2 === vs) return;
+      let s2 = { page_location: t2, page_title: e2 ?? bs, page_referrer: vs };
+      vs = t2, window.gtag?.("set", s2), window.gtag?.("event", "page_view", s2);
     } catch {
     }
-  }, ws = [["path", { d: "M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" }], ["circle", { cx: "12", cy: "12", r: "3" }]], Es = { xmlns: "http://www.w3.org/2000/svg", width: 24, height: 24, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", "stroke-width": 2, "stroke-linecap": "round", "stroke-linejoin": "round" }, Bs = ([e2, t2, s2]) => {
+  }, Cs = [["path", { d: "M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" }], ["circle", { cx: "12", cy: "12", r: "3" }]], ks = { xmlns: "http://www.w3.org/2000/svg", width: 24, height: 24, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", "stroke-width": 2, "stroke-linecap": "round", "stroke-linejoin": "round" }, ws = ([e2, t2, s2]) => {
     let n2 = document.createElementNS("http://www.w3.org/2000/svg", e2);
     Object.keys(t2).forEach((e3) => {
       n2.setAttribute(e3, String(t2[e3]));
     });
     if (s2?.length) s2.forEach((e3) => {
-      let t3 = Bs(e3);
+      let t3 = ws(e3);
       n2.appendChild(t3);
     });
     return n2;
-  }, Ss = (e2) => {
+  }, Es = (e2) => {
     if (!e2 || "object" != typeof e2) return false;
     for (let t2 in e2) if (Object.prototype.hasOwnProperty.call(e2, t2) && (t2.startsWith("aria-") || t2 === "role" || t2 === "title") && e2[t2] != null) return true;
     return false;
-  }, _s = (e2) => "string" == typeof e2 ? e2.split(" ").filter(Boolean) : !e2 || !e2.class ? [] : e2.class && "string" == typeof e2.class ? e2.class.split(" ").filter(Boolean) : e2.class && Array.isArray(e2.class) ? e2.class.filter(Boolean) : [], Qs = (e2, { nameAttr: t2, icons: s2, attrs: n2 }) => {
+  }, Bs = (e2) => "string" == typeof e2 ? e2.split(" ").filter(Boolean) : !e2 || !e2.class ? [] : e2.class && "string" == typeof e2.class ? e2.class.split(" ").filter(Boolean) : e2.class && Array.isArray(e2.class) ? e2.class.filter(Boolean) : [], Ss = (e2, { nameAttr: t2, icons: s2, attrs: n2 }) => {
     let i2 = e2.getAttribute(t2);
     if (i2 == null) return;
     let r2 = s2[((e3) => {
@@ -17329,7 +17483,7 @@ Event: ${(0, i.mi)(e3)}`), true;
       return t3.charAt(0).toUpperCase() + t3.slice(1);
     })(i2)];
     if (!r2) return console.warn(`${e2.outerHTML} icon name was not found in the provided icons object.`);
-    let a2 = Array.from(e2.attributes).reduce((e3, t3) => (e3[t3.name] = t3.value, e3), {}), o2 = Ss(a2) || Ss(n2) ? {} : { "aria-hidden": "true" }, l2 = { ...Es, "data-lucide": i2, ...o2, ...n2, ...a2 }, c2 = _s(a2), u2 = _s(n2), p2 = ((...e3) => {
+    let a2 = Array.from(e2.attributes).reduce((e3, t3) => (e3[t3.name] = t3.value, e3), {}), o2 = Es(a2) || Es(n2) ? {} : { "aria-hidden": "true" }, l2 = { ...ks, "data-lucide": i2, ...o2, ...n2, ...a2 }, c2 = Bs(a2), u2 = Bs(n2), p2 = ((...e3) => {
       let t3 = /* @__PURE__ */ new Set();
       for (let s3 of e3) if ("string" == typeof s3) {
         for (let e4 of s3.split(/\s+/)) if (e4) t3.add(e4);
@@ -17338,133 +17492,26 @@ Event: ${(0, i.mi)(e3)}`), true;
     })("lucide", `lucide-${i2}`, ...c2, ...u2);
     if (p2) Object.assign(l2, { class: p2 });
     let d2 = ((e3, t3 = {}) => {
-      let s3 = { ...Es, ...t3 };
-      return Bs(["svg", s3, e3]);
+      let s3 = { ...ks, ...t3 };
+      return ws(["svg", s3, e3]);
     })(r2, l2);
     return e2.parentNode?.replaceChild(d2, e2);
-  }, xs = ({ icons: icons2 = {}, nameAttr: e2 = "data-lucide", attrs = {}, root: t2 = document, inTemplates: s2 } = {}) => {
+  }, _s = ({ icons: icons2 = {}, nameAttr: e2 = "data-lucide", attrs = {}, root: t2 = document, inTemplates: s2 } = {}) => {
     if (!Object.values(icons2).length) throw Error("Please provide an icons object.\nIf you want to use all the icons you can import it like:\n `import { createIcons, icons } from 'lucide';\nlucide.createIcons({icons});`");
     if (t2 === void 0) throw Error("`createIcons()` only works in a browser environment.");
-    Array.from(t2.querySelectorAll(`[${e2}]`)).forEach((t3) => Qs(t3, { nameAttr: e2, icons: icons2, attrs }));
-    if (s2) Array.from(t2.querySelectorAll("template")).forEach((t3) => xs({ icons: icons2, nameAttr: e2, attrs, root: t3.content, inTemplates: s2 }));
+    Array.from(t2.querySelectorAll(`[${e2}]`)).forEach((t3) => Ss(t3, { nameAttr: e2, icons: icons2, attrs }));
+    if (s2) Array.from(t2.querySelectorAll("template")).forEach((t3) => _s({ icons: icons2, nameAttr: e2, attrs, root: t3.content, inTemplates: s2 }));
     if (e2 === "data-lucide") {
       let e3 = t2.querySelectorAll("[icon-name]");
-      if (e3.length > 0) console.warn("[Lucide] Some icons were found with the now deprecated icon-name attribute. These will still be replaced for backwards compatibility, but will no longer be supported in v1.0 and you should switch to data-lucide"), Array.from(e3).forEach((e4) => Qs(e4, { nameAttr: "icon-name", icons: icons2, attrs }));
+      if (e3.length > 0) console.warn("[Lucide] Some icons were found with the now deprecated icon-name attribute. These will still be replaced for backwards compatibility, but will no longer be supported in v1.0 and you should switch to data-lucide"), Array.from(e3).forEach((e4) => Ss(e4, { nameAttr: "icon-name", icons: icons2, attrs }));
     }
   };
-  var H = s(233), Ds = s(906);
-  let Ms = { keypad: true, smooth: false, layout: "fit", size: 1, music: 100, effect: 100, speed: 1 }, Ls = [0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3, 4], Ts = ["\uC791\uAC8C", "\uBCF4\uD1B5", "\uD06C\uAC8C"], Rs = ["0.82", "1", "1.15"], Ps = { fit: "\uB9DE\uCDA4", top: "\uC704\uCABD", stretch: "\uAF49 \uCC44\uC6C0" }, Os = "", Ns = (e2) => "mm:" + e2, Fs = (e2) => {
-    try {
-      return { ...Ms, ...JSON.parse(localStorage.getItem(Ns(e2)) ?? "{}") };
-    } catch {
-      return { ...Ms };
-    }
-  }, qs = (e2) => {
-    try {
-      localStorage.setItem(Ns(Os), JSON.stringify(e2));
-    } catch {
-    }
-  }, Gs = () => {
-  }, Us = Promise.all([s.e(515), s.e(760)]).then(() => s(515)).then((e2) => {
-    Gs = (t2) => {
-      try {
-        e2.set_game_speed(t2);
-      } catch {
-      }
-    };
-  }).catch(() => {
-  }), Ks = (e2) => {
-    let t2 = document.getElementById("player-view");
-    t2.classList.toggle("mm-nokeypad", !e2.keypad), t2.classList.toggle("mm-smooth", e2.smooth), t2.classList.toggle("mm-top-align", e2.layout === "top"), t2.classList.toggle("mm-stretch", e2.layout === "stretch"), t2.style.setProperty("--mm-k", Rs[e2.size]), (0, Ds.Kk)(e2.music / 100, e2.effect / 100), Us.then(() => Gs(e2.speed));
-  }, J = (e2, t2 = "", s2 = "") => {
-    let n2 = document.createElement(e2);
-    if (t2) n2.className = t2;
-    if (s2) n2.textContent = s2;
-    return n2;
-  }, zs = (e2) => {
-    let t2 = Fs(Os);
-    (0, H.QH)(true);
-    let s2 = J("div", "mm-menu"), n2 = J("div", "mm-sheet");
-    s2.append(n2);
-    let i2 = () => {
-      s2.remove(), (0, H.QH)(false);
-    };
-    s2.addEventListener("click", (e3) => {
-      if (e3.target === s2) i2();
-    });
-    let r2 = J("div", "mm-head"), a2 = J("div");
-    a2.append(J("h2", "", Os || "\uAC8C\uC784"), J("p", "", "\u25CF \uC77C\uC2DC\uC815\uC9C0\uB428 \xB7 \uB2EB\uC73C\uBA74 \uC774\uC5B4\uC11C \uC9C4\uD589\uB3FC\uC694"));
-    let o2 = J("button", "mm-close", "\u2715");
-    o2.setAttribute("aria-label", "\uB2EB\uAE30"), o2.onclick = i2, r2.append(J("div", "mm-badge", "WIE"), a2, o2);
-    let l2 = J("div", "mm-grid"), c2 = (e3, s3, n3, i3, r3) => {
-      let a3 = J("button", "mm-tile"), o3 = () => {
-        a3.replaceChildren(J("i", "", e3), J("b", "", s3), J("span", "", n3())), a3.classList.toggle("on", i3());
-      };
-      a3.onclick = () => {
-        r3(), qs(t2), Ks(t2), o3();
-      }, o3(), l2.append(a3);
-    };
-    c2("\u2328", "\uD0A4\uD328\uB4DC", () => t2.keypad ? "\uBCF4\uC784" : "\uC228\uAE40", () => t2.keypad, () => {
-      t2.keypad = !t2.keypad;
-    }), c2("\u25D0", "\uD654\uC9C8", () => t2.smooth ? "\uBD80\uB4DC\uB7FD\uAC8C" : "\uC120\uBA85\uD558\uAC8C", () => t2.smooth, () => {
-      t2.smooth = !t2.smooth;
-    }), c2("\u2922", "\uBC30\uC728\xB7\uC704\uCE58", () => Ps[t2.layout], () => t2.layout !== "fit", () => {
-      t2.layout = t2.layout === "fit" ? "top" : t2.layout === "top" ? "stretch" : "fit";
-    }), c2("\u25A6", "\uD0A4\uD328\uB4DC \uD06C\uAE30", () => Ts[t2.size], () => t2.size !== 1, () => {
-      t2.size = (t2.size + 1) % 3;
-    });
-    let u2 = J("button", "mm-tile");
-    u2.append(J("i", "", "\u26A1"), J("b", "", "\uCE58\uD2B8"), J("span", "", "\uBA54\uBAA8\uB9AC \uAC80\uC0C9 \u203A")), u2.onclick = () => {
-      i2(), (0, H.SH)();
-    };
-    let p2 = J("button", "mm-tile");
-    p2.append(J("i", "", "\u{1F4BE}"), J("b", "", "\uC138\uC774\uBE0C"), J("span", "", "\uBC31\uC5C5\xB7\uBCF5\uC6D0 \u203A")), p2.onclick = () => {
-      i2(), (0, H.Y2)();
-    }, l2.append(u2, p2);
-    let d2 = J("div", "mm-card"), h2 = J("h3", "", "\uBC30\uACBD\uC74C \xB7 \uD6A8\uACFC\uC74C");
-    h2.append(J("small", "", "\uC774 \uAC8C\uC784\uC5D0\uB9CC")), d2.append(h2);
-    let g2 = (e3, s3, n3) => {
-      let i3 = J("div", "mm-row"), r3 = document.createElement("input");
-      r3.type = "range", r3.min = "0", r3.max = "100", r3.step = "5", r3.value = String(s3());
-      let a3 = J("output", "", s3() + "%");
-      r3.oninput = () => {
-        n3(r3.valueAsNumber), a3.textContent = r3.value + "%", Ks(t2);
-      }, r3.onchange = () => qs(t2), i3.append(J("label", "", e3), r3, a3), d2.append(i3);
-    };
-    g2("\uBC30\uACBD\uC74C", () => t2.music, (e3) => {
-      t2.music = e3;
-    }), g2("\uD6A8\uACFC\uC74C", () => t2.effect, (e3) => {
-      t2.effect = e3;
-    });
-    let A2 = J("div", "mm-seg"), m2 = (e3, t3) => {
-      let s3 = J("button", (0, H.yj)() === t3 ? "on" : "", e3);
-      return s3.onclick = () => {
-        (0, H.MB)(t3);
-        for (let e4 of Array.from(A2.children)) e4.classList.toggle("on", e4 === s3);
-      }, s3;
-    };
-    A2.append(m2("\uC6D0\uB798 \uBC30\uACBD\uC74C", false), m2("MP3 \uBC30\uACBD\uC74C", true)), d2.append(A2, J("p", "mm-note", (0, H.yv)() ? "MP3 \uBC30\uACBD\uC74C: \uAC8C\uC784 zip\uC758 mp3bgm \uD3F4\uB354 \uACE1\uC73C\uB85C \uBC14\uAFD4 \uD2C0\uC5B4\uC694." : "\uC774 \uAC8C\uC784 zip\uC5D0\uB294 mp3bgm \uD3F4\uB354\uAC00 \uC5C6\uC5B4\uC11C \uC6D0\uB798 \uBC30\uACBD\uC74C\uB9CC \uB098\uC640\uC694."));
-    let f2 = J("div", "mm-card"), y2 = J("div", "mm-speed"), b2 = J("div");
-    b2.append(J("b", "", "\uAC8C\uC784 \uC18D\uB3C4"), J("p", "mm-note", "\uC774 \uAC8C\uC784\uC5D0\uB9CC \xB7 \uC18C\uB9AC\uB294 \uC6D0\uB798 \uC18D\uB3C4"));
-    let v2 = J("button", "", "\u2212"), I2 = J("button", "", "+"), C2 = J("strong", "", t2.speed + "x"), k2 = (e3) => {
-      let s3 = Math.max(0, Math.min(Ls.length - 1, Ls.indexOf(t2.speed) + e3));
-      t2.speed = Ls[s3] ?? 1, C2.textContent = t2.speed + "x", qs(t2), Ks(t2);
-    };
-    v2.onclick = () => k2(-1), I2.onclick = () => k2(1), y2.append(b2, v2, C2, I2), f2.append(y2);
-    let w2 = J("div", "mm-actions"), E2 = J("button", "mm-quit", "\uAC8C\uC784 \uB05D\uB0B4\uAE30");
-    E2.onclick = () => {
-      i2(), e2();
-    };
-    let B2 = J("button", "mm-resume", "\uAC8C\uC784\uC73C\uB85C \uB3CC\uC544\uAC00\uAE30");
-    B2.onclick = i2, w2.append(E2, B2), n2.append(r2, l2, d2, f2, w2), document.body.append(s2);
-  }, Hs = () => {
-  };
-  (0, H.T1)(() => [{ label: "\uAC8C\uC784 \uBA54\uB274 (\uD1B1\uB2C8)", action: () => zs(Hs) }, { label: "\uC138\uC774\uBE0C \uBC31\uC5C5 / \uBCF5\uC6D0", action: H.Y2 }]);
-  let Js = { Digit1: "1", Digit2: "2", Digit3: "3", KeyQ: "4", KeyW: "5", KeyE: "6", KeyA: "7", KeyS: "8", KeyD: "9", KeyZ: "*", KeyX: "0", KeyC: "#", Backspace: "CLR", ArrowUp: "UP", ArrowLeft: "LEFT", ArrowRight: "RIGHT", ArrowDown: "DOWN", Enter: "OK", NumpadEnter: "OK", Space: "OK", ShiftLeft: "SOFT1", ShiftRight: "SOFT2" }, Vs = { ArrowDown: [["path", { d: "M12 5v14" }], ["path", { d: "m19 12-7 7-7-7" }]], ArrowLeft: [["path", { d: "m12 19-7-7 7-7" }], ["path", { d: "M19 12H5" }]], ArrowRight: [["path", { d: "M5 12h14" }], ["path", { d: "m12 5 7 7-7 7" }]], ArrowUp: [["path", { d: "m5 12 7-7 7 7" }], ["path", { d: "M12 19V5" }]], Minus: [["path", { d: "M5 12h14" }]], Settings: ws };
+  var Qs = s(760);
+  let xs = { Digit1: "1", Digit2: "2", Digit3: "3", KeyQ: "4", KeyW: "5", KeyE: "6", KeyA: "7", KeyS: "8", KeyD: "9", KeyZ: "*", KeyX: "0", KeyC: "#", Backspace: "CLR", ArrowUp: "UP", ArrowLeft: "LEFT", ArrowRight: "RIGHT", ArrowDown: "DOWN", Enter: "OK", NumpadEnter: "OK", Space: "OK", ShiftLeft: "SOFT1", ShiftRight: "SOFT2" }, Ds = { ArrowDown: [["path", { d: "M12 5v14" }], ["path", { d: "m19 12-7 7-7-7" }]], ArrowLeft: [["path", { d: "m12 19-7-7 7-7" }], ["path", { d: "M19 12H5" }]], ArrowRight: [["path", { d: "M5 12h14" }], ["path", { d: "m12 5 7 7-7 7" }]], ArrowUp: [["path", { d: "m5 12 7-7 7 7" }], ["path", { d: "M12 19V5" }]], Minus: [["path", { d: "M5 12h14" }]], Settings: Cs };
   var V = s(78);
-  let X = [["path", { d: "M18 6 6 18" }], ["path", { d: "m6 6 12 12" }]], icons = { CircleHelp: [["circle", { cx: "12", cy: "12", r: "10" }], ["path", { d: "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" }], ["path", { d: "M12 17h.01" }]], EllipsisVertical: [["circle", { cx: "12", cy: "12", r: "1" }], ["circle", { cx: "12", cy: "5", r: "1" }], ["circle", { cx: "12", cy: "19", r: "1" }]], Globe2: [["path", { d: "M21.54 15H17a2 2 0 0 0-2 2v4.54" }], ["path", { d: "M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" }], ["path", { d: "M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" }], ["circle", { cx: "12", cy: "12", r: "10" }]], Plus: [["path", { d: "M5 12h14" }], ["path", { d: "M12 5v14" }]], Settings: ws, Trash2: [["path", { d: "M10 11v6" }], ["path", { d: "M14 11v6" }], ["path", { d: "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" }], ["path", { d: "M3 6h18" }], ["path", { d: "M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" }]], Upload: [["path", { d: "M12 3v12" }], ["path", { d: "m17 8-5-5-5 5" }], ["path", { d: "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" }]], X };
-  var js = s(755);
-  let Ys = [["path", { d: "m5 8 6 6" }], ["path", { d: "m4 14 6-6 2-3" }], ["path", { d: "M2 5h12" }], ["path", { d: "M7 2h1" }], ["path", { d: "m22 22-5-10-5 10" }], ["path", { d: "M14 18h6" }]], Ws = [["path", { d: "m19 6-5.2-3.9a.5.5 0 0 0-.8.4V18" }], ["circle", { cx: "9", cy: "18", r: "4" }]], j = [["path", { d: "M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" }], ["path", { d: "M16 9a5 5 0 0 1 0 6" }], ["path", { d: "M19.364 18.364a9 9 0 0 0 0-12.728" }]], $s = () => {
+  let X = [["path", { d: "M18 6 6 18" }], ["path", { d: "m6 6 12 12" }]], icons = { CircleHelp: [["circle", { cx: "12", cy: "12", r: "10" }], ["path", { d: "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" }], ["path", { d: "M12 17h.01" }]], EllipsisVertical: [["circle", { cx: "12", cy: "12", r: "1" }], ["circle", { cx: "12", cy: "5", r: "1" }], ["circle", { cx: "12", cy: "19", r: "1" }]], Globe2: [["path", { d: "M21.54 15H17a2 2 0 0 0-2 2v4.54" }], ["path", { d: "M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" }], ["path", { d: "M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" }], ["circle", { cx: "12", cy: "12", r: "10" }]], Plus: [["path", { d: "M5 12h14" }], ["path", { d: "M12 5v14" }]], Settings: Cs, Trash2: [["path", { d: "M10 11v6" }], ["path", { d: "M14 11v6" }], ["path", { d: "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" }], ["path", { d: "M3 6h18" }], ["path", { d: "M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" }]], Upload: [["path", { d: "M12 3v12" }], ["path", { d: "m17 8-5-5-5 5" }], ["path", { d: "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" }]], X };
+  var Ms = s(755);
+  let Ls = [["path", { d: "m5 8 6 6" }], ["path", { d: "m4 14 6-6 2-3" }], ["path", { d: "M2 5h12" }], ["path", { d: "M7 2h1" }], ["path", { d: "m22 22-5-10-5 10" }], ["path", { d: "M14 18h6" }]], Ts = [["path", { d: "m19 6-5.2-3.9a.5.5 0 0 0-.8.4V18" }], ["circle", { cx: "9", cy: "18", r: "4" }]], Rs = [["path", { d: "M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" }], ["path", { d: "M16 9a5 5 0 0 1 0 6" }], ["path", { d: "M19.364 18.364a9 9 0 0 0 0-12.728" }]], Ps = () => {
     (0, V.UK)();
     (async () => {
       !function(e3 = {}) {
@@ -17485,20 +17532,20 @@ Event: ${(0, i.mi)(e3)}`), true;
           } } };
         }(e3), s2 = !t3.skipBrowserExtensionCheck && function() {
           if (function() {
-            if (K.window === void 0) return false;
-            let e4 = K;
+            if (H.window === void 0) return false;
+            let e4 = H;
             if (e4.nw || !(e4.chrome || e4.browser)?.runtime?.id) return false;
-            let t4 = Ge();
-            return K !== K.top || !/^(?:chrome-extension|moz-extension|ms-browser-extension|safari-web-extension):\/\//.test(t4);
+            let t4 = Fe();
+            return H !== H.top || !/^(?:chrome-extension|moz-extension|ms-browser-extension|safari-web-extension):\/\//.test(t4);
           }()) {
-            if (Ve) (0, i.xa)(() => {
+            if (He) (0, i.xa)(() => {
               console.error("[Sentry] You cannot use Sentry.init() in a browser extension, see: https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/");
             });
             return true;
           }
           return false;
-        }(), n2 = t3.defaultIntegrations ?? [T(), ye(), Le(), yt(), gt(), De(), xt(), Tt(), N(), Lt(), Bt(), Et()], r3 = (0, i.an)({ integrations: t3.integrations, defaultIntegrations: n2 }), a3 = { ...t3, ...je(t3), enabled: !s2 && t3.enabled, stackParser: (0, i.va)(t3.stackParser || zt), integrations: r3, transport: t3.transport || Yt };
-        (0, i.Oi)($t), function(e4, t4) {
+        }(), n2 = t3.defaultIntegrations ?? [P(), me(), De(), mt(), dt(), Qe(), _t(), Mt(), q(), Dt(), wt(), kt()], r3 = (0, i.an)({ integrations: t3.integrations, defaultIntegrations: n2 }), a3 = { ...t3, ...Je(t3), enabled: !s2 && t3.enabled, stackParser: (0, i.va)(t3.stackParser || Ut), integrations: r3, transport: t3.transport || Vt };
+        (0, i.Oi)(Yt), function(e4, t4) {
           if (t4.debug === true) i.Oa ? i.Sa.enable() : (0, i.xa)(() => {
             console.warn("[Sentry] Cannot initialize SDK with `debug` option using a non-debug bundle.");
           });
@@ -17513,8 +17560,8 @@ Event: ${(0, i.mi)(e3)}`), true;
           return function(e5) {
             (0, i.Rr)().setClient(e5);
           }(s3), s3.init(), s3;
-        }(We, a3);
-      }({ dsn: "", environment: "development", release: "local", integrations: [ys()], denyUrls: [/googlesyndication\.com/], ignoreErrors: ["Non-Error promise rejection captured with value: undefined", "Blocked a frame with origin", "Failed to fetch", "Load failed", "Response body loading was aborted", "ResizeObserver loop limit exceeded"] });
+        }(je, a3);
+      }({ dsn: "", environment: "development", release: "local", integrations: [ms()], denyUrls: [/googlesyndication\.com/], ignoreErrors: ["Non-Error promise rejection captured with value: undefined", "Blocked a frame with origin", "Failed to fetch", "Load failed", "Response body loading was aborted", "ResizeObserver loop limit exceeded"] });
       let e2 = (0, n.Kw)(), t2 = await (async () => ((0, n.Kw)() ? await Promise.all([s.e(760), s.e(307)]).then(() => s(307)) : await Promise.all([s.e(515), s.e(760), s.e(579)]).then(() => s(579))).initializeWie())();
       document.documentElement.classList.add(t2.rendering === "native" ? "native" : "browser");
       let r2 = document.getElementById("player-output");
@@ -17560,23 +17607,23 @@ Event: ${(0, i.mi)(e3)}`), true;
             e4.value = (0, V.JK)(), window.alert((0, V.t)("settingsSaveFailed", { error: String(t4) }));
           }
         });
-        return xs({ icons: { Languages: Ys, Music2: Ws, Volume2: j, X }, root: t3 }), o3;
+        return _s({ icons: { Languages: Ls, Music2: Ts, Volume2: Rs, X }, root: t3 }), o3;
       })(t2), u2 = false;
       window.addEventListener("pagehide", () => {
         u2 = true;
       }), window.addEventListener("pageshow", () => {
         u2 = false;
-        if (!a2.hidden) ks();
+        if (!a2.hidden) Is();
       }), await (async (e3, t3, s2) => {
         let n2 = document.getElementById("library-view"), i2 = document.getElementById("library-pages"), r3 = document.getElementById("page-indicators"), a3 = document.getElementById("library-menu-toggle"), o3 = document.getElementById("library-menu"), l2 = document.getElementById("menu-add-app"), c3 = document.getElementById("app-menu"), u3 = document.getElementById("menu-install-additional-archive"), p2 = document.getElementById("menu-delete-app"), d2 = document.getElementById("menu-delete-storage"), h2 = document.getElementById("menu-settings"), g2 = document.getElementById("menu-help"), A2 = document.getElementById("import-dialog"), m2 = document.getElementById("choose-archive"), f2 = document.getElementById("archive-input"), y2 = document.getElementById("additional-archive-input"), b2 = document.getElementById("import-status"), v2 = document.getElementById("delete-dialog"), I2 = document.getElementById("delete-heading"), C2 = document.getElementById("delete-description"), k2 = document.getElementById("delete-app-title"), w2 = document.getElementById("confirm-delete"), E2 = document.getElementById("help-dialog"), B2 = document.getElementById("hide-help"), ee2 = document.getElementById("welcome-dialog"), S2 = document.getElementById("dismiss-welcome");
         B2.checked = s2.get("helpDismissed");
-        let te2 = await e3.listApps(), x2, se2 = false, ne2, ie2, re2 = /* @__PURE__ */ new Set(), ae2, oe2 = 0, _2 = 0, le2 = false, ce2 = false, ue2 = 0, Q2 = () => "", pe2 = (e4) => {
-          Q2 = e4, b2.textContent = e4();
-        }, D2 = () => {
+        let te2 = await e3.listApps(), x2, se2 = false, ne2, ie2, _2 = /* @__PURE__ */ new Set(), re2, ae2 = 0, Q2 = 0, oe2 = false, le2 = false, ce2 = 0, D2 = () => "", M2 = (e4) => {
+          D2 = e4, b2.textContent = e4();
+        }, L2 = () => {
           if (x2) x2.popup.classList.remove("visible"), x2.toggle.setAttribute("aria-expanded", "false"), x2 = void 0;
-        }, de2 = (e4, t4, s3) => {
+        }, ue2 = (e4, t4, s3) => {
           let n3 = x2?.toggle === t4;
-          D2();
+          L2();
           if (!n3) {
             x2 = { popup: e4, toggle: t4, app: s3 }, e4.classList.add("visible"), t4.setAttribute("aria-expanded", "true");
             if (s3) {
@@ -17585,10 +17632,10 @@ Event: ${(0, i.mi)(e3)}`), true;
             }
             e4.querySelector('[role="menuitem"]').focus({ preventScroll: true });
           }
-        }, he2 = () => {
-          D2(), pe2(() => ""), b2.classList.remove("error"), A2.showModal();
-        }, ge2 = () => {
-          b2.textContent = Q2();
+        }, pe2 = () => {
+          L2(), M2(() => ""), b2.classList.remove("error"), A2.showModal();
+        }, de2 = () => {
+          b2.textContent = D2();
           let e4 = i2.querySelectorAll(".library-page");
           e4.forEach((t5, s3) => {
             t5.setAttribute("aria-label", (0, V.t)("libraryPage", { page: s3 + 1, count: e4.length }));
@@ -17599,12 +17646,12 @@ Event: ${(0, i.mi)(e3)}`), true;
           }), Array.from(r3.children).forEach((e5, t5) => {
             e5.setAttribute("aria-label", (0, V.t)("goToPage", { page: t5 + 1 }));
           });
-        }, Ae2 = (e4 = ue2) => {
-          D2();
-          for (let e5 of re2) URL.revokeObjectURL(e5);
-          re2.clear(), i2.replaceChildren(), r3.replaceChildren();
+        }, he2 = (e4 = ce2) => {
+          L2();
+          for (let e5 of _2) URL.revokeObjectURL(e5);
+          _2.clear(), i2.replaceChildren(), r3.replaceChildren();
           let s3 = [...te2, void 0], a4 = Math.ceil(s3.length / 12);
-          ue2 = Math.max(0, Math.min(e4, a4 - 1)), i2.classList.toggle("draggable", a4 > 1);
+          ce2 = Math.max(0, Math.min(e4, a4 - 1)), i2.classList.toggle("draggable", a4 > 1);
           for (let e5 = 0; e5 < a4; e5 += 1) {
             let n3 = document.createElement("section");
             n3.className = "library-page";
@@ -17617,7 +17664,7 @@ Event: ${(0, i.mi)(e3)}`), true;
                 let s5 = document.createElement("i");
                 s5.dataset.lucide = "plus", t4.appendChild(s5);
                 let i4 = document.createElement("span");
-                i4.className = "app-title", e7.append(t4, i4), e7.addEventListener("click", he2), n3.appendChild(e7);
+                i4.className = "app-title", e7.append(t4, i4), e7.addEventListener("click", pe2), n3.appendChild(e7);
                 continue;
               }
               let e6 = document.createElement("div");
@@ -17629,10 +17676,10 @@ Event: ${(0, i.mi)(e3)}`), true;
               let a6 = Array.from(i3.title.trim())[0] ?? "?";
               if (i3.icon) {
                 let e7 = URL.createObjectURL(i3.icon), t4 = document.createElement("img");
-                re2.add(e7), t4.alt = "", t4.draggable = false, t4.src = e7, t4.addEventListener("load", () => {
-                  URL.revokeObjectURL(e7), re2.delete(e7);
+                _2.add(e7), t4.alt = "", t4.draggable = false, t4.src = e7, t4.addEventListener("load", () => {
+                  URL.revokeObjectURL(e7), _2.delete(e7);
                 }, { once: true }), t4.addEventListener("error", () => {
-                  URL.revokeObjectURL(e7), re2.delete(e7), r4.textContent = a6;
+                  URL.revokeObjectURL(e7), _2.delete(e7), r4.textContent = a6;
                 }, { once: true }), r4.appendChild(t4);
               } else r4.textContent = a6;
               let o4 = document.createElement("span");
@@ -17652,55 +17699,55 @@ Event: ${(0, i.mi)(e3)}`), true;
               let l3 = document.createElement("button");
               l3.className = "icon-button app-menu-toggle", l3.type = "button", l3.setAttribute("aria-haspopup", "menu"), l3.setAttribute("aria-expanded", "false"), l3.setAttribute("aria-controls", "app-menu");
               let u4 = document.createElement("i");
-              u4.dataset.lucide = "ellipsis-vertical", l3.appendChild(u4), l3.addEventListener("click", () => de2(c3, l3, i3)), e6.append(s4, l3), n3.appendChild(e6);
+              u4.dataset.lucide = "ellipsis-vertical", l3.appendChild(u4), l3.addEventListener("click", () => ue2(c3, l3, i3)), e6.append(s4, l3), n3.appendChild(e6);
             }
             i2.appendChild(n3);
             let a5 = document.createElement("button");
-            a5.className = "page-indicator", a5.type = "button", a5.classList.toggle("active", e5 === ue2), a5.addEventListener("click", () => {
+            a5.className = "page-indicator", a5.type = "button", a5.classList.toggle("active", e5 === ce2), a5.addEventListener("click", () => {
               i2.scrollTo({ left: e5 * i2.firstElementChild.clientWidth, behavior: "smooth" });
             }), r3.appendChild(a5);
           }
-          ge2(), r3.hidden = a4 < 2, i2.scrollLeft = ue2 * i2.firstElementChild.clientWidth, xs({ icons, root: n2 }), xs({ icons, root: A2 }), xs({ icons, root: v2 }), xs({ icons, root: E2 }), xs({ icons, root: ee2 });
+          de2(), r3.hidden = a4 < 2, i2.scrollLeft = ce2 * i2.firstElementChild.clientWidth, _s({ icons, root: n2 }), _s({ icons, root: A2 }), _s({ icons, root: v2 }), _s({ icons, root: E2 }), _s({ icons, root: ee2 });
         };
-        document.addEventListener("scroll", D2, { capture: true }), window.addEventListener("resize", D2), i2.addEventListener("scroll", () => {
-          ue2 = Math.round(i2.scrollLeft / i2.firstElementChild.clientWidth);
-          for (let [e4, t4] of Array.from(r3.children).entries()) t4.classList.toggle("active", e4 === ue2);
+        document.addEventListener("scroll", L2, { capture: true }), window.addEventListener("resize", L2), i2.addEventListener("scroll", () => {
+          ce2 = Math.round(i2.scrollLeft / i2.firstElementChild.clientWidth);
+          for (let [e4, t4] of Array.from(r3.children).entries()) t4.classList.toggle("active", e4 === ce2);
         }), i2.addEventListener("pointerdown", (e4) => {
           if (e4.pointerType !== "mouse" || e4.button !== 0 || i2.scrollWidth <= i2.clientWidth) return;
-          ae2 = e4.pointerId, oe2 = e4.clientX, _2 = i2.scrollLeft, le2 = false;
+          re2 = e4.pointerId, ae2 = e4.clientX, Q2 = i2.scrollLeft, oe2 = false;
         }), window.addEventListener("pointermove", (e4) => {
-          if (e4.pointerId !== ae2) return;
-          let t4 = e4.clientX - oe2;
-          if (!le2 && Math.abs(t4) < 6) return;
-          if (!le2) le2 = true, i2.classList.add("dragging"), i2.setPointerCapture(e4.pointerId);
-          e4.preventDefault(), i2.scrollLeft = _2 - t4;
+          if (e4.pointerId !== re2) return;
+          let t4 = e4.clientX - ae2;
+          if (!oe2 && Math.abs(t4) < 6) return;
+          if (!oe2) oe2 = true, i2.classList.add("dragging"), i2.setPointerCapture(e4.pointerId);
+          e4.preventDefault(), i2.scrollLeft = Q2 - t4;
         });
-        let me2 = (e4) => {
-          if (e4.pointerId === ae2) {
+        let ge2 = (e4) => {
+          if (e4.pointerId === re2) {
             if (i2.hasPointerCapture(e4.pointerId)) i2.releasePointerCapture(e4.pointerId);
-            i2.classList.remove("dragging"), ae2 = void 0;
-            if (le2) {
-              le2 = false, ce2 = true;
+            i2.classList.remove("dragging"), re2 = void 0;
+            if (oe2) {
+              oe2 = false, le2 = true;
               let e5 = i2.firstElementChild.clientWidth, t4 = Math.round(i2.scrollLeft / e5);
               i2.scrollTo({ left: t4 * e5, behavior: "smooth" }), window.setTimeout(() => {
-                ce2 = false;
+                le2 = false;
               });
             }
           }
         };
-        window.addEventListener("pointerup", me2), window.addEventListener("pointercancel", me2), i2.addEventListener("click", (e4) => {
-          if (ce2) e4.preventDefault(), e4.stopPropagation(), ce2 = false;
-        }, { capture: true }), a3.addEventListener("click", () => de2(o3, a3)), document.addEventListener("click", (e4) => {
+        window.addEventListener("pointerup", ge2), window.addEventListener("pointercancel", ge2), i2.addEventListener("click", (e4) => {
+          if (le2) e4.preventDefault(), e4.stopPropagation(), le2 = false;
+        }, { capture: true }), a3.addEventListener("click", () => ue2(o3, a3)), document.addEventListener("click", (e4) => {
           let t4 = e4.target;
-          if (x2 && !x2.toggle.contains(t4) && (!x2.popup.contains(t4) || t4.closest('[role="menuitem"]'))) D2();
+          if (x2 && !x2.toggle.contains(t4) && (!x2.popup.contains(t4) || t4.closest('[role="menuitem"]'))) L2();
         }), document.addEventListener("keydown", (e4) => {
-          if (e4.key === "Escape" && x2) x2.toggle.focus({ preventScroll: true }), D2();
+          if (e4.key === "Escape" && x2) x2.toggle.focus({ preventScroll: true }), L2();
         });
-        let M2 = (e4) => {
-          if (x2?.app) ie2 = { app: x2.app, storage: e4 }, x2.toggle.focus({ preventScroll: true }), D2(), k2.textContent = ie2.app.title, I2.textContent = (0, V.t)(e4 ? "deleteStorage" : "deleteApp"), C2.textContent = (0, V.t)(e4 ? "deleteStorageConfirmation" : "deleteConfirmation"), v2.showModal();
+        let T2 = (e4) => {
+          if (x2?.app) ie2 = { app: x2.app, storage: e4 }, x2.toggle.focus({ preventScroll: true }), L2(), k2.textContent = ie2.app.title, I2.textContent = (0, V.t)(e4 ? "deleteStorage" : "deleteApp"), C2.textContent = (0, V.t)(e4 ? "deleteStorageConfirmation" : "deleteConfirmation"), v2.showModal();
         };
         u3.addEventListener("click", () => {
-          if (x2?.app) ne2 = x2.app.id, x2.toggle.focus({ preventScroll: true }), D2(), y2.value = "", y2.click();
+          if (x2?.app) ne2 = x2.app.id, x2.toggle.focus({ preventScroll: true }), L2(), y2.value = "", y2.click();
         }), y2.addEventListener("change", async () => {
           let t4 = y2.files?.[0];
           if (t4) try {
@@ -17708,18 +17755,18 @@ Event: ${(0, i.mi)(e3)}`), true;
           } catch (e4) {
             window.alert((0, V.t)("installAdditionalArchiveFailed", { error: String(e4) }));
           }
-        }), p2.addEventListener("click", () => M2(false)), d2.addEventListener("click", () => M2(true)), l2.addEventListener("click", he2), h2.addEventListener("click", () => {
-          D2(), s2.open();
+        }), p2.addEventListener("click", () => T2(false)), d2.addEventListener("click", () => T2(true)), l2.addEventListener("click", pe2), h2.addEventListener("click", () => {
+          L2(), s2.open();
         }), g2.addEventListener("click", () => {
-          D2(), E2.showModal();
+          L2(), E2.showModal();
         }), E2.addEventListener("close", () => {
           s2.set("helpDismissed", B2.checked).catch((e4) => {
             B2.checked = s2.get("helpDismissed"), window.alert((0, V.t)("settingsSaveFailed", { error: String(e4) }));
           });
         });
-        let L2 = async (t4) => {
+        let R2 = async (t4) => {
           if (t4.length === 0 || m2.disabled) return;
-          m2.disabled = true, b2.classList.remove("error"), pe2(() => (0, V.t)("checkingFiles", { count: t4.length }));
+          m2.disabled = true, b2.classList.remove("error"), M2(() => (0, V.t)("checkingFiles", { count: t4.length }));
           try {
             let s3 = [], n3 = 0, i3 = (e4) => e4.name.slice(0, e4.name.lastIndexOf(".")).toLowerCase(), r4 = (e4) => e4.name.slice(e4.name.lastIndexOf(".")).toLowerCase(), a4 = new Set(t4.filter((e4) => r4(e4) === ".jad").map(i3)), o4 = new Map(t4.filter((e4) => r4(e4) === ".jar").map((e4) => [i3(e4), e4]));
             for (let l3 of t4) if (!(r4(l3) === ".jar" && a4.has(i3(l3)))) try {
@@ -17733,29 +17780,29 @@ Event: ${(0, i.mi)(e3)}`), true;
             } catch (e4) {
               s3.push(`${l3.name}: ${e4 instanceof Error ? e4.message : String(e4)}`);
             }
-            if (n3 > 0) te2 = await e3.listApps(), Ae2(Math.floor(te2.length / 12));
-            s3.length === 0 ? A2.close() : (b2.classList.add("error"), pe2(() => `${n3 > 0 ? `${(0, V.t)("appsAdded", { count: n3 })} ` : ""}${(0, V.t)("importFailures", { files: s3.join(" / ") })}`));
+            if (n3 > 0) te2 = await e3.listApps(), he2(Math.floor(te2.length / 12));
+            s3.length === 0 ? A2.close() : (b2.classList.add("error"), M2(() => `${n3 > 0 ? `${(0, V.t)("appsAdded", { count: n3 })} ` : ""}${(0, V.t)("importFailures", { files: s3.join(" / ") })}`));
           } catch (e4) {
-            b2.classList.add("error"), pe2(() => (0, V.t)("importFailed", { error: String(e4) }));
+            b2.classList.add("error"), M2(() => (0, V.t)("importFailed", { error: String(e4) }));
           } finally {
             m2.disabled = false, f2.value = "";
           }
         };
         m2.addEventListener("click", () => f2.click()), f2.addEventListener("change", () => {
-          L2(Array.from(f2.files ?? []));
+          R2(Array.from(f2.files ?? []));
         }), A2.addEventListener("dragover", (e4) => {
           if (e4.dataTransfer?.types.includes("Files")) e4.preventDefault(), e4.dataTransfer.dropEffect = m2.disabled ? "none" : "copy", m2.classList.toggle("drop-active", !m2.disabled);
         }), A2.addEventListener("dragleave", (e4) => {
           e4.relatedTarget instanceof Node && A2.contains(e4.relatedTarget) || m2.classList.remove("drop-active");
         }), A2.addEventListener("drop", (e4) => {
-          e4.preventDefault(), m2.classList.remove("drop-active"), L2(Array.from(e4.dataTransfer?.files ?? []));
+          e4.preventDefault(), m2.classList.remove("drop-active"), R2(Array.from(e4.dataTransfer?.files ?? []));
         }), A2.addEventListener("close", () => {
           m2.classList.remove("drop-active");
         }), w2.addEventListener("click", async () => {
           let { app: t4, storage: s3 } = ie2;
           w2.disabled = true;
           try {
-            s3 ? await e3.deleteAppStorage(t4.id) : (await e3.deleteApp(t4.id), te2 = await e3.listApps(), Ae2()), v2.close();
+            s3 ? await e3.deleteAppStorage(t4.id) : (await e3.deleteApp(t4.id), te2 = await e3.listApps(), he2()), v2.close();
           } catch (e4) {
             window.alert((0, V.t)(s3 ? "deleteStorageFailed" : "deleteFailed", { error: String(e4) }));
           } finally {
@@ -17767,7 +17814,7 @@ Event: ${(0, i.mi)(e3)}`), true;
           } catch (e4) {
             window.alert((0, V.t)("settingsSaveFailed", { error: String(e4) }));
           }
-        }), document.addEventListener("wie:languagechange", ge2), Ae2();
+        }), document.addEventListener("wie:languagechange", de2), he2();
         if (!s2.get("welcomeSeen")) ee2.showModal();
       })(t2, async (s2) => {
         let n2 = false, r3 = false;
@@ -17775,14 +17822,14 @@ Event: ${(0, i.mi)(e3)}`), true;
         try {
           if (n2 = await ((e3, t3) => new Promise((s3, n3) => {
             let i2 = document.getElementById("player-view"), r4 = document.getElementById("player-title"), a3 = document.getElementById("player-status"), o3 = document.getElementById("player-warning"), l2 = document.getElementById("back-to-library"), c3 = document.getElementById("app-settings"), u3 = document.getElementById("text-input-dialog"), p2 = i2.querySelectorAll("button[data-key]"), d2 = new AbortController(), h2 = /* @__PURE__ */ new Map(), g2, A2 = true, m2 = false, f2 = false, y2, b2;
-            r4.textContent = t3.title, o3.hidden = true, xs({ icons: Vs, root: i2 });
+            r4.textContent = t3.title, o3.hidden = true, _s({ icons: Ds, root: i2 });
             let v2 = () => {
               let e4 = A2 || m2 || !g2 || f2;
               a3.hidden = !A2 || f2, i2.setAttribute("aria-busy", String(e4));
               for (let t4 of p2) t4.disabled = e4;
             }, I2 = async (e4, t4 = false) => {
               if (!f2) {
-                f2 = true, Us.then(() => Gs(1)), (0, Ds.Kk)(1, 1), clearTimeout(b2), d2.abort(), u3.close(), h2.clear(), v2();
+                f2 = true, (0, Qs.gq)(), clearTimeout(b2), d2.abort(), u3.close(), h2.clear(), v2();
                 try {
                   await (await y2)?.stop(), e4 !== void 0 ? n3(e4) : s3(t4);
                 } catch (i3) {
@@ -17808,40 +17855,51 @@ Event: ${(0, i.mi)(e3)}`), true;
             l2.addEventListener("click", () => {
               I2();
             }, { signal: d2.signal }), c3.addEventListener("click", () => {
-              k2(), zs(() => {
+              k2(), (0, Qs._K)(() => {
                 I2();
               });
-            }, { signal: d2.signal });
-            ((e4) => {
-              Os = e4, Ks(Fs(e4));
-            })(t3.title);
-            Hs = () => {
+            }, { signal: d2.signal }), (0, Qs.pk)(t3.title), (0, Qs.c9)(() => {
               I2();
-            }, window.addEventListener("blur", k2, { signal: d2.signal }), u3.addEventListener("focusin", k2, { signal: d2.signal }), window.addEventListener("pagehide", () => {
+            }), window.addEventListener("blur", k2, { signal: d2.signal }), u3.addEventListener("focusin", k2, { signal: d2.signal }), window.addEventListener("pagehide", () => {
               I2();
             }, { signal: d2.signal }), document.addEventListener("visibilitychange", () => {
               if (document.hidden) k2();
             }, { signal: d2.signal });
+            let w2 = /* @__PURE__ */ new Map();
+            d2.signal.addEventListener("abort", () => {
+              for (let e4 of w2.values()) clearInterval(e4);
+              w2.clear();
+            });
             for (let e4 of p2) {
               let t4 = e4.dataset.key;
               e4.addEventListener("pointerdown", (s5) => {
-                s5.preventDefault(), e4.setPointerCapture(s5.pointerId), C2(`pointer:${s5.pointerId}`, t4);
+                s5.preventDefault(), e4.setPointerCapture(s5.pointerId);
+                let n4 = `pointer:${s5.pointerId}`;
+                C2(n4, t4);
+                if ((0, Qs.Fd)(t4)) {
+                  let e5 = true;
+                  clearInterval(w2.get(n4)), w2.set(n4, setInterval(() => {
+                    e5 = !e5, C2(n4, e5 ? t4 : void 0);
+                  }, Math.max(30, (0, Qs.AI)() / 2)));
+                }
               }, { signal: d2.signal });
               let s4 = (e5) => {
-                e5.preventDefault(), C2(`pointer:${e5.pointerId}`);
+                e5.preventDefault();
+                let t5 = `pointer:${e5.pointerId}`;
+                clearInterval(w2.get(t5)), w2.delete(t5), C2(t5);
               };
               e4.addEventListener("pointerup", s4, { signal: d2.signal }), e4.addEventListener("pointercancel", s4, { signal: d2.signal }), e4.addEventListener("lostpointercapture", s4, { signal: d2.signal });
             }
             document.addEventListener("keydown", (e4) => {
               if (e4.target instanceof HTMLElement && e4.target.closest("dialog")) return;
-              let t4 = Js[e4.code];
+              let t4 = xs[e4.code];
               if (t4) e4.preventDefault(), e4.repeat || C2(`keyboard:${e4.code}`, t4);
             }, { signal: d2.signal }), document.addEventListener("keyup", (e4) => {
-              if (Js[e4.code]) e4.preventDefault(), C2(`keyboard:${e4.code}`);
+              if (xs[e4.code]) e4.preventDefault(), C2(`keyboard:${e4.code}`);
             }, { signal: d2.signal }), v2(), (y2 = e3.startApp(t3.id, (e4) => {
               if (!f2) switch (e4.type) {
                 case "ready":
-                  if (A2) ks(t3.title);
+                  if (A2) Is(t3.title);
                   A2 = false, v2();
                   break;
                 case "suspended":
@@ -17864,36 +17922,36 @@ Event: ${(0, i.mi)(e3)}`), true;
           }))(t2, s2, c2)) window.alert((0, V.t)("restartRequired"));
         } catch (t3) {
           n2 = true;
-          let s3 = js.Gf ?? t3, a3 = js.Gf !== void 0;
-          r3 = a3 || (0, js.Wf)(s3);
+          let s3 = Ms.Gf ?? t3, a3 = Ms.Gf !== void 0;
+          r3 = a3 || (0, Ms.Wf)(s3);
           let o3 = () => {
             window.alert(e2 ? (0, V.t)("restartRequired") : String(s3));
             if (r3 && !e2) window.location.reload();
           };
           i.g() ? function(e3 = {}) {
-            let t4 = K.document, s4 = t4?.head || t4?.body;
+            let t4 = H.document, s4 = t4?.head || t4?.body;
             if (!s4) {
-              Ve && i.Sa.error("[showReportDialog] Global document not defined");
+              He && i.Sa.error("[showReportDialog] Global document not defined");
               return;
             }
             let n3 = (0, i.Rr)(), r4 = (0, i.Lr)()?.getDsn();
             if (!r4) {
-              Ve && i.Sa.error("[showReportDialog] DSN not configured");
+              He && i.Sa.error("[showReportDialog] DSN not configured");
               return;
             }
             let a4 = { ...e3, user: { ...n3.getUser(), ...e3.user }, eventId: e3.eventId || (0, i.v)() }, { onLoad: o4, onClose: c3, onError: u3 } = a4;
             if (!a4.eventId) {
-              Ve && i.Sa.error("[showReportDialog] No event ID"), u3?.(Error("No event ID to show the report dialog for"));
+              He && i.Sa.error("[showReportDialog] No event ID"), u3?.(Error("No event ID to show the report dialog for"));
               return;
             }
-            let p2 = K.document.createElement("script");
+            let p2 = H.document.createElement("script");
             p2.async = true, p2.crossOrigin = "anonymous";
             try {
               p2.src = function(e4) {
-                return (0, i.wa)("trustedTypesPolicy", es).createScriptURL(e4);
+                return (0, i.wa)("trustedTypesPolicy", Zt).createScriptURL(e4);
               }(l(r4, a4));
             } catch (e4) {
-              Ve && i.Sa.error("[showReportDialog] Script URL was blocked", e4), u3?.(Error("Failed to load the report dialog script"));
+              He && i.Sa.error("[showReportDialog] Script URL was blocked", e4), u3?.(Error("Failed to load the report dialog script"));
               return;
             }
             if (o4) p2.onload = o4;
@@ -17905,11 +17963,11 @@ Event: ${(0, i.mi)(e3)}`), true;
                 if (t5.data === "__sentry_reportdialog_closed__") try {
                   c3();
                 } finally {
-                  K.removeEventListener("message", e4);
+                  H.removeEventListener("message", e4);
                 }
               };
-              K.addEventListener("message", e4), p2.addEventListener("error", () => {
-                K.removeEventListener("message", e4);
+              H.addEventListener("message", e4), p2.addEventListener("error", () => {
+                H.removeEventListener("message", e4);
               });
             }
             s4.appendChild(p2);
@@ -17921,7 +17979,7 @@ Event: ${(0, i.mi)(e3)}`), true;
             e3.textContent = (0, V.t)("restartRequired"), e3.setAttribute("role", "alert"), e3.hidden = false, o2.querySelectorAll("button").forEach((e4) => {
               e4.disabled = true;
             });
-          } else if (!r3) o2.hidden = true, a2.hidden = false, u2 || ks();
+          } else if (!r3) o2.hidden = true, a2.hidden = false, u2 || Is();
         }
       }, c2);
       try {
@@ -17950,5 +18008,5 @@ Event: ${(0, i.mi)(e3)}`), true;
       i.u(e2), window.alert((0, n.Kw)() ? (0, V.t)("restartRequired") : (0, V.t)("libraryOpenFailed", { error: String(e2) })), console.error((0, V.t)("libraryOpenFailed", { error: String(e2) }), e2);
     });
   };
-  document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", $s) : $s();
+  document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", Ps) : Ps();
 })();

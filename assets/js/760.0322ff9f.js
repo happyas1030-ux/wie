@@ -1,5 +1,5 @@
 "use strict";
-(Array.isArray(self.webpackChunk) ? self.webpackChunk : self.webpackChunk = []).push([[760], { 760(n, e, t) {
+(Array.isArray(self.webpackChunk) ? self.webpackChunk : self.webpackChunk = []).push([[760], { 379(n, e, t) {
   t.d(e, { D: () => s });
   var i = t(536), r;
   class a extends class {
