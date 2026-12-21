@@ -265,7 +265,9 @@
           for (let e5 of l2) o.pD(e5, false);
           l2.clear();
         }, C = { async key(e5, t3) {
-          let n3 = y[e5];
+          let n3 = y[e5], r3 = globalThis.__mmKeyLog ??= [];
+          r3.push(`${e5}${t3 ? "+" : "-"}`);
+          if (r3.length > 60) r3.shift();
           if (n3 === void 0 || !d2) return;
           if (t3) l2.add(n3), o.pD(n3, true);
           else if (l2.delete(n3)) o.pD(n3, false);
@@ -300,167 +302,167 @@
   function r(e2) {
     let t2, n2;
     try {
-      let r2 = F(e2, K.__wbindgen_malloc), o2 = X, i2 = K.mm_app_id(r2, o2);
+      let r2 = F(e2, G.__wbindgen_malloc), o2 = X, i2 = G.mm_app_id(r2, o2);
       return t2 = i2[0], n2 = i2[1], C(i2[0], i2[1]);
     } finally {
-      K.__wbindgen_free(t2, n2, 1);
+      G.__wbindgen_free(t2, n2, 1);
     }
   }
   function o() {
-    let e2 = K.mm_bgm_events();
+    let e2 = G.mm_bgm_events();
     var t2 = T(e2[0], e2[1]).slice();
-    return K.__wbindgen_free(e2[0], e2[1] * 1, 1), t2;
+    return G.__wbindgen_free(e2[0], e2[1] * 1, 1), t2;
   }
   function i(e2) {
     let t2 = function(e3, t3) {
       let n3 = t3(e3.length * 4, 4) >>> 0;
       return function() {
-        if (B === null || B.byteLength === 0) B = new Uint32Array(K.memory.buffer);
+        if (B === null || B.byteLength === 0) B = new Uint32Array(G.memory.buffer);
         return B;
       }().set(e3, n3 / 4), X = e3.length, n3;
-    }(e2, K.__wbindgen_malloc), n2 = X;
-    K.mm_bgm_set_sizes(t2, n2);
+    }(e2, G.__wbindgen_malloc), n2 = X;
+    G.mm_bgm_set_sizes(t2, n2);
   }
   function s(e2) {
     let t2, n2;
     try {
-      let r2 = F(e2, K.__wbindgen_malloc), o2 = X, i2 = K.mm_carrier(r2, o2);
+      let r2 = F(e2, G.__wbindgen_malloc), o2 = X, i2 = G.mm_carrier(r2, o2);
       return t2 = i2[0], n2 = i2[1], C(i2[0], i2[1]);
     } finally {
-      K.__wbindgen_free(t2, n2, 1);
+      G.__wbindgen_free(t2, n2, 1);
     }
   }
   function a(e2) {
-    let t2 = F(e2, K.__wbindgen_malloc), n2 = X, r2 = K.mm_erase_save(t2, n2);
-    if (r2[2]) throw Q(r2[1]);
+    let t2 = F(e2, G.__wbindgen_malloc), n2 = X, r2 = G.mm_erase_save(t2, n2);
+    if (r2[2]) throw $(r2[1]);
     return r2[0] >>> 0;
   }
   function c(e2) {
-    let t2 = F(e2, K.__wbindgen_malloc), n2 = X, r2 = K.mm_export_save(t2, n2);
-    if (r2[3]) throw Q(r2[2]);
+    let t2 = F(e2, G.__wbindgen_malloc), n2 = X, r2 = G.mm_export_save(t2, n2);
+    if (r2[3]) throw $(r2[2]);
     var o2 = T(r2[0], r2[1]).slice();
-    return K.__wbindgen_free(r2[0], r2[1] * 1, 1), o2;
+    return G.__wbindgen_free(r2[0], r2[1] * 1, 1), o2;
   }
   function l(e2) {
-    K.mm_hold_clock(e2);
+    G.mm_hold_clock(e2);
   }
   function u(e2) {
-    let t2 = F(e2, K.__wbindgen_malloc), n2 = X, r2 = K.mm_icon(t2, n2);
+    let t2 = F(e2, G.__wbindgen_malloc), n2 = X, r2 = G.mm_icon(t2, n2);
     var o2 = T(r2[0], r2[1]).slice();
-    return K.__wbindgen_free(r2[0], r2[1] * 1, 1), o2;
+    return G.__wbindgen_free(r2[0], r2[1] * 1, 1), o2;
   }
   function d(e2) {
-    let t2 = F(e2, K.__wbindgen_malloc), n2 = X, r2 = K.mm_import_save(t2, n2);
-    if (r2[2]) throw Q(r2[1]);
+    let t2 = F(e2, G.__wbindgen_malloc), n2 = X, r2 = G.mm_import_save(t2, n2);
+    if (r2[2]) throw $(r2[1]);
     return r2[0] >>> 0;
   }
   function f(e2, t2) {
-    K.mm_key(e2, t2);
+    G.mm_key(e2, t2);
   }
   function _() {
     let e2, t2;
     try {
-      let n2 = K.mm_last_error();
+      let n2 = G.mm_last_error();
       return e2 = n2[0], t2 = n2[1], C(n2[0], n2[1]);
     } finally {
-      K.__wbindgen_free(e2, t2, 1);
+      G.__wbindgen_free(e2, t2, 1);
     }
   }
   function m() {
     let e2, t2;
     try {
-      let n2 = K.mm_log();
+      let n2 = G.mm_log();
       return e2 = n2[0], t2 = n2[1], C(n2[0], n2[1]);
     } finally {
-      K.__wbindgen_free(e2, t2, 1);
+      G.__wbindgen_free(e2, t2, 1);
     }
   }
   function w(e2, t2, n2) {
-    K.mm_pointer(e2, t2, n2);
+    G.mm_pointer(e2, t2, n2);
   }
   function p(e2) {
-    let t2 = K.mm_render_audio(e2);
+    let t2 = G.mm_render_audio(e2);
     var n2 = T(t2[0], t2[1]).slice();
-    return K.__wbindgen_free(t2[0], t2[1] * 1, 1), n2;
+    return G.__wbindgen_free(t2[0], t2[1] * 1, 1), n2;
   }
   function g() {
-    return K.mm_running() !== 0;
+    return G.mm_running() !== 0;
   }
   function b(e2) {
-    K.mm_set_speed(e2);
+    G.mm_set_speed(e2);
   }
   function h(e2) {
-    K.mm_set_touch(e2);
+    G.mm_set_touch(e2);
   }
   function y() {
-    K.mm_show_frame_again();
+    G.mm_show_frame_again();
   }
   function v() {
-    return K.mm_sleep_hint_ms();
+    return G.mm_sleep_hint_ms();
   }
   function A(e2, t2) {
     let n2, r2;
     try {
       let o2, i2, s2, a2;
       try {
-        o2 = F(e2, K.__wbindgen_malloc), i2 = X, s2 = W(t2, K.__wbindgen_malloc, K.__wbindgen_realloc), a2 = X;
+        o2 = F(e2, G.__wbindgen_malloc), i2 = X, s2 = W(t2, G.__wbindgen_malloc, G.__wbindgen_realloc), a2 = X;
       } catch (e3) {
-        if (s2) K.__wbindgen_free(s2, +a2, 1);
-        if (o2) K.__wbindgen_free(o2, +i2, 1);
+        if (s2) G.__wbindgen_free(s2, +a2, 1);
+        if (o2) G.__wbindgen_free(o2, +i2, 1);
         throw e3;
       }
-      let c2 = K.mm_start(o2, i2, s2, a2);
+      let c2 = G.mm_start(o2, i2, s2, a2);
       return n2 = c2[0], r2 = c2[1], C(c2[0], c2[1]);
     } finally {
-      K.__wbindgen_free(n2, r2, 1);
+      G.__wbindgen_free(n2, r2, 1);
     }
   }
   function S() {
-    K.mm_stop();
+    G.mm_stop();
   }
   function x(e2) {
-    let t2 = K.mm_take_frame(e2);
+    let t2 = G.mm_take_frame(e2);
     var n2 = T(t2[0], t2[1]).slice();
-    return K.__wbindgen_free(t2[0], t2[1] * 1, 1), n2;
+    return G.__wbindgen_free(t2[0], t2[1] * 1, 1), n2;
   }
   function k() {
-    let e2 = K.mm_take_output();
+    let e2 = G.mm_take_output();
     var t2 = T(e2[0], e2[1]).slice();
-    return K.__wbindgen_free(e2[0], e2[1] * 1, 1), t2;
+    return G.__wbindgen_free(e2[0], e2[1] * 1, 1), t2;
   }
   function E(e2) {
     let t2, n2;
     try {
-      let r2 = K.mm_tick(e2);
+      let r2 = G.mm_tick(e2);
       return t2 = r2[0], n2 = r2[1], C(r2[0], r2[1]);
     } finally {
-      K.__wbindgen_free(t2, n2, 1);
+      G.__wbindgen_free(t2, n2, 1);
     }
   }
   function j() {
-    return K.mm_touch() !== 0;
+    return G.mm_touch() !== 0;
   }
   function D() {
-    return K.mm_vfs_dirty_count() >>> 0;
+    return G.mm_vfs_dirty_count() >>> 0;
   }
   function U(e2, t2) {
     let n2, r2, o2, i2;
     try {
-      n2 = W(e2, K.__wbindgen_malloc, K.__wbindgen_realloc), r2 = X, o2 = F(t2, K.__wbindgen_malloc), i2 = X;
+      n2 = W(e2, G.__wbindgen_malloc, G.__wbindgen_realloc), r2 = X, o2 = F(t2, G.__wbindgen_malloc), i2 = X;
     } catch (e3) {
-      if (o2) K.__wbindgen_free(o2, +i2, 1);
-      if (n2) K.__wbindgen_free(n2, +r2, 1);
+      if (o2) G.__wbindgen_free(o2, +i2, 1);
+      if (n2) G.__wbindgen_free(n2, +r2, 1);
       throw e3;
     }
-    K.mm_vfs_load(n2, r2, o2, i2);
+    G.mm_vfs_load(n2, r2, o2, i2);
   }
   function O() {
-    let e2 = K.mm_vfs_take_dirty();
+    let e2 = G.mm_vfs_take_dirty();
     var t2 = T(e2[0], e2[1]).slice();
-    return K.__wbindgen_free(e2[0], e2[1] * 1, 1), t2;
+    return G.__wbindgen_free(e2[0], e2[1] * 1, 1), t2;
   }
   function L(e2) {
-    K.set_game_speed(e2);
+    G.set_game_speed(e2);
   }
   function I() {
     return { __proto__: null, "./wie_webmm_bg.js": { __proto__: null, __wbg___wbindgen_is_undefined_be5b34249ff1fc15: function(e2) {
@@ -488,13 +490,13 @@
     }, __wbindgen_generic_0000000000000001: function(e2, t2) {
       return C(e2, t2);
     }, __wbindgen_init_externref_table: function() {
-      let e2 = K.__wbindgen_externrefs;
+      let e2 = G.__wbindgen_externrefs;
       e2.set(0, void 0), e2.set(1024, void 0), e2.set(1025, null), e2.set(1026, true), e2.set(1027, false);
     } } };
   }
   function P(e2) {
-    let t2 = K.__externref_table_alloc();
-    return K.__wbindgen_externrefs.set(t2, e2), t2;
+    let t2 = G.__externref_table_alloc();
+    return G.__wbindgen_externrefs.set(t2, e2), t2;
   }
   function T(e2, t2) {
     return e2 >>>= 0, V().subarray(+e2, +e2 + t2);
@@ -502,13 +504,13 @@
   function C(e2, t2) {
     return e2 >>>= 0, function(e3) {
       z += e3.length;
-      if (z >= H) ($ = new TextDecoder("utf-8", { ignoreBOM: true })).decode(), z = e3.length;
-      return $.decode(e3);
+      if (z >= H) (Q = new TextDecoder("utf-8", { ignoreBOM: true })).decode(), z = e3.length;
+      return Q.decode(e3);
     }(V().subarray(e2, e2 + t2));
   }
   let B = null, R = null;
   function V() {
-    if (R === null || R.byteLength === 0) R = new Uint8Array(K.memory.buffer);
+    if (R === null || R.byteLength === 0) R = new Uint8Array(G.memory.buffer);
     return R;
   }
   function M(e2) {
@@ -537,24 +539,24 @@
     }
     return X = s2, o2;
   }
-  function Q(e2) {
-    let t2 = K.__wbindgen_externrefs.get(e2);
-    return K.__externref_table_dealloc(e2), t2;
+  function $(e2) {
+    let t2 = G.__wbindgen_externrefs.get(e2);
+    return G.__externref_table_dealloc(e2), t2;
   }
-  let $ = new TextDecoder("utf-8", { ignoreBOM: true });
-  $.decode();
+  let Q = new TextDecoder("utf-8", { ignoreBOM: true });
+  Q.decode();
   let H = 2146435072, z = 0, J = new TextEncoder();
   if (!("encodeInto" in J)) J.encodeInto = function(e2, t2) {
     let n2 = J.encode(e2);
     t2.set(n2);
     return { read: e2.length, written: n2.length };
   };
-  let X = 0, q, G, K;
+  let X = 0, q, K, G;
   function N(e2, t2) {
-    return G = e2, K = e2.exports, q = t2, B = null, R = null, K.__wbindgen_start(), K;
+    return K = e2, G = e2.exports, q = t2, B = null, R = null, G.__wbindgen_start(), G;
   }
   function Y(e2) {
-    if (K !== void 0) return K;
+    if (G !== void 0) return G;
     if (e2 !== void 0) Object.getPrototypeOf(e2) === Object.prototype ? { module: e2 } = e2 : console.warn("using deprecated parameters for `initSync()`; pass a single object instead");
     let t2 = I();
     if (!(e2 instanceof WebAssembly.Module)) e2 = new WebAssembly.Module(e2);
@@ -562,7 +564,7 @@
   }
   let Z;
   async function ee(e2) {
-    if (K !== void 0) return K;
+    if (G !== void 0) return G;
     if (Z === void 0) (Z = async function(e3) {
       if (e3 !== void 0) Object.getPrototypeOf(e3) === Object.prototype ? { module_or_path: e3 } = e3 : console.warn("using deprecated parameters for the initialization function; pass a single object instead");
       if (e3 === void 0) e3 = new URL(n(796), n.b);
