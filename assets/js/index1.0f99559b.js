@@ -1,5 +1,5 @@
 "use strict";
-/*! For license information please see index1.e49f4649.js.LICENSE.txt */
+/*! For license information please see index1.0f99559b.js.LICENSE.txt */
 (Array.isArray(self.webpackChunk) ? self.webpackChunk : self.webpackChunk = []).push([[812], { 233(e, s, n) {
   n.d(s, { yj: () => R, yv: () => me, $J: () => X, pj: () => P, aM: () => O, Hl: () => ye, Z5: () => ue, gQ: () => de, SH: () => Ee, Y2: () => Re, MB: () => Ae, D6: () => be, T1: () => Se, Rc: () => ae, QH: () => he, n9: () => xe });
   var i = Uint8Array, r = Uint16Array, a = Int32Array, o = new i([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]), l = new i([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]), c = new i([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]), u = function(e2, t2) {
@@ -16176,7 +16176,7 @@ registerProcessor("${Fu}", PlaybackProcessor);
   }
 }, 760(e, t, s) {
   var n = s(233), i = s(906);
-  let r = { keypad: true, smooth: false, layout: "fit", height: 100, music: 100, effect: 100, speed: 1, perf: false, turbo: [], turboRate: 1, turboOn: false }, a = [["OK", "OK"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"], ["5", "5"], ["6", "6"], ["7", "7"], ["8", "8"], ["9", "9"], ["*", "\u2731"], ["0", "0"], ["#", "#"], ["SOFT1", "L"], ["SOFT2", "R"]], o = [180, 120, 80], l = ["\uB290\uB9AC\uAC8C", "\uBCF4\uD1B5", "\uBE60\uB974\uAC8C"], c = { ...r }, u = [0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3, 4], p = { fit: "\uB9DE\uCDA4", top: "\uC704\uCABD", stretch: "\uAF49 \uCC44\uC6C0" }, d = "", h = (e2) => "mm:" + e2, g = (e2) => {
+  let r = { keypad: true, smooth: false, layout: "fit", height: 100, music: 100, effect: 100, speed: 1, perf: false, turbo: [], turboRate: 1, turboOn: false }, a = [["OK", "OK"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"], ["5", "5"], ["6", "6"], ["7", "7"], ["8", "8"], ["9", "9"], ["*", "*"], ["0", "0"], ["#", "#"], ["SOFT1", "L"], ["SOFT2", "R"]], o = [180, 120, 80], l = ["\uB290\uB9AC\uAC8C", "\uBCF4\uD1B5", "\uBE60\uB974\uAC8C"], c = { ...r }, u = [0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3, 4], p = { fit: "\uB9DE\uCDA4", top: "\uC704\uCABD", stretch: "\uAF49 \uCC44\uC6C0" }, d = "", h = (e2) => "mm:" + e2, g = (e2) => {
     try {
       return { ...r, ...JSON.parse(localStorage.getItem(h(e2)) ?? "{}") };
     } catch {
@@ -16202,15 +16202,18 @@ registerProcessor("${Fu}", PlaybackProcessor);
     let s2 = document.getElementById("turbo-toggle");
     if (s2) s2.classList.toggle("on", e2.turboOn), s2.setAttribute("aria-pressed", String(e2.turboOn)), s2.title = e2.turboOn ? "\uD130\uBCF4 \uCF1C\uC9D0" : "\uD130\uBCF4 \uAEBC\uC9D0";
     (0, i.Kk)(e2.music / 100, e2.effect / 100), f.then(() => m(e2.speed));
-  }, b, v = (e2) => a.find(([t2]) => t2 === e2)?.[1] ?? e2, I = false, C = (e2, t2 = "", s2 = "") => {
+  }, b, v = (e2) => a.find(([t2]) => t2 === e2)?.[1] ?? e2, I = false, C = (e2, t2 = 22) => {
+    let s2 = document.createElement("i");
+    return s2.innerHTML = `<svg viewBox="0 0 24 24" width="${t2}" height="${t2}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${e2}</svg>`, s2;
+  }, k = { keypad: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h.01M11 9h.01M15 9h.01M7 12h.01M11 12h.01M15 12h.01M8 15.5h8"/>', quality: '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17" /><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/>', layout: '<path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>', perf: '<path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l4-5"/><circle cx="12" cy="15" r="1.2" fill="currentColor"/>', cheat: '<circle cx="11" cy="11" r="6.5"/><path d="M20.5 20.5l-4.8-4.8M8.5 11h5M11 8.5v5"/>', save: '<path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/>', close: '<path d="M6 6l12 12M18 6L6 18"/>' }, w = (e2, t2 = "", s2 = "") => {
     let n2 = document.createElement(e2);
     if (t2) n2.className = t2;
     if (s2) n2.textContent = s2;
     return n2;
-  }, k = (e2) => {
+  }, E = (e2) => {
     let t2 = g(d);
     (0, n.QH)(true);
-    let s2 = C("div", "mm-menu"), i2 = C("div", "mm-sheet");
+    let s2 = w("div", "mm-menu"), i2 = w("div", "mm-sheet");
     s2.append(i2);
     let r2 = () => {
       s2.remove(), (0, n.QH)(false);
@@ -16218,128 +16221,128 @@ registerProcessor("${Fu}", PlaybackProcessor);
     s2.addEventListener("click", (e3) => {
       if (e3.target === s2) r2();
     });
-    let o2 = C("div", "mm-head"), c2 = C("div");
-    c2.append(C("h2", "", d || "\uAC8C\uC784"), C("p", "", "\u25CF \uC77C\uC2DC\uC815\uC9C0\uB428 \xB7 \uB2EB\uC73C\uBA74 \uC774\uC5B4\uC11C \uC9C4\uD589\uB3FC\uC694"));
-    let h2 = C("button", "mm-close", "\u2715");
-    h2.setAttribute("aria-label", "\uB2EB\uAE30"), h2.onclick = r2, o2.append(C("div", "mm-badge", "WIE"), c2, h2);
-    let m2 = C("div", "mm-grid"), f2 = (e3, s3, n2, i3, r3) => {
-      let a2 = C("button", "mm-tile"), o3 = () => {
-        a2.replaceChildren(C("i", "", e3), C("b", "", s3), C("span", "", n2())), a2.classList.toggle("on", i3());
+    let o2 = w("div", "mm-head"), c2 = w("div");
+    c2.append(w("h2", "", d || "\uAC8C\uC784"), w("p", "mm-paused", "\uC77C\uC2DC\uC815\uC9C0\uB428 \xB7 \uB2EB\uC73C\uBA74 \uC774\uC5B4\uC11C \uC9C4\uD589\uB3FC\uC694"));
+    let h2 = w("button", "mm-close");
+    h2.append(C(k.close, 20)), h2.setAttribute("aria-label", "\uB2EB\uAE30"), h2.onclick = r2, o2.append(w("div", "mm-badge", "WIE"), c2, h2);
+    let m2 = w("div", "mm-grid"), f2 = (e3, s3, n2, i3, r3) => {
+      let a2 = w("button", "mm-tile"), o3 = () => {
+        a2.replaceChildren(C(k[e3]), w("b", "", s3), w("span", "", n2())), a2.classList.toggle("on", i3());
       };
       a2.onclick = () => {
         r3(), A(t2), y(t2), o3();
       }, o3(), m2.append(a2);
     };
-    f2("\u2328", "\uD0A4\uD328\uB4DC", () => t2.keypad ? "\uBCF4\uC784" : "\uC228\uAE40", () => t2.keypad, () => {
+    f2("keypad", "\uD0A4\uD328\uB4DC", () => t2.keypad ? "\uBCF4\uC784" : "\uC228\uAE40", () => t2.keypad, () => {
       t2.keypad = !t2.keypad;
-    }), f2("\u25D0", "\uD654\uC9C8", () => t2.smooth ? "\uBD80\uB4DC\uB7FD\uAC8C" : "\uC120\uBA85\uD558\uAC8C", () => t2.smooth, () => {
+    }), f2("quality", "\uD654\uC9C8", () => t2.smooth ? "\uBD80\uB4DC\uB7FD\uAC8C" : "\uC120\uBA85\uD558\uAC8C", () => t2.smooth, () => {
       t2.smooth = !t2.smooth;
-    }), f2("\u2922", "\uBC30\uC728\xB7\uC704\uCE58", () => p[t2.layout], () => t2.layout !== "fit", () => {
+    }), f2("layout", "\uBC30\uC728\xB7\uC704\uCE58", () => p[t2.layout], () => t2.layout !== "fit", () => {
       t2.layout = t2.layout === "fit" ? "top" : t2.layout === "top" ? "stretch" : "fit";
-    }), f2("\u2699", "\uC131\uB2A5 \uBAA8\uB4DC", () => t2.perf ? "\uCF1C\uC9D0 (\uAC00\uBCCD\uAC8C)" : "\uAEBC\uC9D0", () => t2.perf, () => {
+    }), f2("perf", "\uC131\uB2A5 \uBAA8\uB4DC", () => t2.perf ? "\uCF1C\uC9D0 (\uAC00\uBCCD\uAC8C)" : "\uAEBC\uC9D0", () => t2.perf, () => {
       t2.perf = !t2.perf;
     });
-    let b2 = C("button", "mm-tile");
-    b2.append(C("i", "", "\u26A1"), C("b", "", "\uCE58\uD2B8"), C("span", "", "\uBA54\uBAA8\uB9AC \uAC80\uC0C9 \u203A")), b2.onclick = () => {
+    let b2 = w("button", "mm-tile");
+    b2.append(C(k.cheat), w("b", "", "\uCE58\uD2B8"), w("span", "", "\uBA54\uBAA8\uB9AC \uAC80\uC0C9 \u203A")), b2.onclick = () => {
       r2(), (0, n.SH)();
     };
-    let v2 = C("button", "mm-tile");
-    v2.append(C("i", "", "\u{1F4BE}"), C("b", "", "\uC138\uC774\uBE0C"), C("span", "", "\uBC31\uC5C5\xB7\uBCF5\uC6D0 \u203A")), v2.onclick = () => {
+    let v2 = w("button", "mm-tile");
+    v2.append(C(k.save), w("b", "", "\uC138\uC774\uBE0C"), w("span", "", "\uBC31\uC5C5\xB7\uBCF5\uC6D0 \u203A")), v2.onclick = () => {
       r2(), (0, n.Y2)();
     }, m2.append(b2, v2);
-    let I2 = C("div", "mm-card"), k2 = C("h3", "", "\uD0A4\uD328\uB4DC \uB192\uC774");
-    k2.append(C("small", "", "\uC774 \uAC8C\uC784\uC5D0\uB9CC"));
-    let w2 = C("div", "mm-row"), E2 = document.createElement("input");
-    E2.type = "range", E2.min = "60", E2.max = "160", E2.step = "5", E2.value = String(t2.height);
-    let B2 = C("output", "", t2.height + "%");
-    E2.oninput = () => {
-      t2.height = E2.valueAsNumber, B2.textContent = t2.height + "%", y(t2);
-    }, E2.onchange = () => A(t2), w2.append(C("label", "", "\uB192\uC774"), E2, B2), I2.append(k2, w2);
-    let S = C("div", "mm-card"), _ = C("h3", "", "\uD130\uBCF4 \uD0A4 (\uAFB9 \uB204\uB974\uBA74 \uC5F0\uD0C0)");
-    _.append(C("small", "", "\uC774 \uAC8C\uC784\uC5D0\uB9CC"));
-    let ee = C("div", "mm-seg mm-turbo-onoff"), x = C("button", t2.turboOn ? "" : "on", "\uB044\uAE30"), te = C("button", t2.turboOn ? "on" : "", "\uCF1C\uAE30"), se = () => {
-      x.classList.toggle("on", !t2.turboOn), te.classList.toggle("on", t2.turboOn);
+    let I2 = w("div", "mm-card"), E2 = w("h3", "", "\uD0A4\uD328\uB4DC \uB192\uC774");
+    E2.append(w("small", "", "\uC774 \uAC8C\uC784\uC5D0\uB9CC"));
+    let B2 = w("div", "mm-row"), S2 = document.createElement("input");
+    S2.type = "range", S2.min = "60", S2.max = "160", S2.step = "5", S2.value = String(t2.height);
+    let _2 = w("output", "", t2.height + "%");
+    S2.oninput = () => {
+      t2.height = S2.valueAsNumber, _2.textContent = t2.height + "%", y(t2);
+    }, S2.onchange = () => A(t2), B2.append(w("label", "", "\uB192\uC774"), S2, _2), I2.append(E2, B2);
+    let ee = w("div", "mm-card"), x = w("h3", "", "\uD130\uBCF4 \uD0A4 (\uAFB9 \uB204\uB974\uBA74 \uC5F0\uD0C0)");
+    x.append(w("small", "", "\uC774 \uAC8C\uC784\uC5D0\uB9CC"));
+    let te = w("div", "mm-seg mm-turbo-onoff"), se = w("button", t2.turboOn ? "" : "on", "\uB044\uAE30"), ne = w("button", t2.turboOn ? "on" : "", "\uCF1C\uAE30"), ie = () => {
+      se.classList.toggle("on", !t2.turboOn), ne.classList.toggle("on", t2.turboOn);
     };
-    x.onclick = () => {
-      t2.turboOn = false, se(), A(t2), y(t2);
-    }, te.onclick = () => {
+    se.onclick = () => {
+      t2.turboOn = false, ie(), A(t2), y(t2);
+    }, ne.onclick = () => {
       t2.turboOn = true;
       if (t2.turbo.length === 0) {
         t2.turbo = ["OK"];
-        for (let e3 of Array.from(ne.children)) e3.classList.toggle("on", e3.textContent === "OK");
+        for (let e3 of Array.from(re.children)) e3.classList.toggle("on", e3.textContent === "OK");
       }
-      se(), A(t2), y(t2);
-    }, ee.append(x, te);
-    let ne = C("div", "mm-chips");
+      ie(), A(t2), y(t2);
+    }, te.append(se, ne);
+    let re = w("div", "mm-chips");
     for (let [e3, s3] of a) {
-      let n2 = C("button", t2.turbo.includes(e3) ? "on" : "", s3);
+      let n2 = w("button", t2.turbo.includes(e3) ? "on" : "", s3);
       n2.onclick = () => {
         t2.turbo = t2.turbo.includes(e3) ? t2.turbo.filter((t3) => t3 !== e3) : [...t2.turbo, e3], n2.classList.toggle("on", t2.turbo.includes(e3));
-        if (t2.turbo.includes(e3)) t2.turboOn = true, se();
+        if (t2.turbo.includes(e3)) t2.turboOn = true, ie();
         A(t2), y(t2);
-      }, ne.append(n2);
+      }, re.append(n2);
     }
-    let ie = C("div", "mm-seg");
+    let ae = w("div", "mm-seg");
     l.forEach((e3, s3) => {
-      let n2 = C("button", t2.turboRate === s3 ? "on" : "", e3);
+      let n2 = w("button", t2.turboRate === s3 ? "on" : "", e3);
       n2.onclick = () => {
         t2.turboRate = s3;
-        for (let e4 of Array.from(ie.children)) e4.classList.toggle("on", e4 === n2);
+        for (let e4 of Array.from(ae.children)) e4.classList.toggle("on", e4 === n2);
         A(t2), y(t2);
-      }, ie.append(n2);
-    }), S.append(_, ee, C("p", "mm-note", "\uC5F0\uD0C0\uD560 \uD0A4"), ne, ie, C("p", "mm-note", "\uCF1C\uC838 \uC788\uC73C\uBA74 \uACE0\uB978 \uD0A4\uB97C \uAFB9 \uB204\uB97C \uB54C \uC790\uB3D9\uC73C\uB85C \uC5F0\uD0C0\uD574\uC694. \uAC8C\uC784 \uC911\uC5D4 \uD654\uBA74 \uC704 T \uBC84\uD2BC\uC73C\uB85C \uBC14\uB85C \uCF1C\uACE0 \uB04C \uC218 \uC788\uC5B4\uC694(\uC8FC\uD669\uC0C9 = \uCF1C\uC9D0). \uC774\uB3D9\uCC98\uB7FC \uACC4\uC18D \uB20C\uB7EC\uC57C \uD558\uB294 \uD0A4\uB294 \uACE0\uB974\uC9C0 \uB9C8\uC138\uC694."));
-    let re = C("div", "mm-card"), ae = C("h3", "", "\uBC30\uACBD\uC74C \xB7 \uD6A8\uACFC\uC74C");
-    ae.append(C("small", "", "\uC774 \uAC8C\uC784\uC5D0\uB9CC")), re.append(ae);
-    let Q = (e3, s3, n2) => {
-      let i3 = C("div", "mm-row"), r3 = document.createElement("input");
+      }, ae.append(n2);
+    }), ee.append(x, te, w("p", "mm-note", "\uC5F0\uD0C0\uD560 \uD0A4"), re, ae, w("p", "mm-note", "\uCF1C\uC838 \uC788\uC73C\uBA74 \uACE0\uB978 \uD0A4\uB97C \uAFB9 \uB204\uB97C \uB54C \uC790\uB3D9\uC73C\uB85C \uC5F0\uD0C0\uD574\uC694. \uAC8C\uC784 \uC911\uC5D4 \uD654\uBA74 \uC704 T \uBC84\uD2BC\uC73C\uB85C \uBC14\uB85C \uCF1C\uACE0 \uB04C \uC218 \uC788\uC5B4\uC694(\uC8FC\uD669\uC0C9 = \uCF1C\uC9D0). \uC774\uB3D9\uCC98\uB7FC \uACC4\uC18D \uB20C\uB7EC\uC57C \uD558\uB294 \uD0A4\uB294 \uACE0\uB974\uC9C0 \uB9C8\uC138\uC694."));
+    let Q = w("div", "mm-card"), oe = w("h3", "", "\uBC30\uACBD\uC74C \xB7 \uD6A8\uACFC\uC74C");
+    oe.append(w("small", "", "\uC774 \uAC8C\uC784\uC5D0\uB9CC")), Q.append(oe);
+    let le = (e3, s3, n2) => {
+      let i3 = w("div", "mm-row"), r3 = document.createElement("input");
       r3.type = "range", r3.min = "0", r3.max = "100", r3.step = "5", r3.value = String(s3());
-      let a2 = C("output", "", s3() + "%");
+      let a2 = w("output", "", s3() + "%");
       r3.oninput = () => {
         n2(r3.valueAsNumber), a2.textContent = r3.value + "%", y(t2);
-      }, r3.onchange = () => A(t2), i3.append(C("label", "", e3), r3, a2), re.append(i3);
+      }, r3.onchange = () => A(t2), i3.append(w("label", "", e3), r3, a2), Q.append(i3);
     };
-    Q("\uBC30\uACBD\uC74C", () => t2.music, (e3) => {
+    le("\uBC30\uACBD\uC74C", () => t2.music, (e3) => {
       t2.music = e3;
-    }), Q("\uD6A8\uACFC\uC74C", () => t2.effect, (e3) => {
+    }), le("\uD6A8\uACFC\uC74C", () => t2.effect, (e3) => {
       t2.effect = e3;
     });
-    let oe = C("div", "mm-seg"), le = (e3, t3) => {
-      let s3 = C("button", (0, n.yj)() === t3 ? "on" : "", e3);
+    let ce = w("div", "mm-seg"), D = (e3, t3) => {
+      let s3 = w("button", (0, n.yj)() === t3 ? "on" : "", e3);
       return s3.onclick = () => {
         (0, n.MB)(t3);
-        for (let e4 of Array.from(oe.children)) e4.classList.toggle("on", e4 === s3);
+        for (let e4 of Array.from(ce.children)) e4.classList.toggle("on", e4 === s3);
       }, s3;
     };
-    oe.append(le("\uC6D0\uB798 \uBC30\uACBD\uC74C", false), le("MP3 \uBC30\uACBD\uC74C", true)), re.append(oe, C("p", "mm-note", (0, n.yv)() ? "MP3 \uBC30\uACBD\uC74C: \uAC8C\uC784 zip\uC758 mp3bgm \uD3F4\uB354 \uACE1\uC73C\uB85C \uBC14\uAFD4 \uD2C0\uC5B4\uC694." : "\uC774 \uAC8C\uC784 zip\uC5D0\uB294 mp3bgm \uD3F4\uB354\uAC00 \uC5C6\uC5B4\uC11C \uC6D0\uB798 \uBC30\uACBD\uC74C\uB9CC \uB098\uC640\uC694."));
-    let ce = C("div", "mm-card"), D = C("div", "mm-speed"), M = C("div");
-    M.append(C("b", "", "\uAC8C\uC784 \uC18D\uB3C4"), C("p", "mm-note", "\uC774 \uAC8C\uC784\uC5D0\uB9CC \xB7 \uC18C\uB9AC\uB294 \uC6D0\uB798 \uC18D\uB3C4"));
-    let L = C("button", "", "\u2212"), ue = C("button", "", "+"), pe = C("strong", "", t2.speed + "x"), de = (e3) => {
+    ce.append(D("\uC6D0\uB798 \uBC30\uACBD\uC74C", false), D("MP3 \uBC30\uACBD\uC74C", true)), Q.append(ce, w("p", "mm-note", (0, n.yv)() ? "MP3 \uBC30\uACBD\uC74C: \uAC8C\uC784 zip\uC758 mp3bgm \uD3F4\uB354 \uACE1\uC73C\uB85C \uBC14\uAFD4 \uD2C0\uC5B4\uC694." : "\uC774 \uAC8C\uC784 zip\uC5D0\uB294 mp3bgm \uD3F4\uB354\uAC00 \uC5C6\uC5B4\uC11C \uC6D0\uB798 \uBC30\uACBD\uC74C\uB9CC \uB098\uC640\uC694."));
+    let M = w("div", "mm-card"), L = w("div", "mm-speed"), ue = w("div");
+    ue.append(w("b", "", "\uAC8C\uC784 \uC18D\uB3C4"), w("p", "mm-note", "\uC774 \uAC8C\uC784\uC5D0\uB9CC \xB7 \uC18C\uB9AC\uB294 \uC6D0\uB798 \uC18D\uB3C4"));
+    let pe = w("button", "", "\u2212"), de = w("button", "", "+"), he = w("strong", "", t2.speed + "x"), ge = (e3) => {
       let s3 = Math.max(0, Math.min(u.length - 1, u.indexOf(t2.speed) + e3));
-      t2.speed = u[s3] ?? 1, pe.textContent = t2.speed + "x", A(t2), y(t2);
+      t2.speed = u[s3] ?? 1, he.textContent = t2.speed + "x", A(t2), y(t2);
     };
-    L.onclick = () => de(-1), ue.onclick = () => de(1), D.append(M, L, pe, ue), ce.append(D);
-    let he = C("div", "mm-actions"), ge = C("button", "mm-quit", "\uAC8C\uC784 \uB05D\uB0B4\uAE30");
-    ge.onclick = () => {
+    pe.onclick = () => ge(-1), de.onclick = () => ge(1), L.append(ue, pe, he, de), M.append(L);
+    let T = w("div", "mm-actions"), R = w("button", "mm-quit", "\uAC8C\uC784 \uB05D\uB0B4\uAE30");
+    R.onclick = () => {
       r2(), e2();
     };
-    let T = C("button", "mm-resume", "\uAC8C\uC784\uC73C\uB85C \uB3CC\uC544\uAC00\uAE30");
-    T.onclick = r2, he.append(ge, T), i2.append(o2, m2, I2, S, re, ce, he), document.body.append(s2);
-  }, w = () => {
+    let Ae = w("button", "mm-resume", "\uAC8C\uC784\uC73C\uB85C \uB3CC\uC544\uAC00\uAE30");
+    Ae.onclick = r2, T.append(R, Ae), i2.append(o2, m2, I2, ee, Q, M, T), document.body.append(s2);
+  }, B = () => {
   };
-  (0, n.T1)(() => [{ label: "\uAC8C\uC784 \uBA54\uB274 (\uD1B1\uB2C8)", action: () => k(w) }, { label: "\uC138\uC774\uBE0C \uBC31\uC5C5 / \uBCF5\uC6D0", action: n.Y2 }]);
-  let E = (e2) => e2 instanceof Element && !!e2.closest("#player-view"), B = 0;
+  (0, n.T1)(() => [{ label: "\uAC8C\uC784 \uBA54\uB274 (\uD1B1\uB2C8)", action: () => E(B) }, { label: "\uC138\uC774\uBE0C \uBC31\uC5C5 / \uBCF5\uC6D0", action: n.Y2 }]);
+  let S = (e2) => e2 instanceof Element && !!e2.closest("#player-view"), _ = 0;
   document.addEventListener("touchend", (e2) => {
     let t2 = Date.now();
-    if (t2 - B < 350 && E(e2.target) && !(e2.target instanceof Element && e2.target.closest(".mm-menu, .cdlg, dialog"))) e2.preventDefault();
-    B = t2;
+    if (t2 - _ < 350 && S(e2.target) && !(e2.target instanceof Element && e2.target.closest(".mm-menu, .cdlg, dialog"))) e2.preventDefault();
+    _ = t2;
   }, { passive: false }), document.addEventListener("dblclick", (e2) => {
-    if (E(e2.target)) e2.preventDefault();
+    if (S(e2.target)) e2.preventDefault();
   }, { passive: false });
   for (let e2 of ["gesturestart", "gesturechange"]) document.addEventListener(e2, (e3) => {
-    if (E(e3.target)) e3.preventDefault();
+    if (S(e3.target)) e3.preventDefault();
   }, { passive: false });
-  s.d(t, ["AI", 0, () => o[c.turboRate] ?? 120, "Fd", 0, (e2) => c.turboOn && c.turbo.includes(e2), "_K", 0, k, "c9", 0, (e2) => {
-    w = e2;
+  s.d(t, ["AI", 0, () => o[c.turboRate] ?? 120, "Fd", 0, (e2) => c.turboOn && c.turbo.includes(e2), "_K", 0, E, "c9", 0, (e2) => {
+    B = e2;
   }, "dM", 0, () => c.perf, "gq", 0, () => {
     f.then(() => m(1)), (0, i.Kk)(1, 1);
   }, "pk", 0, (e2) => {
