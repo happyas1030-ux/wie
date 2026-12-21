@@ -1,6 +1,6 @@
 // 오프라인용: 처음 열 때 모든 파일을 저장해 두고, 이후엔 저장본으로 실행
-const CACHE = "wie-cheat-e54437b002";
-const FILES = ["1d5ff789dd788319d43d.wasm", "WIE_LICENSE.txt", "assets/css/mm.25c5a95a.css", "assets/css/style.d0601078.css", "assets/img/favicon.png", "assets/js/579.b079d104.js", "assets/js/581.0bce1534.js", "assets/js/845.8ae11059.js", "assets/js/index.a301323c.js", "assets/js/index1.807da73f.js", "icon.png", "index.html", "spessasynth_processor.min.js", "./"];
+const CACHE = "wie-cheat-a212cd9a5d";
+const FILES = ["1d5ff789dd788319d43d.wasm", "WIE_LICENSE.txt", "assets/css/mm.25c5a95a.css", "assets/css/style.d0601078.css", "assets/img/favicon.png", "assets/js/579.b079d104.js", "assets/js/581.0bce1534.js", "assets/js/845.8ae11059.js", "assets/js/index.a301323c.js", "assets/js/index1.879dd63e.js", "icon.png", "index.html", "spessasynth_processor.min.js", "./"];
 const tell = m => self.clients.matchAll({ includeUncontrolled: true }).then(cs => cs.forEach(c => c.postMessage(m)));
 self.addEventListener("install", e => { e.waitUntil((async () => {
   const c = await caches.open(CACHE); let done = 0;

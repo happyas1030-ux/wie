@@ -1,5 +1,5 @@
 "use strict";
-/*! For license information please see index1.807da73f.js.LICENSE.txt */
+/*! For license information please see index1.879dd63e.js.LICENSE.txt */
 (Array.isArray(self.webpackChunk) ? self.webpackChunk : self.webpackChunk = []).push([[812], { 233(e, s, n) {
   n.d(s, { yj: () => N, yv: () => he, $J: () => ge, pj: () => Ae, aM: () => q, FQ: () => X, Hl: () => me, Z5: () => P, gQ: () => ce, SH: () => we, Y2: () => Re, MB: () => de, D6: () => ye, T1: () => Be, Rc: () => ie, QH: () => ue, n9: () => Qe });
   var i = Uint8Array, r = Uint16Array, a = Int32Array, o = new i([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]), l = new i([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]), c = new i([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]), u = function(e2, t2) {
@@ -4329,12 +4329,11 @@ ${JSON.stringify(t5)}
               t4 ? h2.set(e4, t4) : h2.delete(e4);
               (() => {
                 if (!g2 || A2 || m2 || f2) return;
-                let e5 = [...h2.values()], t5 = (0, Ca.zX)(), s4 = /* @__PURE__ */ new Set(), n5 = /* @__PURE__ */ new Set();
-                for (let i4 of e5) {
-                  let r4 = t5.find((t6) => t6.press === i4 && e5.includes(t6.hold));
-                  r4 ? (s4.add(r4.send), n5.add(r4.hold)) : s4.add(i4);
+                let e5 = [...h2.values()], t5 = (0, Ca.zX)(), s4 = /* @__PURE__ */ new Set();
+                for (let n5 of e5) {
+                  let i4 = t5.find((t6) => t6.press === n5 && e5.includes(t6.hold));
+                  s4.add(i4 ? i4.send : n5);
                 }
-                for (let e6 of n5) s4.delete(e6);
                 for (let e6 of [...C2]) if (!s4.has(e6)) C2.delete(e6), g2.key(e6, false).catch(I2);
                 for (let e6 of s4) if (!C2.has(e6)) C2.add(e6), g2.key(e6, true).catch(I2);
               })();
@@ -4656,7 +4655,7 @@ ${JSON.stringify(t5)}
       L([...M().filter((t3) => t3.press !== e3), { hold: "LEFT", press: e3, send: "1" }, { hold: "RIGHT", press: e3, send: "3" }]), re();
     };
     let ue = f("div", "mm-comboadd");
-    ue.append(f("span", "", "\uC810\uD504 \uD0A4:"), le, ce), se.append(D, f("p", "mm-note", "\uCCAB \uD0A4\uB97C \uB204\uB974\uACE0 \uC788\uB294 \uB3D9\uC548 \uB458\uC9F8 \uD0A4\uB97C \uB204\uB974\uBA74, \uB458\uC9F8 \uD0A4 \uB300\uC2E0 \uC14B\uC9F8 \uD0A4\uB97C \uBCF4\uB0B4\uC694. \uADF8\uB3D9\uC548 \uCCAB \uD0A4\uB294 \uB5C0 \uAC83\uC73C\uB85C \uCCD0\uC694. \uD0A4\uBCF4\uB4DC\uC640 \uD654\uBA74 \uD0A4\uD328\uB4DC \uBAA8\uB450\uC5D0 \uC801\uC6A9\uB3FC\uC694."), ne, ae, ue);
+    ue.append(f("span", "", "\uC810\uD504 \uD0A4:"), le, ce), se.append(D, f("p", "mm-note", "\uCCAB \uD0A4\uB97C \uB204\uB974\uACE0 \uC788\uB294 \uB3D9\uC548 \uB458\uC9F8 \uD0A4\uB97C \uB204\uB974\uBA74, \uB458\uC9F8 \uD0A4 \uB300\uC2E0 \uC14B\uC9F8 \uD0A4\uB97C \uBCF4\uB0B4\uC694(\uCCAB \uD0A4\uB294 \uACC4\uC18D \uB20C\uB9B0 \uCC44). \uD0A4\uBCF4\uB4DC\uC640 \uD654\uBA74 \uD0A4\uD328\uB4DC \uBAA8\uB450\uC5D0 \uC801\uC6A9\uB3FC\uC694."), ne, ae, ue);
     if (!c) se.style.opacity = ".5", se.style.pointerEvents = "none";
     B(), Q(), re();
     let pe = f("button", "mm-resume", "\uB2EB\uAE30");
